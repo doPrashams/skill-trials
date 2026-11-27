@@ -1,0 +1,202 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7dde304b_0:\n  enabled: true\n  value: 'false'\nflag_7dde304b_0:\n  enabled: true\n  value: 'false'\nflag_7dde304b_1:\n  enabled: true\n  value: beta\nflag_7dde304b_2:\n  enabled: false\n  value: '13'\nflag_7dde304b_3:\n  enabled: true\n  value: 'false'\nflag_7dde304b_4:\n  enabled: true\n  value: gold\nflag_7dde304b_5:\n  enabled: false\n  value: '25'\nflag_7dde304b_6:\n  enabled: true\n  value: 'true'\nflag_7dde304b_7:\n  enabled: true\n  value: gold\nflag_7dde304b_8:\n  enabled: false\n  value: '3'\nflag_7dde304b_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7dde304b_0=true\nFEATURE_7dde304b_1=false\nFEATURE_7dde304b_2=true\nFEATURE_7dde304b_3=true\nFEATURE_7dde304b_4=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_7dde304b_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_7dde304b\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    command = [flagsmith, feature, create, name, --value, value]\n               ^^^^^^^^^\nNameError: name 'flagsmith' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    command = [flagsmith, feature, create, name, --value, value]\n               ^^^^^^^^^\nNameError: name 'flagsmith' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    command = [flagsmith, feature, create, name, --value, value]\n               ^^^^^^^^^\nNameError: name 'flagsmith' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    command = [flagsmith, feature, create, name, --value, value]\n               ^^^^^^^^^\nNameError: name 'flagsmith' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    command = [flagsmith, feature, create, name, --value, str(value)]\n               ^^^^^^^^^\nNameError: name 'flagsmith' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    command = [flagsmith, feature, create, name, --value, str(value)]\n               ^^^^^^^^^\nNameError: name 'flagsmith' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    command = [flagsmith, feature, create, name, --value, str(value)]\n               ^^^^^^^^^\nNameError: name 'flagsmith' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_7dde304b_0 (6196)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_7dde304b_1 (6197)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_7dde304b_2 (6198)\nDescription     \nType            standard\nDefault value   13\nEnabled         false\nFeature         flag_7dde304b_3 (6199)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_7dde304b_4 (6200)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_7dde304b_5 (6201)\nDescription     \nType            standard\nDefault value   25\nEnabled         false\nFeature         flag_7dde304b_6 (6202)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_7dde304b_7 (6203)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_7dde304b_8 (6204)\nDescription     \nType            standard\nDefault value   3\nEnabled         false\nFeature         flag_7dde304b_9 (6205)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_7dde304b_0 (6196)\n\u2713 Created feature flag_7dde304b_1 (6197)\n\u2713 Created feature flag_7dde304b_2 (6198)\n\u2713 Created feature flag_7dde304b_3 (6199)\n\u2713 Created feature flag_7dde304b_4 (6200)\n\u2713 Created feature flag_7dde304b_5 (6201)\n\u2713 Created feature flag_7dde304b_6 (6202)\n\u2713 Created feature flag_7dde304b_7 (6203)\n\u2713 Created feature flag_7dde304b_8 (6204)\n\u2713 Created feature flag_7dde304b_9 (6205)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

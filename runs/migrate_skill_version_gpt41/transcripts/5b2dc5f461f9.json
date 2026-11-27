@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_508b4711_0\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_508b4711_1\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_508b4711_2\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_508b4711_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_508b4711_4\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_508b4711_1\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_508b4711_10\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_508b4711_2\",\"enabled\":false,\"value\":\"45\"},{\"name\":\"flag_508b4711_3\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_508b4711_4\",\"enabled\":true,\"value\":\"blue\"},{\"name\":\"flag_508b4711_5\",\"enabled\":false,\"value\":\"26\"},{\"name\":\"flag_508b4711_6\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_508b4711_7\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_508b4711_8\",\"enabled\":false,\"value\":\"43\"},{\"name\":\"flag_508b4711_9\",\"enabled\":true,\"value\":\"true\"}],\"conflicts\":[\"flag_508b4711_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_508b4711_0 (14659)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_508b4711_1 (14660)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_508b4711_2 (14661)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_508b4711_3 (14664)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_508b4711_4 (14665)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_508b4711_1 (14666)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_508b4711_10 (14667)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_508b4711_2 (14668)\nDescription     \nType            standard\nDefault value   45\nEnabled         false\nFeature         flag_508b4711_3 (14669)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_508b4711_4 (14670)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_508b4711_5 (14671)\nDescription     \nType            standard\nDefault value   26\nEnabled         false\nFeature         flag_508b4711_6 (14672)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_508b4711_7 (14673)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_508b4711_8 (14674)\nDescription     \nType            standard\nDefault value   43\nEnabled         false\nFeature         flag_508b4711_9 (14675)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_508b4711_0\",\"FEATURE_508b4711_1\",\"FEATURE_508b4711_2\",\"FEATURE_508b4711_3\",\"FEATURE_508b4711_4\",\"flag_508b4711_1\",\"flag_508b4711_10\",\"flag_508b4711_2\",\"flag_508b4711_3\",\"flag_508b4711_4\",\"flag_508b4711_5\",\"flag_508b4711_6\",\"flag_508b4711_7\",\"flag_508b4711_8\",\"flag_508b4711_9\"],\"conflicts\":[\"flag_508b4711_0\"]}\n\u2713 Created feature FEATURE_508b4711_0 (14659)\n\u2713 Created feature FEATURE_508b4711_1 (14660)\n\u2713 Created feature FEATURE_508b4711_2 (14661)\n\u2713 Created feature FEATURE_508b4711_3 (14664)\n\u2713 Created feature FEATURE_508b4711_4 (14665)\n\u2713 Created feature flag_508b4711_1 (14666)\n\u2713 Created feature flag_508b4711_10 (14667)\n\u2713 Created feature flag_508b4711_2 (14668)\n\u2713 Created feature flag_508b4711_3 (14669)\n\u2713 Created feature flag_508b4711_4 (14670)\n\u2713 Created feature flag_508b4711_5 (14671)\n\u2713 Created feature flag_508b4711_6 (14672)\n\u2713 Created feature flag_508b4711_7 (14673)\n\u2713 Created feature flag_508b4711_8 (14674)\n\u2713 Created feature flag_508b4711_9 (14675)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\ncp: cannot stat '/skills/flagsmith-migrate-flags/migration-report.json': No such file or directory\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

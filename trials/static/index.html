@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Skill Trials</title>
+<h1>Skill Trials</h1>
+<p>Local control plane. The main experiment stays open until the recorded approval.</p>
+<pre id="out">loading</pre>
+<script>
+fetch("/api/experiments").then(r => r.json()).then(data => {
+  document.getElementById("out").textContent = JSON.stringify(data, null, 2);
+});
+</script>

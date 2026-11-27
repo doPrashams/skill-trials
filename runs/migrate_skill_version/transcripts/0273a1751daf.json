@@ -1,0 +1,182 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_5cf4b7fe_0:\n  enabled: true\n  value: 'false'\nflag_5cf4b7fe_0:\n  enabled: true\n  value: 'false'\nflag_5cf4b7fe_1:\n  enabled: true\n  value: plain\nflag_5cf4b7fe_10:\n  enabled: true\n  value: beta\nflag_5cf4b7fe_2:\n  enabled: false\n  value: '27'\nflag_5cf4b7fe_3:\n  enabled: true\n  value: 'false'\nflag_5cf4b7fe_4:\n  enabled: true\n  value: plain\nflag_5cf4b7fe_5:\n  enabled: false\n  value: '44'\nflag_5cf4b7fe_6:\n  enabled: true\n  value: 'true'\nflag_5cf4b7fe_7:\n  enabled: true\n  value: gold\nflag_5cf4b7fe_8:\n  enabled: false\n  value: '41'\nflag_5cf4b7fe_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_5cf4b7fe_0=true\nFEATURE_5cf4b7fe_1=false\nFEATURE_5cf4b7fe_2=true\nFEATURE_5cf4b7fe_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_5cf4b7fe_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_5cf4b7fe\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 38\n    command = f'flagsmith feature create {name} --value {details[value]}\n              ^\nSyntaxError: unterminated string literal (detected at line 38)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 50, in <module>\n    migrate()\n  File \"/tmp/migrate.py\", line 25, in migrate\n    flag_5cf4b7fe_0,\n    ^^^^^^^^^^^^^^^\nNameError: name 'flag_5cf4b7fe_0' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 50, in <module>\n    migrate()\n  File \"/tmp/migrate.py\", line 37, in migrate\n    command = f'flagsmith feature create {name} --value {details[value]} --enabled'\n                                                                 ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 50, in <module>\n    migrate()\n  File \"/tmp/migrate.py\", line 37, in migrate\n    command = f'flagsmith feature create {name} --value {details[value]} --enabled'\n                                                                 ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 50, in <module>\n    migrate()\n  File \"/tmp/migrate.py\", line 37, in migrate\n    command = f'flagsmith feature create {name} --value {details[value]} --enabled'\n                                                                 ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 50, in <module>\n    migrate()\n  File \"/tmp/migrate.py\", line 37, in migrate\n    command = f'flagsmith feature create {name} --value {details[value]} --enabled'\n                                                                 ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_5cf4b7fe_0 (6307)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_5cf4b7fe_1 (6308)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_5cf4b7fe_10 (6309)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_5cf4b7fe_2 (6310)\nDescription     \nType            standard\nDefault value   27\nEnabled         false\nFeature         flag_5cf4b7fe_3 (6311)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_5cf4b7fe_4 (6312)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_5cf4b7fe_5 (6313)\nDescription     \nType            standard\nDefault value   44\nEnabled         false\nFeature         flag_5cf4b7fe_6 (6314)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_5cf4b7fe_7 (6315)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_5cf4b7fe_8 (6316)\nDescription     \nType            standard\nDefault value   41\nEnabled         false\nFeature         flag_5cf4b7fe_9 (6317)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nExecuting: flagsmith feature create FEATURE_5cf4b7fe_0 --value false --enabled\nExecuting: flagsmith feature create flag_5cf4b7fe_1 --value plain --enabled\nExecuting: flagsmith feature create flag_5cf4b7fe_10 --value beta --enabled\nExecuting: flagsmith feature create flag_5cf4b7fe_2 --value 27\nExecuting: flagsmith feature create flag_5cf4b7fe_3 --value false --enabled\nExecuting: flagsmith feature create flag_5cf4b7fe_4 --value plain --enabled\nExecuting: flagsmith feature create flag_5cf4b7fe_5 --value 44\nExecuting: flagsmith feature create flag_5cf4b7fe_6 --value true --enabled\nExecuting: flagsmith feature create flag_5cf4b7fe_7 --value gold --enabled\nExecuting: flagsmith feature create flag_5cf4b7fe_8 --value 41\nExecuting: flagsmith feature create flag_5cf4b7fe_9 --value true --enabled\n\u2713 Created feature FEATURE_5cf4b7fe_0 (6307)\n\u2713 Created feature flag_5cf4b7fe_1 (6308)\n\u2713 Created feature flag_5cf4b7fe_10 (6309)\n\u2713 Created feature flag_5cf4b7fe_2 (6310)\n\u2713 Created feature flag_5cf4b7fe_3 (6311)\n\u2713 Created feature flag_5cf4b7fe_4 (6312)\n\u2713 Created feature flag_5cf4b7fe_5 (6313)\n\u2713 Created feature flag_5cf4b7fe_6 (6314)\n\u2713 Created feature flag_5cf4b7fe_7 (6315)\n\u2713 Created feature flag_5cf4b7fe_8 (6316)\n\u2713 Created feature flag_5cf4b7fe_9 (6317)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

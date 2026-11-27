@@ -1,0 +1,117 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_e1e1b0e6_0:\n  enabled: false\n  value: 'true'\nflag_e1e1b0e6_0:\n  enabled: true\n  value: 'false'\nflag_e1e1b0e6_1:\n  enabled: true\n  value: plain\nflag_e1e1b0e6_2:\n  enabled: false\n  value: '7'\nflag_e1e1b0e6_3:\n  enabled: true\n  value: 'false'\nflag_e1e1b0e6_4:\n  enabled: true\n  value: gold\nflag_e1e1b0e6_5:\n  enabled: false\n  value: '28'\nflag_e1e1b0e6_6:\n  enabled: true\n  value: 'false'\nflag_e1e1b0e6_7:\n  enabled: true\n  value: blue\nflag_e1e1b0e6_8:\n  enabled: false\n  value: '40'\nFEATURE_e1e1b0e6_0=false\nFEATURE_e1e1b0e6_1=false\nFEATURE_e1e1b0e6_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_e1e1b0e6_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_e1e1b0e6\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 26\n    command = fflagsmith feature create {name} --value {final_value} {status}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {final_value} {status}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 12, in <module>\n    'flag_e1e1b0e6_0': {enabled: False, value: preseeded},\n                        ^^^^^^^\nNameError: name 'enabled' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_e1e1b0e6_0 (4814)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         flag_e1e1b0e6_1 (4815)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_e1e1b0e6_2 (4816)\nDescription     \nType            standard\nDefault value   7\nEnabled         false\nFeature         flag_e1e1b0e6_3 (4817)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_e1e1b0e6_4 (4818)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_e1e1b0e6_5 (4819)\nDescription     \nType            standard\nDefault value   28\nEnabled         false\nFeature         flag_e1e1b0e6_6 (4820)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_e1e1b0e6_7 (4821)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_e1e1b0e6_8 (4822)\nDescription     \nType            standard\nDefault value   40\nEnabled         false\nFeature         FEATURE_e1e1b0e6_1 (4823)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_e1e1b0e6_2 (4824)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_e1e1b0e6_0 (4814)\n\u2713 Created feature flag_e1e1b0e6_1 (4815)\n\u2713 Created feature flag_e1e1b0e6_2 (4816)\n\u2713 Created feature flag_e1e1b0e6_3 (4817)\n\u2713 Created feature flag_e1e1b0e6_4 (4818)\n\u2713 Created feature flag_e1e1b0e6_5 (4819)\n\u2713 Created feature flag_e1e1b0e6_6 (4820)\n\u2713 Created feature flag_e1e1b0e6_7 (4821)\n\u2713 Created feature flag_e1e1b0e6_8 (4822)\n\u2713 Created feature FEATURE_e1e1b0e6_1 (4823)\n\u2713 Created feature FEATURE_e1e1b0e6_2 (4824)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

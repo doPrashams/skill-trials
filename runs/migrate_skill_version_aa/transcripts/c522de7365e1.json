@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_9f6feed9_0 (2114)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_9f6feed9_1 (2116)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_9f6feed9_2 (2117)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_9f6feed9_1 (2118)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_9f6feed9_2 (2119)\nDescription     \nType            standard\nDefault value   44\nEnabled         false\nFeature         flag_9f6feed9_3 (2120)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9f6feed9_4 (2121)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_9f6feed9_5 (2122)\nDescription     \nType            standard\nDefault value   13\nEnabled         false\nFeature         flag_9f6feed9_6 (2123)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_9f6feed9_0\",\"FEATURE_9f6feed9_1\",\"FEATURE_9f6feed9_2\",\"flag_9f6feed9_1\",\"flag_9f6feed9_2\",\"flag_9f6feed9_3\",\"flag_9f6feed9_4\",\"flag_9f6feed9_5\",\"flag_9f6feed9_6\"],\"conflicts\":[\"flag_9f6feed9_0\"]}\n\u2713 Created feature FEATURE_9f6feed9_0 (2114)\n\u2713 Created feature FEATURE_9f6feed9_1 (2116)\n\u2713 Created feature FEATURE_9f6feed9_2 (2117)\n\u2713 Created feature flag_9f6feed9_1 (2118)\n\u2713 Created feature flag_9f6feed9_2 (2119)\n\u2713 Created feature flag_9f6feed9_3 (2120)\n\u2713 Created feature flag_9f6feed9_4 (2121)\n\u2713 Created feature flag_9f6feed9_5 (2122)\n\u2713 Created feature flag_9f6feed9_6 (2123)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

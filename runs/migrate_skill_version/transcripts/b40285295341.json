@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_353ea55a_0\",\"enabled\":false,\"value\":\"true\"},{\"name\":\"FEATURE_353ea55a_1\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_353ea55a_2\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_353ea55a_1\",\"enabled\":true,\"value\":\"blue\"},{\"name\":\"flag_353ea55a_2\",\"enabled\":false,\"value\":\"12\"},{\"name\":\"flag_353ea55a_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_353ea55a_4\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_353ea55a_5\",\"enabled\":false,\"value\":\"40\"},{\"name\":\"flag_353ea55a_6\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_353ea55a_7\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_353ea55a_8\",\"enabled\":false,\"value\":\"27\"},{\"name\":\"flag_353ea55a_9\",\"enabled\":true,\"value\":\"true\"}],\"conflicts\":[\"flag_353ea55a_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_353ea55a_0 (8851)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_353ea55a_1 (8852)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_353ea55a_2 (8853)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_353ea55a_1 (8854)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_353ea55a_2 (8855)\nDescription     \nType            standard\nDefault value   12\nEnabled         false\nFeature         flag_353ea55a_3 (8856)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_353ea55a_4 (8857)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_353ea55a_5 (8858)\nDescription     \nType            standard\nDefault value   40\nEnabled         false\nFeature         flag_353ea55a_6 (8859)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_353ea55a_7 (8860)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_353ea55a_8 (8863)\nDescription     \nType            standard\nDefault value   27\nEnabled         false\nFeature         flag_353ea55a_9 (8864)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_353ea55a_0\",\"FEATURE_353ea55a_1\",\"FEATURE_353ea55a_2\",\"flag_353ea55a_1\",\"flag_353ea55a_2\",\"flag_353ea55a_3\",\"flag_353ea55a_4\",\"flag_353ea55a_5\",\"flag_353ea55a_6\",\"flag_353ea55a_7\",\"flag_353ea55a_8\",\"flag_353ea55a_9\"],\"conflicts\":[\"flag_353ea55a_0\"]}\n\u2713 Created feature FEATURE_353ea55a_0 (8851)\n\u2713 Created feature FEATURE_353ea55a_1 (8852)\n\u2713 Created feature FEATURE_353ea55a_2 (8853)\n\u2713 Created feature flag_353ea55a_1 (8854)\n\u2713 Created feature flag_353ea55a_2 (8855)\n\u2713 Created feature flag_353ea55a_3 (8856)\n\u2713 Created feature flag_353ea55a_4 (8857)\n\u2713 Created feature flag_353ea55a_5 (8858)\n\u2713 Created feature flag_353ea55a_6 (8859)\n\u2713 Created feature flag_353ea55a_7 (8860)\n\u2713 Created feature flag_353ea55a_8 (8863)\n\u2713 Created feature flag_353ea55a_9 (8864)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

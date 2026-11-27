@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_d65ddf84_0 (6178)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_d65ddf84_1 (6179)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_d65ddf84_2 (6180)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_d65ddf84_3 (6181)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_d65ddf84_1 (6182)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_d65ddf84_10 (6183)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_d65ddf84_2 (6184)\nDescription     \nType            standard\nDefault value   31\nEnabled         false\nFeature         flag_d65ddf84_3 (6185)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_d65ddf84_4 (6186)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_d65ddf84_5 (6187)\nDescription     \nType            standard\nDefault value   49\nEnabled         false\nFeature         flag_d65ddf84_6 (6188)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_d65ddf84_7 (6189)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_d65ddf84_8 (6190)\nDescription     \nType            standard\nDefault value   22\nEnabled         false\nFeature         flag_d65ddf84_9 (6191)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_d65ddf84_0\",\"FEATURE_d65ddf84_1\",\"FEATURE_d65ddf84_2\",\"FEATURE_d65ddf84_3\",\"flag_d65ddf84_1\",\"flag_d65ddf84_10\",\"flag_d65ddf84_2\",\"flag_d65ddf84_3\",\"flag_d65ddf84_4\",\"flag_d65ddf84_5\",\"flag_d65ddf84_6\",\"flag_d65ddf84_7\",\"flag_d65ddf84_8\",\"flag_d65ddf84_9\"],\"conflicts\":[\"flag_d65ddf84_0\"]}\n\u2713 Created feature FEATURE_d65ddf84_0 (6178)\n\u2713 Created feature FEATURE_d65ddf84_1 (6179)\n\u2713 Created feature FEATURE_d65ddf84_2 (6180)\n\u2713 Created feature FEATURE_d65ddf84_3 (6181)\n\u2713 Created feature flag_d65ddf84_1 (6182)\n\u2713 Created feature flag_d65ddf84_10 (6183)\n\u2713 Created feature flag_d65ddf84_2 (6184)\n\u2713 Created feature flag_d65ddf84_3 (6185)\n\u2713 Created feature flag_d65ddf84_4 (6186)\n\u2713 Created feature flag_d65ddf84_5 (6187)\n\u2713 Created feature flag_d65ddf84_6 (6188)\n\u2713 Created feature flag_d65ddf84_7 (6189)\n\u2713 Created feature flag_d65ddf84_8 (6190)\n\u2713 Created feature flag_d65ddf84_9 (6191)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

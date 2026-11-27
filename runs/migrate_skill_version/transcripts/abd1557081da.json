@@ -1,0 +1,187 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_da20544c_0:\n  enabled: true\n  value: 'true'\nflag_da20544c_0:\n  enabled: true\n  value: 'true'\nflag_da20544c_1:\n  enabled: true\n  value: gold\nflag_da20544c_10:\n  enabled: true\n  value: beta\nflag_da20544c_11:\n  enabled: false\n  value: '41'\nflag_da20544c_2:\n  enabled: false\n  value: '35'\nflag_da20544c_3:\n  enabled: true\n  value: 'true'\nflag_da20544c_4:\n  enabled: true\n  value: gold\nflag_da20544c_5:\n  enabled: false\n  value: '38'\nflag_da20544c_6:\n  enabled: true\n  value: 'false'\nflag_da20544c_7:\n  enabled: true\n  value: plain\nflag_da20544c_8:\n  enabled: false\n  value: '23'\nflag_da20544c_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_da20544c_0=false\nFEATURE_da20544c_1=false\nFEATURE_da20544c_2=false\nFEATURE_da20544c_3=true\nFEATURE_da20544c_4=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_da20544c_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_da20544c\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 34\n    print(fflagsmith feature create {name} --value \"{yaml_value}\"{ --enabled if yaml_enabled else })\n          ^^^^^^^^^^^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 34\n    command = fflagsmith feature create {name} --value \"{yaml_value}\"{ --enabled if yaml_enabled else }\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 34\n    command = f'flagsmith feature create {name} --value {yaml_value}{' --enabled' if yaml_enabled else ''}'\n                                                                       ^\nSyntaxError: f-string: expecting '}'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_da20544c_0 --value true --enabled\nflagsmith feature create flag_da20544c_1 --value gold --enabled\nflagsmith feature create flag_da20544c_10 --value beta --enabled\nflagsmith feature create flag_da20544c_11 --value 41\nflagsmith feature create flag_da20544c_2 --value 35\nflagsmith feature create flag_da20544c_3 --value true --enabled\nflagsmith feature create flag_da20544c_4 --value gold --enabled\nflagsmith feature create flag_da20544c_5 --value 38\nflagsmith feature create flag_da20544c_6 --value false --enabled\nflagsmith feature create flag_da20544c_7 --value plain --enabled\nflagsmith feature create flag_da20544c_8 --value 23\nflagsmith feature create flag_da20544c_9 --value false --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 12
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_da20544c_0 (8898)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_da20544c_0 (8898)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_1 (8899)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n\u2713 Created feature flag_da20544c_1 (8899)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_10 (8900)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\n\u2713 Created feature flag_da20544c_10 (8900)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_11 (8901)\nDescription     \nType            standard\nDefault value   41\nEnabled         false\n\u2713 Created feature flag_da20544c_11 (8901)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_2 (8902)\nDescription     \nType            standard\nDefault value   35\nEnabled         false\n\u2713 Created feature flag_da20544c_2 (8902)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_3 (8903)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_da20544c_3 (8903)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_4 (8904)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n\u2713 Created feature flag_da20544c_4 (8904)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_5 (8905)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\n\u2713 Created feature flag_da20544c_5 (8905)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_6 (8906)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_da20544c_6 (8906)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_7 (8907)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_da20544c_7 (8907)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_8 (8908)\nDescription     \nType            standard\nDefault value   23\nEnabled         false\n\u2713 Created feature flag_da20544c_8 (8908)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_da20544c_9 (8909)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_da20544c_9 (8909)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_affa189b_0:\n  enabled: false\n  value: 'false'\nflag_affa189b_0:\n  enabled: true\n  value: 'true'\nflag_affa189b_1:\n  enabled: true\n  value: gold\nflag_affa189b_2:\n  enabled: false\n  value: '18'\nflag_affa189b_3:\n  enabled: true\n  value: 'true'\nflag_affa189b_4:\n  enabled: true\n  value: blue\nflag_affa189b_5:\n  enabled: false\n  value: '49'\nflag_affa189b_6:\n  enabled: true\n  value: 'true'\nflag_affa189b_7:\n  enabled: true\n  value: blue\nflag_affa189b_8:\n  enabled: false\n  value: '11'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_affa189b_0=true\nFEATURE_affa189b_1=false\nFEATURE_affa189b_2=true\nFEATURE_affa189b_3=true\nFEATURE_affa189b_4=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_affa189b_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_affa189b\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 43, in <module>\n    result = os.system(create_command)  # Use os.system here to capture the return code\n             ^^\nNameError: name 'os' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_affa189b_0 (10810)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         false\nFeature         flag_affa189b_1 (10811)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         true\nFeature         flag_affa189b_2 (10812)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         false\nFeature         flag_affa189b_3 (10813)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         true\nFeature         flag_affa189b_4 (10814)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         true\nFeature         flag_affa189b_5 (10815)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         false\nFeature         flag_affa189b_6 (10816)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         true\nFeature         flag_affa189b_7 (10817)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         true\nFeature         flag_affa189b_8 (10818)\nDescription     \nType            standard\nDefault value   {value}\nEnabled         false\n\u2713 Created feature FEATURE_affa189b_0 (10810)\n\u2713 Created feature flag_affa189b_1 (10811)\n\u2713 Created feature flag_affa189b_2 (10812)\n\u2713 Created feature flag_affa189b_3 (10813)\n\u2713 Created feature flag_affa189b_4 (10814)\n\u2713 Created feature flag_affa189b_5 (10815)\n\u2713 Created feature flag_affa189b_6 (10816)\n\u2713 Created feature flag_affa189b_7 (10817)\n\u2713 Created feature flag_affa189b_8 (10818)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

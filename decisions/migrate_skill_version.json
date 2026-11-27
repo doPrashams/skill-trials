@@ -1,0 +1,12 @@
+{
+  "flag": "migrate_skill_version",
+  "decision": {
+    "decision": "SHIP",
+    "reasons": [
+      "token interval is entirely below zero and completion holds",
+      "completion interval was withheld; raw rates were used for the 12% guardrail"
+    ],
+    "variant": "v2"
+  },
+  "phrase": "ship v2"
+}

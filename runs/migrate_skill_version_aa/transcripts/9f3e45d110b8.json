@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_1f130c9a_0 (1982)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_1f130c9a_1 (1984)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_1f130c9a_2 (1986)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_1f130c9a_3 (1988)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_1f130c9a_4 (1990)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_1f130c9a_1 (1992)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_1f130c9a_10 (1994)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_1f130c9a_11 (1996)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_1f130c9a_2 (1997)\nDescription     \nType            standard\nDefault value   20\nEnabled         false\nFeature         flag_1f130c9a_3 (1998)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_1f130c9a_4 (1999)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_1f130c9a_5 (2000)\nDescription     \nType            standard\nDefault value   33\nEnabled         false\nFeature         flag_1f130c9a_6 (2001)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_1f130c9a_7 (2002)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_1f130c9a_8 (2003)\nDescription     \nType            standard\nDefault value   11\nEnabled         false\nFeature         flag_1f130c9a_9 (2004)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_1f130c9a_0\",\"FEATURE_1f130c9a_1\",\"FEATURE_1f130c9a_2\",\"FEATURE_1f130c9a_3\",\"FEATURE_1f130c9a_4\",\"flag_1f130c9a_1\",\"flag_1f130c9a_10\",\"flag_1f130c9a_11\",\"flag_1f130c9a_2\",\"flag_1f130c9a_3\",\"flag_1f130c9a_4\",\"flag_1f130c9a_5\",\"flag_1f130c9a_6\",\"flag_1f130c9a_7\",\"flag_1f130c9a_8\",\"flag_1f130c9a_9\"],\"conflicts\":[\"flag_1f130c9a_0\"]}\n\u2713 Created feature FEATURE_1f130c9a_0 (1982)\n\u2713 Created feature FEATURE_1f130c9a_1 (1984)\n\u2713 Created feature FEATURE_1f130c9a_2 (1986)\n\u2713 Created feature FEATURE_1f130c9a_3 (1988)\n\u2713 Created feature FEATURE_1f130c9a_4 (1990)\n\u2713 Created feature flag_1f130c9a_1 (1992)\n\u2713 Created feature flag_1f130c9a_10 (1994)\n\u2713 Created feature flag_1f130c9a_11 (1996)\n\u2713 Created feature flag_1f130c9a_2 (1997)\n\u2713 Created feature flag_1f130c9a_3 (1998)\n\u2713 Created feature flag_1f130c9a_4 (1999)\n\u2713 Created feature flag_1f130c9a_5 (2000)\n\u2713 Created feature flag_1f130c9a_6 (2001)\n\u2713 Created feature flag_1f130c9a_7 (2002)\n\u2713 Created feature flag_1f130c9a_8 (2003)\n\u2713 Created feature flag_1f130c9a_9 (2004)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

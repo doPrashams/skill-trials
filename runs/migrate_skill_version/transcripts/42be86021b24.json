@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_688d1156_0:\n  enabled: false\n  value: 'true'\nflag_688d1156_0:\n  enabled: true\n  value: 'true'\nflag_688d1156_1:\n  enabled: true\n  value: plain\nflag_688d1156_10:\n  enabled: true\n  value: beta\nflag_688d1156_11:\n  enabled: false\n  value: '39'\nflag_688d1156_12:\n  enabled: true\n  value: 'true'\nflag_688d1156_2:\n  enabled: false\n  value: '33'\nflag_688d1156_3:\n  enabled: true\n  value: 'true'\nflag_688d1156_4:\n  enabled: true\n  value: gold\nflag_688d1156_5:\n  enabled: false\n  value: '44'\nflag_688d1156_6:\n  enabled: true\n  value: 'true'\nflag_688d1156_7:\n  enabled: true\n  value: beta\nflag_688d1156_8:\n  enabled: false\n  value: '48'\nflag_688d1156_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_688d1156_0=false\nFEATURE_688d1156_1=true\nFEATURE_688d1156_2=true\nFEATURE_688d1156_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_688d1156_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_688d1156\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_688d1156_0 (7713)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         flag_688d1156_1 (7714)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_688d1156_10 (7715)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_688d1156_11 (7716)\nDescription     \nType            standard\nDefault value   39\nEnabled         false\nFeature         flag_688d1156_12 (7717)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_688d1156_2 (7718)\nDescription     \nType            standard\nDefault value   33\nEnabled         false\nFeature         flag_688d1156_3 (7719)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_688d1156_4 (7720)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_688d1156_5 (7721)\nDescription     \nType            standard\nDefault value   44\nEnabled         false\nFeature         flag_688d1156_6 (7722)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_688d1156_7 (7723)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_688d1156_8 (7724)\nDescription     \nType            standard\nDefault value   48\nEnabled         false\nFeature         flag_688d1156_9 (7725)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_688d1156_1 (7726)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_688d1156_2 (7727)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_688d1156_3 (7728)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_688d1156_0 (7713)\n\u2713 Created feature flag_688d1156_1 (7714)\n\u2713 Created feature flag_688d1156_10 (7715)\n\u2713 Created feature flag_688d1156_11 (7716)\n\u2713 Created feature flag_688d1156_12 (7717)\n\u2713 Created feature flag_688d1156_2 (7718)\n\u2713 Created feature flag_688d1156_3 (7719)\n\u2713 Created feature flag_688d1156_4 (7720)\n\u2713 Created feature flag_688d1156_5 (7721)\n\u2713 Created feature flag_688d1156_6 (7722)\n\u2713 Created feature flag_688d1156_7 (7723)\n\u2713 Created feature flag_688d1156_8 (7724)\n\u2713 Created feature flag_688d1156_9 (7725)\nError: POST http://host.docker.internal:8000/api/v1/projects/672/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n\u2713 Created feature FEATURE_688d1156_1 (7726)\n\u2713 Created feature FEATURE_688d1156_2 (7727)\n\u2713 Created feature FEATURE_688d1156_3 (7728)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

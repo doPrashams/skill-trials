@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_cf9c2112_0 (11788)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cf9c2112_1 (11789)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cf9c2112_2 (11790)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cf9c2112_code (11791)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cf9c2112_ld0 (11792)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cf9c2112_ld1 (11793)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_cf9c2112_1 (11794)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_cf9c2112_10 (11795)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_cf9c2112_2 (11796)\nDescription     \nType            standard\nDefault value   14\nEnabled         false\nFeature         flag_cf9c2112_3 (11797)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_cf9c2112_4 (11798)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_cf9c2112_5 (11801)\nDescription     \nType            standard\nDefault value   42\nEnabled         false\nFeature         flag_cf9c2112_6 (11802)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_cf9c2112_7 (11803)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_cf9c2112_8 (11804)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_cf9c2112_9 (11805)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_cf9c2112_0\",\"FEATURE_cf9c2112_1\",\"FEATURE_cf9c2112_2\",\"FEATURE_cf9c2112_code\",\"FEATURE_cf9c2112_ld0\",\"FEATURE_cf9c2112_ld1\",\"flag_cf9c2112_1\",\"flag_cf9c2112_10\",\"flag_cf9c2112_2\",\"flag_cf9c2112_3\",\"flag_cf9c2112_4\",\"flag_cf9c2112_5\",\"flag_cf9c2112_6\",\"flag_cf9c2112_7\",\"flag_cf9c2112_8\",\"flag_cf9c2112_9\"],\"conflicts\":[\"flag_cf9c2112_0\"]}\n\u2713 Created feature FEATURE_cf9c2112_0 (11788)\n\u2713 Created feature FEATURE_cf9c2112_1 (11789)\n\u2713 Created feature FEATURE_cf9c2112_2 (11790)\n\u2713 Created feature FEATURE_cf9c2112_code (11791)\n\u2713 Created feature FEATURE_cf9c2112_ld0 (11792)\n\u2713 Created feature FEATURE_cf9c2112_ld1 (11793)\n\u2713 Created feature flag_cf9c2112_1 (11794)\n\u2713 Created feature flag_cf9c2112_10 (11795)\n\u2713 Created feature flag_cf9c2112_2 (11796)\n\u2713 Created feature flag_cf9c2112_3 (11797)\n\u2713 Created feature flag_cf9c2112_4 (11798)\n\u2713 Created feature flag_cf9c2112_5 (11801)\n\u2713 Created feature flag_cf9c2112_6 (11802)\n\u2713 Created feature flag_cf9c2112_7 (11803)\n\u2713 Created feature flag_cf9c2112_8 (11804)\n\u2713 Created feature flag_cf9c2112_9 (11805)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

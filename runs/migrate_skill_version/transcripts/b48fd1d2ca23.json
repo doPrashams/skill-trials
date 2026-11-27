@@ -1,0 +1,182 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_08342a67_0:\n  enabled: false\n  value: 'true'\nflag_08342a67_0:\n  enabled: true\n  value: 'true'\nflag_08342a67_1:\n  enabled: true\n  value: plain\nflag_08342a67_10:\n  enabled: true\n  value: gold\nflag_08342a67_11:\n  enabled: false\n  value: '26'\nflag_08342a67_2:\n  enabled: false\n  value: '17'\nflag_08342a67_3:\n  enabled: true\n  value: 'false'\nflag_08342a67_4:\n  enabled: true\n  value: beta\nflag_08342a67_5:\n  enabled: false\n  value: '18'\nflag_08342a67_6:\n  enabled: true\n  value: 'true'\nflag_08342a67_7:\n  enabled: true\n  value: plain\nflag_08342a67_8:\n  enabled: false\n  value: '16'\nflag_08342a67_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_08342a67_0=false\nFEATURE_08342a67_1=false\nFEATURE_08342a67_2=true\nFEATURE_08342a67_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_08342a67_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_08342a67\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 48: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_08342a67_0 --value false\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: POST http://host.docker.internal:8000/api/v1/projects/372/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_1 (4543)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_08342a67_1 (4543)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_2 (4544)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_08342a67_2 (4544)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_3 (4545)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_08342a67_3 (4545)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_4 (4546)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\n\u2713 Created feature flag_08342a67_4 (4546)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_6 (4547)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_08342a67_6 (4547)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_7 (4548)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_08342a67_7 (4548)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_8 (4549)\nDescription     \nType            standard\nDefault value   16\nEnabled         true\n\u2713 Created feature flag_08342a67_8 (4549)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_9 (4550)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_08342a67_9 (4550)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_10 (4551)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n\u2713 Created feature flag_08342a67_10 (4551)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_08342a67_11 (4552)\nDescription     \nType            standard\nDefault value   26\nEnabled         true\n\u2713 Created feature flag_08342a67_11 (4552)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_d2736766_0:\n  enabled: true\n  value: 'false'\nflag_d2736766_0:\n  enabled: true\n  value: 'false'\nflag_d2736766_1:\n  enabled: true\n  value: gold\nflag_d2736766_2:\n  enabled: false\n  value: '42'\nflag_d2736766_3:\n  enabled: true\n  value: 'false'\nflag_d2736766_4:\n  enabled: true\n  value: plain\nflag_d2736766_5:\n  enabled: false\n  value: '42'\nflag_d2736766_6:\n  enabled: true\n  value: 'true'\nflag_d2736766_7:\n  enabled: true\n  value: gold\nflag_d2736766_8:\n  enabled: false\n  value: '31'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_d2736766_0=true\nFEATURE_d2736766_1=true\nFEATURE_d2736766_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_d2736766_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_d2736766\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_d2736766_0 (4712)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_d2736766_1 (4713)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_d2736766_2 (4714)\nDescription     \nType            standard\nDefault value   42\nEnabled         false\nFeature         flag_d2736766_3 (4715)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_d2736766_4 (4716)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_d2736766_5 (4718)\nDescription     \nType            standard\nDefault value   42\nEnabled         false\nFeature         flag_d2736766_6 (4720)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_d2736766_7 (4722)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_d2736766_8 (4724)\nDescription     \nType            standard\nDefault value   31\nEnabled         false\nFeature         FEATURE_d2736766_1 (4726)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_d2736766_2 (4728)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_d2736766_0 (4712)\n\u2713 Created feature flag_d2736766_1 (4713)\n\u2713 Created feature flag_d2736766_2 (4714)\n\u2713 Created feature flag_d2736766_3 (4715)\n\u2713 Created feature flag_d2736766_4 (4716)\n\u2713 Created feature flag_d2736766_5 (4718)\n\u2713 Created feature flag_d2736766_6 (4720)\n\u2713 Created feature flag_d2736766_7 (4722)\n\u2713 Created feature flag_d2736766_8 (4724)\n\u2713 Created feature FEATURE_d2736766_1 (4726)\n\u2713 Created feature FEATURE_d2736766_2 (4728)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

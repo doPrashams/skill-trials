@@ -1,0 +1,6 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Flagsmith/flagsmith-cli/v2.0.0/schema/flagsmith.json",
+  "project": 1,
+  "environment": "QN2P7Rd8SA5GEWgBBS57sF",
+  "apiUrl": "http://localhost:8000"
+}

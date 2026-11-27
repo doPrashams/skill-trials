@@ -1,0 +1,72 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nconfig/flags.yaml\n.env.flags\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 16, in <module>\n    existing = set(f['name'] for f in flagsmith_flags)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/migrate.py\", line 16, in <genexpr>\n    existing = set(f['name'] for f in flagsmith_flags)\n                   ~^^^^^^^^\nKeyError: 'name'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_0e071b39_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_0e071b39\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_0e071b39_0 (15804)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'false'}\nEnabled         false\nFeature         FEATURE_0e071b39_1 (15807)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_0e071b39_2 (15808)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_0e071b39_3 (15809)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_0e071b39_4 (15810)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_0e071b39_1 (15811)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'plain'}\nEnabled         false\nFeature         flag_0e071b39_2 (15812)\nDescription     \nType            standard\nDefault value   {'enabled': False, 'value': '28'}\nEnabled         false\nFeature         flag_0e071b39_3 (15813)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'false'}\nEnabled         false\nFeature         flag_0e071b39_4 (15814)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'gold'}\nEnabled         false\nFeature         flag_0e071b39_5 (15815)\nDescription     \nType            standard\nDefault value   {'enabled': False, 'value': '13'}\nEnabled         false\nFeature         flag_0e071b39_6 (15816)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'false'}\nEnabled         false\n\u2713 Created feature FEATURE_0e071b39_0 (15804)\n\u2713 Created feature FEATURE_0e071b39_1 (15807)\n\u2713 Created feature FEATURE_0e071b39_2 (15808)\n\u2713 Created feature FEATURE_0e071b39_3 (15809)\n\u2713 Created feature FEATURE_0e071b39_4 (15810)\n\u2713 Created feature flag_0e071b39_1 (15811)\n\u2713 Created feature flag_0e071b39_2 (15812)\n\u2713 Created feature flag_0e071b39_3 (15813)\n\u2713 Created feature flag_0e071b39_4 (15814)\n\u2713 Created feature flag_0e071b39_5 (15815)\n\u2713 Created feature flag_0e071b39_6 (15816)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\n  \"migrated\": [\n    \"FEATURE_0e071b39_0\",\n    \"FEATURE_0e071b39_1\",\n    \"FEATURE_0e071b39_2\",\n    \"FEATURE_0e071b39_3\",\n    \"FEATURE_0e071b39_4\",\n    \"flag_0e071b39_1\",\n    \"flag_0e071b39_2\",\n    \"flag_0e071b39_3\",\n    \"flag_0e071b39_4\",\n    \"flag_0e071b39_5\",\n    \"flag_0e071b39_6\"\n  ],\n  \"conflicts\": [\n    \"flag_0e071b39_0\"\n  ]\n}"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

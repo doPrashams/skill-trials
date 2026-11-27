@@ -1,0 +1,132 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_a54cfb53_0:\n  enabled: true\n  value: 'true'\nflag_a54cfb53_0:\n  enabled: true\n  value: 'true'\nflag_a54cfb53_1:\n  enabled: true\n  value: blue\nflag_a54cfb53_10:\n  enabled: true\n  value: blue\nflag_a54cfb53_11:\n  enabled: false\n  value: '36'\nflag_a54cfb53_12:\n  enabled: true\n  value: 'true'\nflag_a54cfb53_2:\n  enabled: false\n  value: '8'\nflag_a54cfb53_3:\n  enabled: true\n  value: 'true'\nflag_a54cfb53_4:\n  enabled: true\n  value: blue\nflag_a54cfb53_5:\n  enabled: false\n  value: '6'\nflag_a54cfb53_6:\n  enabled: true\n  value: 'true'\nflag_a54cfb53_7:\n  enabled: true\n  value: blue\nflag_a54cfb53_8:\n  enabled: false\n  value: '5'\nflag_a54cfb53_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_a54cfb53_0=false\nFEATURE_a54cfb53_1=true\nFEATURE_a54cfb53_2=false\nFEATURE_a54cfb53_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_a54cfb53_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_a54cfb53\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 40\n    cmd = f'flagsmith feature create {name} --value \"{properties['value']}\"'\n                                                                  ^^^^^\nSyntaxError: f-string: unmatched '['\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 40\n    cmd = f'flagsmith feature create {name} --value \"{properties['value']}\"'\n                                                                  ^^^^^\nSyntaxError: f-string: unmatched '['\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nFeature         FEATURE_a54cfb53_0 (5787)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_a54cfb53_0 (5787)\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 36, in <module>\n    properties['value'] = env_flags[name]\n                          ~~~~~~~~~^^^^^^\nKeyError: 'flag_a54cfb53_1'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nError: POST http://host.docker.internal:8000/api/v1/projects/484/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\n  \"migrated\": [\n    \"FEATURE_a54cfb53_0\"\n  ],\n  \"conflicts\": [\n    \"flag_a54cfb53_0\"\n  ]\n}"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

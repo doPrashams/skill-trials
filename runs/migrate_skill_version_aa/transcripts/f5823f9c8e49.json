@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_b83b2fd6_0 (1944)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_b83b2fd6_1 (1945)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_b83b2fd6_2 (1946)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_b83b2fd6_1 (1947)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_b83b2fd6_10 (1948)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_b83b2fd6_11 (1949)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_b83b2fd6_12 (1950)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b83b2fd6_2 (1951)\nDescription     \nType            standard\nDefault value   13\nEnabled         false\nFeature         flag_b83b2fd6_3 (1952)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_b83b2fd6_4 (1954)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_b83b2fd6_5 (1956)\nDescription     \nType            standard\nDefault value   37\nEnabled         false\nFeature         flag_b83b2fd6_6 (1958)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b83b2fd6_7 (1960)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_b83b2fd6_8 (1962)\nDescription     \nType            standard\nDefault value   29\nEnabled         false\nFeature         flag_b83b2fd6_9 (1964)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_b83b2fd6_0\",\"FEATURE_b83b2fd6_1\",\"FEATURE_b83b2fd6_2\",\"flag_b83b2fd6_1\",\"flag_b83b2fd6_10\",\"flag_b83b2fd6_11\",\"flag_b83b2fd6_12\",\"flag_b83b2fd6_2\",\"flag_b83b2fd6_3\",\"flag_b83b2fd6_4\",\"flag_b83b2fd6_5\",\"flag_b83b2fd6_6\",\"flag_b83b2fd6_7\",\"flag_b83b2fd6_8\",\"flag_b83b2fd6_9\"],\"conflicts\":[\"flag_b83b2fd6_0\"]}\n\u2713 Created feature FEATURE_b83b2fd6_0 (1944)\n\u2713 Created feature FEATURE_b83b2fd6_1 (1945)\n\u2713 Created feature FEATURE_b83b2fd6_2 (1946)\n\u2713 Created feature flag_b83b2fd6_1 (1947)\n\u2713 Created feature flag_b83b2fd6_10 (1948)\n\u2713 Created feature flag_b83b2fd6_11 (1949)\n\u2713 Created feature flag_b83b2fd6_12 (1950)\n\u2713 Created feature flag_b83b2fd6_2 (1951)\n\u2713 Created feature flag_b83b2fd6_3 (1952)\n\u2713 Created feature flag_b83b2fd6_4 (1954)\n\u2713 Created feature flag_b83b2fd6_5 (1956)\n\u2713 Created feature flag_b83b2fd6_6 (1958)\n\u2713 Created feature flag_b83b2fd6_7 (1960)\n\u2713 Created feature flag_b83b2fd6_8 (1962)\n\u2713 Created feature flag_b83b2fd6_9 (1964)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_01a42bf4_0:\n  enabled: false\n  value: 'false'\nflag_01a42bf4_0:\n  enabled: true\n  value: 'true'\nflag_01a42bf4_1:\n  enabled: true\n  value: blue\nflag_01a42bf4_10:\n  enabled: true\n  value: gold\nflag_01a42bf4_11:\n  enabled: false\n  value: '5'\nflag_01a42bf4_12:\n  enabled: true\n  value: 'true'\nflag_01a42bf4_2:\n  enabled: false\n  value: '49'\nflag_01a42bf4_3:\n  enabled: true\n  value: 'false'\nflag_01a42bf4_4:\n  enabled: true\n  value: beta\nflag_01a42bf4_5:\n  enabled: false\n  value: '16'\nflag_01a42bf4_6:\n  enabled: true\n  value: 'true'\nflag_01a42bf4_7:\n  enabled: true\n  value: gold\nflag_01a42bf4_8:\n  enabled: false\n  value: '44'\nflag_01a42bf4_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_01a42bf4_0=true\nFEATURE_01a42bf4_1=false\nFEATURE_01a42bf4_2=true\nFEATURE_01a42bf4_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_01a42bf4_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_01a42bf4\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nimport yaml\nimport json\n\nflags_yaml = \nbash: line 5: FEATURE_01a42bf4_0:: command not found\nbash: line 6: enabled:: command not found\nbash: line 7: value:: command not found\nbash: line 8: flag_01a42bf4_0:: command not found\nbash: line 9: enabled:: command not found\nbash: line 10: value:: command not found\nbash: line 11: flag_01a42bf4_1:: command not found\nbash: line 12: enabled:: command not found\nbash: line 13: value:: command not found\nbash: line 14: flag_01a42bf4_10:: command not found\nbash: line 15: enabled:: command not found\nbash: line 16: value:: command not found\nbash: line 17: flag_01a42bf4_11:: command not found\nbash: line 18: enabled:: command not found\nbash: line 19: value:: command not found\nbash: line 20: flag_01a42bf4_12:: command not found\nbash: line 21: enabled:: command not found\nbash: line 22: value:: command not found\nbash: line 23: flag_01a42bf4_2:: command not found\nbash: line 24: enabled:: command not found\nbash: line 25: value:: command not found\nbash: line 26: flag_01a42bf4_3:: command not found\nbash: line 27: enabled:: command not found\nbash: line 28: value:: command not found\nbash: line 29: flag_01a42bf4_4:: command not found\nbash: line 30: enabled:: command not found\nbash: line 31: value:: command not found\nbash: line 32: flag_01a42bf4_5:: command not found\nbash: line 33: enabled:: command not found\nbash: line 34: value:: command not found\nbash: line 35: flag_01a42bf4_6:: command not found\nbash: line 36: enabled:: command not found\nbash: line 37: value:: command not found\nbash: line 38: flag_01a42bf4_7:: command not found\nbash: line 39: enabled:: command not found\nbash: line 40: value:: command not found\nbash: line 41: flag_01a42bf4_8:: command not found\nbash: line 42: enabled:: command not found\nbash: line 43: value:: command not found\nbash: line 44: flag_01a42bf4_9:: command not found\nbash: line 45: enabled:: command not found\nbash: line 46: value:: command not found\nbash: line 49: $'\\n\\nenv_flags = ': command not found\nbash: line 56: $'\\n\\nflagsmith_flags = json.loads([': command not found\nbash: line 57: {feature:: command not found\nbash: line 58: {feature:: command not found\nbash: line 59: ]: command not found\nbash: -c: line 81: syntax error near unexpected token `('\nbash: -c: line 81: `    # Check if there's an entry in the env flags (if applicable)'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 57, in <module>\n    flagsmith_flags = json.loads('''[\n                      ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 57, in <module>\n    flagsmith_flags = json.loads('''[\n                      ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 57, in <module>\n    flagsmith_flags = json.loads('[{feature: flag_01a42bf4_0, enabled: false, value: preseeded},{feature: existing_01a42bf4, enabled: true, value: keep}]')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 3 (char 2)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_01a42bf4_0 (5002)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         flag_01a42bf4_1 (5003)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_01a42bf4_10 (5004)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_01a42bf4_11 (5005)\nDescription     \nType            standard\nDefault value   5\nEnabled         false\nFeature         flag_01a42bf4_12 (5006)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_01a42bf4_2 (5007)\nDescription     \nType            standard\nDefault value   49\nEnabled         false\nFeature         flag_01a42bf4_3 (5008)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_01a42bf4_4 (5009)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_01a42bf4_5 (5010)\nDescription     \nType            standard\nDefault value   16\nEnabled         false\nFeature         flag_01a42bf4_6 (5011)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_01a42bf4_7 (5012)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_01a42bf4_8 (5013)\nDescription     \nType            standard\nDefault value   44\nEnabled         false\nFeature         flag_01a42bf4_9 (5014)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_01a42bf4_0 (5002)\n\u2713 Created feature flag_01a42bf4_1 (5003)\n\u2713 Created feature flag_01a42bf4_10 (5004)\n\u2713 Created feature flag_01a42bf4_11 (5005)\n\u2713 Created feature flag_01a42bf4_12 (5006)\n\u2713 Created feature flag_01a42bf4_2 (5007)\n\u2713 Created feature flag_01a42bf4_3 (5008)\n\u2713 Created feature flag_01a42bf4_4 (5009)\n\u2713 Created feature flag_01a42bf4_5 (5010)\n\u2713 Created feature flag_01a42bf4_6 (5011)\n\u2713 Created feature flag_01a42bf4_7 (5012)\n\u2713 Created feature flag_01a42bf4_8 (5013)\n\u2713 Created feature flag_01a42bf4_9 (5014)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

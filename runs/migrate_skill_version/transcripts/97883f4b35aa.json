@@ -1,0 +1,67 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_b5df9aa0_0\",\"enabled\":false,\"value\":\"false\"},{\"name\":\"FEATURE_b5df9aa0_1\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_b5df9aa0_2\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_b5df9aa0_1\",\"enabled\":true,\"value\":\"blue\"},{\"name\":\"flag_b5df9aa0_2\",\"enabled\":false,\"value\":\"44\"},{\"name\":\"flag_b5df9aa0_3\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_b5df9aa0_4\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_b5df9aa0_5\",\"enabled\":false,\"value\":\"33\"},{\"name\":\"flag_b5df9aa0_6\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_b5df9aa0_7\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_b5df9aa0_8\",\"enabled\":false,\"value\":\"20\"}],\"conflicts\":[\"flag_b5df9aa0_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_b5df9aa0_0 (7774)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_b5df9aa0_1 (7775)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_b5df9aa0_2 (7776)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b5df9aa0_1 (7777)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_b5df9aa0_2 (7778)\nDescription     \nType            standard\nDefault value   44\nEnabled         false\nFeature         flag_b5df9aa0_3 (7779)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_b5df9aa0_4 (7780)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_b5df9aa0_5 (7781)\nDescription     \nType            standard\nDefault value   33\nEnabled         false\nFeature         flag_b5df9aa0_6 (7782)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_b5df9aa0_7 (7783)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_b5df9aa0_8 (7784)\nDescription     \nType            standard\nDefault value   20\nEnabled         false\n{\"migrated\":[\"FEATURE_b5df9aa0_0\",\"FEATURE_b5df9aa0_1\",\"FEATURE_b5df9aa0_2\",\"flag_b5df9aa0_1\",\"flag_b5df9aa0_2\",\"flag_b5df9aa0_3\",\"flag_b5df9aa0_4\",\"flag_b5df9aa0_5\",\"flag_b5df9aa0_6\",\"flag_b5df9aa0_7\",\"flag_b5df9aa0_8\"],\"conflicts\":[\"flag_b5df9aa0_0\"]}\n\u2713 Created feature FEATURE_b5df9aa0_0 (7774)\n\u2713 Created feature FEATURE_b5df9aa0_1 (7775)\n\u2713 Created feature FEATURE_b5df9aa0_2 (7776)\n\u2713 Created feature flag_b5df9aa0_1 (7777)\n\u2713 Created feature flag_b5df9aa0_2 (7778)\n\u2713 Created feature flag_b5df9aa0_3 (7779)\n\u2713 Created feature flag_b5df9aa0_4 (7780)\n\u2713 Created feature flag_b5df9aa0_5 (7781)\n\u2713 Created feature flag_b5df9aa0_6 (7782)\n\u2713 Created feature flag_b5df9aa0_7 (7783)\n\u2713 Created feature flag_b5df9aa0_8 (7784)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

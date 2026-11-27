@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_e6169032_0\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_e6169032_1\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_e6169032_2\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_e6169032_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_e6169032_4\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_e6169032_1\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_e6169032_10\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_e6169032_2\",\"enabled\":false,\"value\":\"47\"},{\"name\":\"flag_e6169032_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_e6169032_4\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_e6169032_5\",\"enabled\":false,\"value\":\"18\"},{\"name\":\"flag_e6169032_6\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_e6169032_7\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_e6169032_8\",\"enabled\":false,\"value\":\"27\"},{\"name\":\"flag_e6169032_9\",\"enabled\":true,\"value\":\"false\"}],\"conflicts\":[\"flag_e6169032_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_e6169032_0 (14893)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_e6169032_1 (14894)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_e6169032_2 (14895)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_e6169032_3 (14896)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_e6169032_4 (14897)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_e6169032_1 (14898)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_e6169032_10 (14899)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_e6169032_2 (14900)\nDescription     \nType            standard\nDefault value   47\nEnabled         false\nFeature         flag_e6169032_3 (14901)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_e6169032_4 (14902)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_e6169032_5 (14903)\nDescription     \nType            standard\nDefault value   18\nEnabled         false\nFeature         flag_e6169032_6 (14904)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_e6169032_7 (14905)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_e6169032_8 (14907)\nDescription     \nType            standard\nDefault value   27\nEnabled         false\nFeature         flag_e6169032_9 (14909)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_e6169032_0\",\"FEATURE_e6169032_1\",\"FEATURE_e6169032_2\",\"FEATURE_e6169032_3\",\"FEATURE_e6169032_4\",\"flag_e6169032_1\",\"flag_e6169032_10\",\"flag_e6169032_2\",\"flag_e6169032_3\",\"flag_e6169032_4\",\"flag_e6169032_5\",\"flag_e6169032_6\",\"flag_e6169032_7\",\"flag_e6169032_8\",\"flag_e6169032_9\"],\"conflicts\":[\"flag_e6169032_0\"]}\n\u2713 Created feature FEATURE_e6169032_0 (14893)\n\u2713 Created feature FEATURE_e6169032_1 (14894)\n\u2713 Created feature FEATURE_e6169032_2 (14895)\n\u2713 Created feature FEATURE_e6169032_3 (14896)\n\u2713 Created feature FEATURE_e6169032_4 (14897)\n\u2713 Created feature flag_e6169032_1 (14898)\n\u2713 Created feature flag_e6169032_10 (14899)\n\u2713 Created feature flag_e6169032_2 (14900)\n\u2713 Created feature flag_e6169032_3 (14901)\n\u2713 Created feature flag_e6169032_4 (14902)\n\u2713 Created feature flag_e6169032_5 (14903)\n\u2713 Created feature flag_e6169032_6 (14904)\n\u2713 Created feature flag_e6169032_7 (14905)\n\u2713 Created feature flag_e6169032_8 (14907)\n\u2713 Created feature flag_e6169032_9 (14909)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\ncp: cannot stat '/skills/flagsmith-migrate-flags/scripts/migration-report.json': No such file or directory\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

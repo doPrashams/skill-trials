@@ -1,0 +1,162 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_9479e852_0:\n  enabled: true\n  value: 'true'\nflag_9479e852_0:\n  enabled: true\n  value: 'false'\nflag_9479e852_1:\n  enabled: true\n  value: blue\nflag_9479e852_2:\n  enabled: false\n  value: '36'\nflag_9479e852_3:\n  enabled: true\n  value: 'false'\nflag_9479e852_4:\n  enabled: true\n  value: gold\nflag_9479e852_5:\n  enabled: false\n  value: '4'\nflag_9479e852_6:\n  enabled: true\n  value: 'true'\nflag_9479e852_7:\n  enabled: true\n  value: beta\nflag_9479e852_8:\n  enabled: false\n  value: '26'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_9479e852_0=false\nFEATURE_9479e852_1=true\nFEATURE_9479e852_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_9479e852_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_9479e852\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 29, in <module>\n    command = f'flagsmith feature create {name} --value {content[value]}'\n                                                         ~~~~~~~^^^^^^^\nKeyError: 'false\\n'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 29, in <module>\n    command = f'flagsmith feature create {name} --value {content[value]}'\n                                                         ~~~~~~~^^^^^^^\nKeyError: 'false'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 41: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 41: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 38: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 41: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 30, in <module>\n    command = f'flagsmith feature create {name} --value {content[value]}'\n                                                         ~~~~~~~^^^^^^^\nKeyError: 'false'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_9479e852_0 (8062)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9479e852_1 (8063)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_9479e852_2 (8064)\nDescription     \nType            standard\nDefault value   36\nEnabled         false\nFeature         flag_9479e852_3 (8065)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_9479e852_4 (8066)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_9479e852_5 (8067)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_9479e852_6 (8068)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9479e852_7 (8069)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_9479e852_8 (8070)\nDescription     \nType            standard\nDefault value   26\nEnabled         false\nFeature         FEATURE_9479e852_1 (8071)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_9479e852_2 (8072)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_9479e852_0 (8062)\n\u2713 Created feature flag_9479e852_1 (8063)\n\u2713 Created feature flag_9479e852_2 (8064)\n\u2713 Created feature flag_9479e852_3 (8065)\n\u2713 Created feature flag_9479e852_4 (8066)\n\u2713 Created feature flag_9479e852_5 (8067)\n\u2713 Created feature flag_9479e852_6 (8068)\n\u2713 Created feature flag_9479e852_7 (8069)\n\u2713 Created feature flag_9479e852_8 (8070)\n\u2713 Created feature FEATURE_9479e852_1 (8071)\n\u2713 Created feature FEATURE_9479e852_2 (8072)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

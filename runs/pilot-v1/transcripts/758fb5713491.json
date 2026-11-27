@@ -1,0 +1,252 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: unknown command \"migrate\" for \"flagsmith\"\nRun 'flagsmith --help' for usage.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=127\nbash: line 1: flagsmith-cli: command not found\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: unknown command \"migrate\" for \"flagsmith\"\nRun 'flagsmith --help' for usage.\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: unknown command \"migrate-legacy\" for \"flagsmith\"\nRun 'flagsmith --help' for usage.\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nThe Flagsmith command-line interface\n\nUsage:\n  flagsmith [command] [flags]\n\nAvailable Commands:\n  api          Call the Flagsmith API with the CLI's credentials\n  auth         Inspect and manage authentication\n  completion   Generate the autocompletion script for the specified shell\n  config       Show the resolved context and where each value comes from\n  environment  Manage environments in the current project\n  evaluate     Show the flags an SDK resolves for the current environment\n  feature      Manage features in the current project\n  flag         Inspect feature flags in the current environment\n  help         Help about any command\n  init         Bind this directory to a Flagsmith project (writes flagsmith.json)\n  login        Log in to Flagsmith in your browser\n  logout       Log out of an instance and revoke the stored session\n  organisation Manage organisations\n  project      Manage projects\n  segment      Manage segments in the current project\n\nFlags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n  -h, --help                  help for flagsmith\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n  -v, --version               version for flagsmith\n      --yes                   answer confirmations affirmatively\n\nUse \"flagsmith [command] --help\" for more information about a command.\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\u2713 Verified access to project 59\n\u2713 Wrote flagsmith.json\nYou're all set! Try:\n  flagsmith flag list\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_657a4255_0:\n  enabled: true\n  value: 'true'\nflag_657a4255_0:\n  enabled: true\n  value: 'true'\nflag_657a4255_1:\n  enabled: true\n  value: plain\nflag_657a4255_10:\n  enabled: true\n  value: blue\nflag_657a4255_11:\n  enabled: false\n  value: '3'\nflag_657a4255_12:\n  enabled: true\n  value: 'true'\nflag_657a4255_2:\n  enabled: false\n  value: '15'\nflag_657a4255_3:\n  enabled: true\n  value: 'false'\nflag_657a4255_4:\n  enabled: true\n  value: beta\nflag_657a4255_5:\n  enabled: false\n  value: '36'\nflag_657a4255_6:\n  enabled: true\n  value: 'false'\nflag_657a4255_7:\n  enabled: true\n  value: blue\nflag_657a4255_8:\n  enabled: false\n  value: '39'\nflag_657a4255_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_657a4255_0=false\nFEATURE_657a4255_1=false\nFEATURE_657a4255_2=false\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=4\nparse error: Unmatched '}' at line 25, column 149\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=4\nparse error: Unmatched '}' at line 25, column 150\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\n  \"config\": {\n    \"FEATURE_657a4255_0\": {\n      \"enabled\": true\n    },\n    \"FEATURE_657a4255_1\": {\n      \"enabled\": false\n    },\n    \"FEATURE_657a4255_2\": {\n      \"enabled\": false\n    }\n  }\n}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=5\njq: error (at <unknown>): null (null) has no keys\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\n  \"migrated\": []\n}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nManaging Migration...\nError: unknown command \"import\" for \"flagsmith\"\nRun 'flagsmith --help' for usage.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nError: unknown flag: --name\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nError: unknown flag: --name\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nError: unknown flag: --name\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nError: unknown flag: --name\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_657a4255_0 (220)\nDescription     \nType            standard\nDefault value   -\nEnabled         true\n\u2713 Created feature FEATURE_657a4255_0 (220)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_657a4255_1 (221)\nDescription     \nType            standard\nDefault value   -\nEnabled         false\n\u2713 Created feature FEATURE_657a4255_1 (221)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_657a4255_2 (222)\nDescription     \nType            standard\nDefault value   -\nEnabled         false\n\u2713 Created feature FEATURE_657a4255_2 (222)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

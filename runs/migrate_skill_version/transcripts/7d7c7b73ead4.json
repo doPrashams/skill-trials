@@ -1,0 +1,122 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_bd8b543c_0:\n  enabled: true\n  value: 'true'\nflag_bd8b543c_0:\n  enabled: true\n  value: 'true'\nflag_bd8b543c_1:\n  enabled: true\n  value: gold\nflag_bd8b543c_10:\n  enabled: true\n  value: beta\nflag_bd8b543c_11:\n  enabled: false\n  value: '16'\nflag_bd8b543c_2:\n  enabled: false\n  value: '14'\nflag_bd8b543c_3:\n  enabled: true\n  value: 'true'\nflag_bd8b543c_4:\n  enabled: true\n  value: blue\nflag_bd8b543c_5:\n  enabled: false\n  value: '4'\nflag_bd8b543c_6:\n  enabled: true\n  value: 'true'\nflag_bd8b543c_7:\n  enabled: true\n  value: beta\nflag_bd8b543c_8:\n  enabled: false\n  value: '18'\nflag_bd8b543c_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_bd8b543c_0=false\nFEATURE_bd8b543c_1=false\nFEATURE_bd8b543c_2=true\nFEATURE_bd8b543c_3=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_bd8b543c_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_bd8b543c\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 30, in <module>\n    enabled = flag_info[enabled]\n                        ^^^^^^^\nNameError: name 'enabled' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nError: accepts 1 arg(s), received 0\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\nError: accepts 1 arg(s), received 0\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\nError: accepts 1 arg(s), received 0\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --va\n...truncated..."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nRunning command: flagsmith feature create FEATURE_bd8b543c_0 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_0 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_1 --value gold --enabled\nRunning command: flagsmith feature create flag_bd8b543c_10 --value beta --enabled\nRunning command: flagsmith feature create flag_bd8b543c_11 --value 16\nRunning command: flagsmith feature create flag_bd8b543c_2 --value 14\nRunning command: flagsmith feature create flag_bd8b543c_3 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_4 --value blue --enabled\nRunning command: flagsmith feature create flag_bd8b543c_5 --value 4\nRunning command: flagsmith feature create flag_bd8b543c_6 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_7 --value beta --enabled\nRunning command: flagsmith feature create flag_bd8b543c_8 --value 18\nRunning command: flagsmith feature create flag_bd8b543c_9 --value true --enabled\nError: accepts 1 arg(s), received 0\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\nError: accepts 1 arg(s), received 0\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open \n...truncated..."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_bd8b543c_0 (4919)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_bd8b543c_1 (4920)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_bd8b543c_10 (4921)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_bd8b543c_11 (4922)\nDescription     \nType            standard\nDefault value   16\nEnabled         false\nFeature         flag_bd8b543c_2 (4923)\nDescription     \nType            standard\nDefault value   14\nEnabled         false\nFeature         flag_bd8b543c_3 (4924)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_bd8b543c_4 (4925)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_bd8b543c_5 (4926)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_bd8b543c_6 (4928)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_bd8b543c_7 (4930)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_bd8b543c_8 (4932)\nDescription     \nType            standard\nDefault value   18\nEnabled         false\nFeature         flag_bd8b543c_9 (4934)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nRunning command: flagsmith feature create FEATURE_bd8b543c_0 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_0 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_1 --value gold --enabled\nRunning command: flagsmith feature create flag_bd8b543c_10 --value beta --enabled\nRunning command: flagsmith feature create flag_bd8b543c_11 --value 16\nRunning command: flagsmith feature create flag_bd8b543c_2 --value 14\nRunning command: flagsmith feature create flag_bd8b543c_3 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_4 --value blue --enabled\nRunning command: flagsmith feature create flag_bd8b543c_5 --value 4\nRunning command: flagsmith feature create flag_bd8b543c_6 --value true --enabled\nRunning command: flagsmith feature create flag_bd8b543c_7 --value beta --enabled\nRunning command: flagsmith feature create flag_bd8b543c_8 --value 18\nRunning command: flagsmith feature create flag_bd8b543c_9 --value true --enabled\n\u2713 Created feature FEATURE_bd8b543c_0 (4919)\nError: POST http://host.docker.internal:8000/api/v1/projects/404/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n\u2713 Created feature flag_bd8b543c_1 (4920)\n\u2713 Created feature flag_bd8b543c_10 (4921)\n\u2713 Created feature flag_bd8b543c_11 (4922)\n\u2713 Created feature flag_bd8b543c_2 (4923)\n\u2713 Created feature flag_bd8b543c_3 (4924)\n\u2713 Created feature flag_bd8b543c_4 (4925)\n\u2713 Created feature flag_bd8b543c_5 (4926)\n\u2713 Created feature flag_bd8b543c_6 (4928)\n\u2713 Created feature flag_bd8b543c_7 (4930)\n\u2713 Created feature flag_bd8b543c_8 (4932)\n\u2713 Created feature flag_bd8b543c_9 (4934)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

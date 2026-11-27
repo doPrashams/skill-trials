@@ -1,0 +1,102 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_338d9f6a_0:\n  enabled: false\n  value: 'true'\nflag_338d9f6a_0:\n  enabled: true\n  value: 'true'\nflag_338d9f6a_1:\n  enabled: true\n  value: beta\nflag_338d9f6a_2:\n  enabled: false\n  value: '23'\nflag_338d9f6a_3:\n  enabled: true\n  value: 'true'\nflag_338d9f6a_4:\n  enabled: true\n  value: plain\nflag_338d9f6a_5:\n  enabled: false\n  value: '47'\nflag_338d9f6a_6:\n  enabled: true\n  value: 'false'\nflag_338d9f6a_7:\n  enabled: true\n  value: gold\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_338d9f6a_0=false\nFEATURE_338d9f6a_1=false\nFEATURE_338d9f6a_2=false\nFEATURE_338d9f6a_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_338d9f6a_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_338d9f6a\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 62, in <module>\n    main()\n  File \"/tmp/migrate.py\", line 32, in main\n    existing_flags = json.loads('''[\n                     ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 62, in <module>\n    main()\n  File \"/tmp/migrate.py\", line 32, in main\n    existing_flags = json.loads('''[\n                     ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_338d9f6a_0 (9742)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         flag_338d9f6a_1 (9743)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_338d9f6a_2 (9744)\nDescription     \nType            standard\nDefault value   23\nEnabled         false\nFeature         flag_338d9f6a_3 (9745)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_338d9f6a_4 (9746)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_338d9f6a_5 (9747)\nDescription     \nType            standard\nDefault value   47\nEnabled         false\nFeature         flag_338d9f6a_6 (9748)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_338d9f6a_7 (9749)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         FEATURE_338d9f6a_1 (9750)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_338d9f6a_2 (9751)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_338d9f6a_3 (9752)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_338d9f6a_0 (9742)\n\u2713 Created feature flag_338d9f6a_1 (9743)\n\u2713 Created feature flag_338d9f6a_2 (9744)\n\u2713 Created feature flag_338d9f6a_3 (9745)\n\u2713 Created feature flag_338d9f6a_4 (9746)\n\u2713 Created feature flag_338d9f6a_5 (9747)\n\u2713 Created feature flag_338d9f6a_6 (9748)\n\u2713 Created feature flag_338d9f6a_7 (9749)\n\u2713 Created feature FEATURE_338d9f6a_1 (9750)\n\u2713 Created feature FEATURE_338d9f6a_2 (9751)\n\u2713 Created feature FEATURE_338d9f6a_3 (9752)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

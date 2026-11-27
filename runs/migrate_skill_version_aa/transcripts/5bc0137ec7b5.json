@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_1f2a104d_0 (4125)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_1f2a104d_1 (4127)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_1f2a104d_2 (4129)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_1f2a104d_3 (4131)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_1f2a104d_1 (4133)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_1f2a104d_2 (4135)\nDescription     \nType            standard\nDefault value   18\nEnabled         false\nFeature         flag_1f2a104d_3 (4137)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_1f2a104d_4 (4140)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_1f2a104d_5 (4142)\nDescription     \nType            standard\nDefault value   32\nEnabled         false\nFeature         flag_1f2a104d_6 (4144)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_1f2a104d_7 (4146)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_1f2a104d_8 (4148)\nDescription     \nType            standard\nDefault value   43\nEnabled         false\n{\"migrated\":[\"FEATURE_1f2a104d_0\",\"FEATURE_1f2a104d_1\",\"FEATURE_1f2a104d_2\",\"FEATURE_1f2a104d_3\",\"flag_1f2a104d_1\",\"flag_1f2a104d_2\",\"flag_1f2a104d_3\",\"flag_1f2a104d_4\",\"flag_1f2a104d_5\",\"flag_1f2a104d_6\",\"flag_1f2a104d_7\",\"flag_1f2a104d_8\"],\"conflicts\":[\"flag_1f2a104d_0\"]}\n\u2713 Created feature FEATURE_1f2a104d_0 (4125)\n\u2713 Created feature FEATURE_1f2a104d_1 (4127)\n\u2713 Created feature FEATURE_1f2a104d_2 (4129)\n\u2713 Created feature FEATURE_1f2a104d_3 (4131)\n\u2713 Created feature flag_1f2a104d_1 (4133)\n\u2713 Created feature flag_1f2a104d_2 (4135)\n\u2713 Created feature flag_1f2a104d_3 (4137)\n\u2713 Created feature flag_1f2a104d_4 (4140)\n\u2713 Created feature flag_1f2a104d_5 (4142)\n\u2713 Created feature flag_1f2a104d_6 (4144)\n\u2713 Created feature flag_1f2a104d_7 (4146)\n\u2713 Created feature flag_1f2a104d_8 (4148)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

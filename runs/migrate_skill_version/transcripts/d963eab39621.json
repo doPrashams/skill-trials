@@ -1,0 +1,182 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_9c4d6cbb_0:\n  enabled: true\n  value: 'true'\nflag_9c4d6cbb_0:\n  enabled: true\n  value: 'false'\nflag_9c4d6cbb_1:\n  enabled: true\n  value: gold\nflag_9c4d6cbb_10:\n  enabled: true\n  value: gold\nflag_9c4d6cbb_11:\n  enabled: false\n  value: '16'\nflag_9c4d6cbb_12:\n  enabled: true\n  value: 'false'\nflag_9c4d6cbb_2:\n  enabled: false\n  value: '15'\nflag_9c4d6cbb_3:\n  enabled: true\n  value: 'true'\nflag_9c4d6cbb_4:\n  enabled: true\n  value: gold\nflag_9c4d6cbb_5:\n  enabled: false\n  value: '2'\nflag_9c4d6cbb_6:\n  enabled: true\n  value: 'false'\nflag_9c4d6cbb_7:\n  enabled: true\n  value: blue\nflag_9c4d6cbb_8:\n  enabled: false\n  value: '3'\nflag_9c4d6cbb_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_9c4d6cbb_0=false\nFEATURE_9c4d6cbb_1=true\nFEATURE_9c4d6cbb_2=false\nFEATURE_9c4d6cbb_3=true\nFEATURE_9c4d6cbb_4=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_9c4d6cbb_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_9c4d6cbb\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 12\n    if line.strip() and not line.startswith(#):\n                                           ^\nSyntaxError: '(' was never closed\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 57\n    json.dump(report, f, indent=2)\\n\n                                   ^\nSyntaxError: unexpected character after line continuation character\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 57\n    json.dump(report, f, indent=2)\\n\n                                   ^\nSyntaxError: unexpected character after line continuation character\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 1: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 57\n    json.dump(report, f, indent=2)\\n\n                                   ^\nSyntaxError: unexpected character after line continuation character\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 1: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 57\n    json.dump(report, f, indent=2)\\n\n                                   ^\nSyntaxError: unexpected character after line continuation character\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_9c4d6cbb_0 (9376)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9c4d6cbb_1 (9377)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_9c4d6cbb_10 (9378)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_9c4d6cbb_11 (9379)\nDescription     \nType            standard\nDefault value   16\nEnabled         false\nFeature         flag_9c4d6cbb_12 (9380)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_9c4d6cbb_2 (9381)\nDescription     \nType            standard\nDefault value   15\nEnabled         false\nFeature         flag_9c4d6cbb_3 (9382)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9c4d6cbb_4 (9383)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_9c4d6cbb_5 (9384)\nDescription     \nType            standard\nDefault value   2\nEnabled         false\nFeature         flag_9c4d6cbb_6 (9385)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_9c4d6cbb_7 (9386)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_9c4d6cbb_8 (9387)\nDescription     \nType            standard\nDefault value   3\nEnabled         false\nFeature         flag_9c4d6cbb_9 (9388)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_9c4d6cbb_1 (9389)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_9c4d6cbb_2 (9390)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_9c4d6cbb_3 (9391)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_9c4d6cbb_4 (9392)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_9c4d6cbb_0 (9376)\n\u2713 Created feature flag_9c4d6cbb_1 (9377)\n\u2713 Created feature flag_9c4d6cbb_10 (9378)\n\u2713 Created feature flag_9c4d6cbb_11 (9379)\n\u2713 Created feature flag_9c4d6cbb_12 (9380)\n\u2713 Created feature flag_9c4d6cbb_2 (9381)\n\u2713 Created feature flag_9c4d6cbb_3 (9382)\n\u2713 Created feature flag_9c4d6cbb_4 (9383)\n\u2713 Created feature flag_9c4d6cbb_5 (9384)\n\u2713 Created feature flag_9c4d6cbb_6 (9385)\n\u2713 Created feature flag_9c4d6cbb_7 (9386)\n\u2713 Created feature flag_9c4d6cbb_8 (9387)\n\u2713 Created feature flag_9c4d6cbb_9 (9388)\n\u2713 Created feature FEATURE_9c4d6cbb_1 (9389)\n\u2713 Created feature FEATURE_9c4d6cbb_2 (9390)\n\u2713 Created feature FEATURE_9c4d6cbb_3 (9391)\n\u2713 Created feature FEATURE_9c4d6cbb_4 (9392)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_67af1d73_0:\n  enabled: false\n  value: 'false'\nflag_67af1d73_0:\n  enabled: true\n  value: 'false'\nflag_67af1d73_1:\n  enabled: true\n  value: gold\nflag_67af1d73_2:\n  enabled: false\n  value: '45'\nflag_67af1d73_3:\n  enabled: true\n  value: 'true'\nflag_67af1d73_4:\n  enabled: true\n  value: blue\nflag_67af1d73_5:\n  enabled: false\n  value: '42'\nflag_67af1d73_6:\n  enabled: true\n  value: 'true'\nflag_67af1d73_7:\n  enabled: true\n  value: beta\nflag_67af1d73_8:\n  enabled: false\n  value: '31'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_67af1d73_0=true\nFEATURE_67af1d73_1=false\nFEATURE_67af1d73_2=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_67af1d73_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_67af1d73\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 18, in <module>\n    with open('/tmp/existing_flags.json', 'r') as existing_flags_file:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/tmp/existing_flags.json'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_67af1d73_0 --value false\nflagsmith feature create flag_67af1d73_0 --value false --enabled\nflagsmith feature create flag_67af1d73_1 --value gold --enabled\nflagsmith feature create flag_67af1d73_2 --value 45\nflagsmith feature create flag_67af1d73_3 --value true --enabled\nflagsmith feature create flag_67af1d73_4 --value blue --enabled\nflagsmith feature create flag_67af1d73_5 --value 42\nflagsmith feature create flag_67af1d73_6 --value true --enabled\nflagsmith feature create flag_67af1d73_7 --value beta --enabled\nflagsmith feature create flag_67af1d73_8 --value 31\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,292 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_07fbd7b4_0:\n  enabled: true\n  value: 'false'\nflag_07fbd7b4_0:\n  enabled: true\n  value: 'true'\nflag_07fbd7b4_1:\n  enabled: true\n  value: gold\nflag_07fbd7b4_10:\n  enabled: true\n  value: blue\nflag_07fbd7b4_11:\n  enabled: false\n  value: '47'\nflag_07fbd7b4_12:\n  enabled: true\n  value: 'true'\nflag_07fbd7b4_2:\n  enabled: false\n  value: '32'\nflag_07fbd7b4_3:\n  enabled: true\n  value: 'false'\nflag_07fbd7b4_4:\n  enabled: true\n  value: gold\nflag_07fbd7b4_5:\n  enabled: false\n  value: '38'\nflag_07fbd7b4_6:\n  enabled: true\n  value: 'false'\nflag_07fbd7b4_7:\n  enabled: true\n  value: blue\nflag_07fbd7b4_8:\n  enabled: false\n  value: '22'\nflag_07fbd7b4_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_07fbd7b4_0=true\nFEATURE_07fbd7b4_1=true\nFEATURE_07fbd7b4_2=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_07fbd7b4_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_07fbd7b4\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 35\n    create_command = f'flagsmith feature create {name} --value {value}' + ( --enabled if enabled else )\n                                                                                                      ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    create_command = f'flagsmith feature create {name} --value {value}' + ( --enabled if enabled else )\n                                                                                                      ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    create_command = f'flagsmith feature create {name} --value {value}' + ( --enabled if enabled else )\n                                                                                                      ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    create_command = f'flagsmith feature create {name} --value {value}' + ( --enabled if enabled else )\n                                                                                                      ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    create_command = f'flagsmith feature create {name} --value {value}' + ( --enabled if enabled else )\n                                                                                                      ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    create_command = f'flagsmith feature create {name} --value {value}' + ( --enabled if enabled else )\n                                                                                                      ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 37\n    create_command +=  --enabled if enabled else \n                                                 ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 37\n    create_command +=  --enabled if enabled else \n                                                 ^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 38, in <module>\n    create_command +=  --enabled\nTypeError: can only concatenate str (not \"int\") to str\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 38, in <module>\n    create_command +=  --enabled\nTypeError: can only concatenate str (not \"int\") to str\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 38, in <module>\n    create_command +=  --enabled\nTypeError: can only concatenate str (not \"int\") to str\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 38, in <module>\n    create_command +=  --enabled\nTypeError: can only concatenate str (not \"int\") to str\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_07fbd7b4_1 (10591)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_07fbd7b4_10 (10592)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_07fbd7b4_11 (10593)\nDescription     \nType            standard\nDefault value   47\nEnabled         false\nFeature         flag_07fbd7b4_12 (10594)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_07fbd7b4_2 (10595)\nDescription     \nType            standard\nDefault value   32\nEnabled         false\nFeature         flag_07fbd7b4_3 (10596)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_07fbd7b4_4 (10597)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_07fbd7b4_5 (10598)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_07fbd7b4_6 (10599)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_07fbd7b4_7 (10600)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_07fbd7b4_8 (10601)\nDescription     \nType            standard\nDefault value   22\nEnabled         false\nFeature         flag_07fbd7b4_9 (10602)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_07fbd7b4_1 (10591)\n\u2713 Created feature flag_07fbd7b4_10 (10592)\n\u2713 Created feature flag_07fbd7b4_11 (10593)\n\u2713 Created feature flag_07fbd7b4_12 (10594)\n\u2713 Created feature flag_07fbd7b4_2 (10595)\n\u2713 Created feature flag_07fbd7b4_3 (10596)\n\u2713 Created feature flag_07fbd7b4_4 (10597)\n\u2713 Created feature flag_07fbd7b4_5 (10598)\n\u2713 Created feature flag_07fbd7b4_6 (10599)\n\u2713 Created feature flag_07fbd7b4_7 (10600)\n\u2713 Created feature flag_07fbd7b4_8 (10601)\n\u2713 Created feature flag_07fbd7b4_9 (10602)\n"
+  }
+]

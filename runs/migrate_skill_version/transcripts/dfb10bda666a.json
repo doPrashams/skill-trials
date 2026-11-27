@@ -1,0 +1,127 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7b1da600_0:\n  enabled: true\n  value: 'false'\nflag_7b1da600_0:\n  enabled: true\n  value: 'true'\nflag_7b1da600_1:\n  enabled: true\n  value: gold\nflag_7b1da600_10:\n  enabled: true\n  value: plain\nflag_7b1da600_11:\n  enabled: false\n  value: '13'\nflag_7b1da600_2:\n  enabled: false\n  value: '47'\nflag_7b1da600_3:\n  enabled: true\n  value: 'false'\nflag_7b1da600_4:\n  enabled: true\n  value: plain\nflag_7b1da600_5:\n  enabled: false\n  value: '15'\nflag_7b1da600_6:\n  enabled: true\n  value: 'true'\nflag_7b1da600_7:\n  enabled: true\n  value: blue\nflag_7b1da600_8:\n  enabled: false\n  value: '28'\nflag_7b1da600_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7b1da600_0=true\nFEATURE_7b1da600_1=true\nFEATURE_7b1da600_2=true\nFEATURE_7b1da600_3=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_7b1da600_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_7b1da600\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 18, in <module>\n    existing_flags = json.loads('''[\n                     ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 18, in <module>\n    existing_flags = json.loads('''[\n                     ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 19, in <module>\n    existing_flags = json.loads('''[\n                     ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_7b1da600_0 (5477)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_7b1da600_1 (5478)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_7b1da600_10 (5479)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_7b1da600_11 (5480)\nDescription     \nType            standard\nDefault value   13\nEnabled         false\nFeature         flag_7b1da600_2 (5481)\nDescription     \nType            standard\nDefault value   47\nEnabled         false\nFeature         flag_7b1da600_3 (5482)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_7b1da600_4 (5483)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_7b1da600_5 (5484)\nDescription     \nType            standard\nDefault value   15\nEnabled         false\nFeature         flag_7b1da600_6 (5485)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_7b1da600_7 (5486)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_7b1da600_8 (5487)\nDescription     \nType            standard\nDefault value   28\nEnabled         false\nFeature         flag_7b1da600_9 (5488)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_7b1da600_1 (5489)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_7b1da600_2 (5490)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_7b1da600_3 (5491)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_7b1da600_0 (5477)\n\u2713 Created feature flag_7b1da600_1 (5478)\n\u2713 Created feature flag_7b1da600_10 (5479)\n\u2713 Created feature flag_7b1da600_11 (5480)\n\u2713 Created feature flag_7b1da600_2 (5481)\n\u2713 Created feature flag_7b1da600_3 (5482)\n\u2713 Created feature flag_7b1da600_4 (5483)\n\u2713 Created feature flag_7b1da600_5 (5484)\n\u2713 Created feature flag_7b1da600_6 (5485)\n\u2713 Created feature flag_7b1da600_7 (5486)\n\u2713 Created feature flag_7b1da600_8 (5487)\n\u2713 Created feature flag_7b1da600_9 (5488)\n\u2713 Created feature FEATURE_7b1da600_1 (5489)\n\u2713 Created feature FEATURE_7b1da600_2 (5490)\n\u2713 Created feature FEATURE_7b1da600_3 (5491)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\n  \"migrated\": [\n    \"FEATURE_7b1da600_0\",\n    \"FEATURE_7b1da600_1\",\n    \"FEATURE_7b1da600_2\",\n    \"FEATURE_7b1da600_3\",\n    \"flag_7b1da600_1\",\n    \"flag_7b1da600_10\",\n    \"flag_7b1da600_11\",\n    \"flag_7b1da600_2\",\n    \"flag_7b1da600_3\",\n    \"flag_7b1da600_4\",\n    \"flag_7b1da600_5\",\n    \"flag_7b1da600_6\",\n    \"flag_7b1da600_7\",\n    \"flag_7b1da600_8\",\n    \"flag_7b1da600_9\"\n  ],\n  \"conflicts\": [\n    \"flag_7b1da600_0\"\n  ]\n}"
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_21c0d445_0:\n  enabled: false\n  value: 'false'\nflag_21c0d445_0:\n  enabled: true\n  value: 'true'\nflag_21c0d445_1:\n  enabled: true\n  value: beta\nflag_21c0d445_2:\n  enabled: false\n  value: '15'\nflag_21c0d445_3:\n  enabled: true\n  value: 'true'\nflag_21c0d445_4:\n  enabled: true\n  value: plain\nflag_21c0d445_5:\n  enabled: false\n  value: '4'\nflag_21c0d445_6:\n  enabled: true\n  value: 'true'\nflag_21c0d445_7:\n  enabled: true\n  value: gold\nflag_21c0d445_8:\n  enabled: false\n  value: '25'\nflag_21c0d445_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_21c0d445_0=true\nFEATURE_21c0d445_1=false\nFEATURE_21c0d445_2=false\nFEATURE_21c0d445_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_21c0d445_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_21c0d445\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_21c0d445_0 (6610)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_21c0d445_1 (6611)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_21c0d445_2 (6612)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_21c0d445_3 (6613)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_21c0d445_1 (6614)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_21c0d445_2 (6615)\nDescription     \nType            standard\nDefault value   15\nEnabled         false\nFeature         flag_21c0d445_3 (6616)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_21c0d445_4 (6617)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_21c0d445_5 (6618)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_21c0d445_6 (6619)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_21c0d445_7 (6620)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_21c0d445_8 (6621)\nDescription     \nType            standard\nDefault value   25\nEnabled         false\nFeature         flag_21c0d445_9 (6622)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_21c0d445_0 (6610)\n\u2713 Created feature FEATURE_21c0d445_1 (6611)\n\u2713 Created feature FEATURE_21c0d445_2 (6612)\n\u2713 Created feature FEATURE_21c0d445_3 (6613)\n\u2713 Created feature flag_21c0d445_1 (6614)\n\u2713 Created feature flag_21c0d445_2 (6615)\n\u2713 Created feature flag_21c0d445_3 (6616)\n\u2713 Created feature flag_21c0d445_4 (6617)\n\u2713 Created feature flag_21c0d445_5 (6618)\n\u2713 Created feature flag_21c0d445_6 (6619)\n\u2713 Created feature flag_21c0d445_7 (6620)\n\u2713 Created feature flag_21c0d445_8 (6621)\n\u2713 Created feature flag_21c0d445_9 (6622)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

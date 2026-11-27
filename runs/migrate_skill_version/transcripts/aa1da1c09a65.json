@@ -1,0 +1,107 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_10607f10_0:\n  enabled: true\n  value: 'false'\nflag_10607f10_0:\n  enabled: true\n  value: 'true'\nflag_10607f10_1:\n  enabled: true\n  value: gold\nflag_10607f10_10:\n  enabled: true\n  value: plain\nflag_10607f10_11:\n  enabled: false\n  value: '20'\nflag_10607f10_2:\n  enabled: false\n  value: '21'\nflag_10607f10_3:\n  enabled: true\n  value: 'true'\nflag_10607f10_4:\n  enabled: true\n  value: plain\nflag_10607f10_5:\n  enabled: false\n  value: '7'\nflag_10607f10_6:\n  enabled: true\n  value: 'false'\nflag_10607f10_7:\n  enabled: true\n  value: gold\nflag_10607f10_8:\n  enabled: false\n  value: '19'\nflag_10607f10_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_10607f10_0=true\nFEATURE_10607f10_1=false\nFEATURE_10607f10_2=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_10607f10_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_10607f10\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 15, in <module>\n    flag['feature'] for flag in json.loads('''[\n                                ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 16, in <module>\n    flag['feature'] for flag in json.loads('''[\n                                ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_10607f10_0 (8753)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_10607f10_1 (8754)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_10607f10_10 (8755)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_10607f10_11 (8756)\nDescription     \nType            standard\nDefault value   20\nEnabled         false\nFeature         flag_10607f10_2 (8757)\nDescription     \nType            standard\nDefault value   21\nEnabled         false\nFeature         flag_10607f10_3 (8758)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_10607f10_4 (8759)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_10607f10_5 (8760)\nDescription     \nType            standard\nDefault value   7\nEnabled         false\nFeature         flag_10607f10_6 (8761)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_10607f10_7 (8762)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_10607f10_8 (8763)\nDescription     \nType            standard\nDefault value   19\nEnabled         false\nFeature         flag_10607f10_9 (8764)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_10607f10_0 (8753)\n\u2713 Created feature flag_10607f10_1 (8754)\n\u2713 Created feature flag_10607f10_10 (8755)\n\u2713 Created feature flag_10607f10_11 (8756)\n\u2713 Created feature flag_10607f10_2 (8757)\n\u2713 Created feature flag_10607f10_3 (8758)\n\u2713 Created feature flag_10607f10_4 (8759)\n\u2713 Created feature flag_10607f10_5 (8760)\n\u2713 Created feature flag_10607f10_6 (8761)\n\u2713 Created feature flag_10607f10_7 (8762)\n\u2713 Created feature flag_10607f10_8 (8763)\n\u2713 Created feature flag_10607f10_9 (8764)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\n    \"migrated\": [\n        \"FEATURE_10607f10_0\",\n        \"flag_10607f10_1\",\n        \"flag_10607f10_10\",\n        \"flag_10607f10_11\",\n        \"flag_10607f10_2\",\n        \"flag_10607f10_3\",\n        \"flag_10607f10_4\",\n        \"flag_10607f10_5\",\n        \"flag_10607f10_6\",\n        \"flag_10607f10_7\",\n        \"flag_10607f10_8\",\n        \"flag_10607f10_9\"\n    ],\n    \"conflicts\": [\n        \"flag_10607f10_0\"\n    ]\n}"
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

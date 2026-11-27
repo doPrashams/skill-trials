@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_e3d0587e_0:\n  enabled: true\n  value: 'false'\nflag_e3d0587e_0:\n  enabled: true\n  value: 'true'\nflag_e3d0587e_1:\n  enabled: true\n  value: plain\nflag_e3d0587e_2:\n  enabled: false\n  value: '11'\nflag_e3d0587e_3:\n  enabled: true\n  value: 'false'\nflag_e3d0587e_4:\n  enabled: true\n  value: beta\nflag_e3d0587e_5:\n  enabled: false\n  value: '13'\nflag_e3d0587e_6:\n  enabled: true\n  value: 'true'\nflag_e3d0587e_7:\n  enabled: true\n  value: plain\nflag_e3d0587e_8:\n  enabled: false\n  value: '42'\nflag_e3d0587e_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_e3d0587e_0=true\nFEATURE_e3d0587e_1=true\nFEATURE_e3d0587e_2=false\nFEATURE_e3d0587e_3=true\nFEATURE_e3d0587e_4=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_e3d0587e_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_e3d0587e\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 48: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"migrated\": [\"FEATURE_e3d0587e_0\", \"flag_e3d0587e_1\", \"flag_e3d0587e_2\", \"flag_e3d0587e_3\", \"flag_e3d0587e_4\", \"flag_e3d0587e_5\", \"flag_e3d0587e_6\", \"flag_e3d0587e_7\", \"flag_e3d0587e_8\", \"flag_e3d0587e_9\"], \"conflicts\": [\"flag_e3d0587e_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

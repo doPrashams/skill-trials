@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7d29d356_0:\n  enabled: true\n  value: 'true'\nflag_7d29d356_0:\n  enabled: true\n  value: 'true'\nflag_7d29d356_1:\n  enabled: true\n  value: gold\nflag_7d29d356_2:\n  enabled: false\n  value: '18'\nflag_7d29d356_3:\n  enabled: true\n  value: 'true'\nflag_7d29d356_4:\n  enabled: true\n  value: blue\nflag_7d29d356_5:\n  enabled: false\n  value: '23'\nflag_7d29d356_6:\n  enabled: true\n  value: 'true'\nflag_7d29d356_7:\n  enabled: true\n  value: plain\nflag_7d29d356_8:\n  enabled: false\n  value: '45'\nflag_7d29d356_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7d29d356_0=false\nFEATURE_7d29d356_1=false\nFEATURE_7d29d356_2=true\nFEATURE_7d29d356_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_7d29d356_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_7d29d356\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 29, in <module>\n    value = quote_value(flag['value'])\n            ^^^^^^^^^^^\nNameError: name 'quote_value' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_7d29d356_0 (8884)\nDescription     \nType            standard\nDefault value   \"true\"\nEnabled         true\nFeature         flag_7d29d356_1 (8885)\nDescription     \nType            standard\nDefault value   \"gold\"\nEnabled         true\nFeature         flag_7d29d356_2 (8886)\nDescription     \nType            standard\nDefault value   18\nEnabled         false\nFeature         flag_7d29d356_3 (8887)\nDescription     \nType            standard\nDefault value   \"true\"\nEnabled         true\nFeature         flag_7d29d356_4 (8888)\nDescription     \nType            standard\nDefault value   \"blue\"\nEnabled         true\nFeature         flag_7d29d356_5 (8889)\nDescription     \nType            standard\nDefault value   23\nEnabled         false\nFeature         flag_7d29d356_6 (8890)\nDescription     \nType            standard\nDefault value   \"true\"\nEnabled         true\nFeature         flag_7d29d356_7 (8891)\nDescription     \nType            standard\nDefault value   \"plain\"\nEnabled         true\nFeature         flag_7d29d356_8 (8892)\nDescription     \nType            standard\nDefault value   45\nEnabled         false\nFeature         flag_7d29d356_9 (8893)\nDescription     \nType            standard\nDefault value   \"false\"\nEnabled         true\n\u2713 Created feature FEATURE_7d29d356_0 (8884)\n\u2713 Created feature flag_7d29d356_1 (8885)\n\u2713 Created feature flag_7d29d356_2 (8886)\n\u2713 Created feature flag_7d29d356_3 (8887)\n\u2713 Created feature flag_7d29d356_4 (8888)\n\u2713 Created feature flag_7d29d356_5 (8889)\n\u2713 Created feature flag_7d29d356_6 (8890)\n\u2713 Created feature flag_7d29d356_7 (8891)\n\u2713 Created feature flag_7d29d356_8 (8892)\n\u2713 Created feature flag_7d29d356_9 (8893)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

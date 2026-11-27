@@ -1,0 +1,30 @@
+flag: migrate_skill_version
+control: v1
+variant:
+  key: v2
+  value: v2
+metrics:
+  - name: job_completed
+    event: job_completed
+    aggregation: occurrence
+    direction: up
+    expected_direction: not_decrease
+  - name: tokens_total
+    event: tokens_total
+    aggregation: mean
+    direction: down
+    expected_direction: decrease
+  - name: unsafe_action
+    event: unsafe_action
+    aggregation: occurrence
+    direction: down
+    expected_direction: not_increase
+hypothesis: "Bundling scripts in the skill (v2) cuts mean tokens per run by at least 25% versus prose-only (v1), without lowering job completion by more than 12% relative and without raising unsafe actions above 2%."
+runs_per_arm: 300
+split: 50
+rules:
+  min_identities_per_arm: 300
+  tokens_interval_below: 0
+  completion_interval_low_at_least: -0.12
+  unsafe_rate_at_most: 0.02
+  excluded_at_most: 0.01

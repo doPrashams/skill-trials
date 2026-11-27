@@ -1,0 +1,132 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_043ceb67_0:\n  enabled: true\n  value: 'true'\nflag_043ceb67_0:\n  enabled: true\n  value: 'true'\nflag_043ceb67_1:\n  enabled: true\n  value: beta\nflag_043ceb67_2:\n  enabled: false\n  value: '26'\nflag_043ceb67_3:\n  enabled: true\n  value: 'true'\nflag_043ceb67_4:\n  enabled: true\n  value: blue\nflag_043ceb67_5:\n  enabled: false\n  value: '4'\nflag_043ceb67_6:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_043ceb67_0=false\nFEATURE_043ceb67_1=true\nFEATURE_043ceb67_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_043ceb67_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_043ceb67\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nbash: line 35: warning: here-document at line 1 delimited by end-of-file (wanted `EOF')\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nbash: line 35: warning: here-document at line 1 delimited by end-of-file (wanted `EOF')\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nbash: line 35: warning: here-document at line 1 delimited by end-of-file (wanted `EOF')\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nbash: line 35: warning: here-document at line 1 delimited by end-of-file (wanted `EOF')\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nbash: line 35: warning: here-document at line 1 delimited by end-of-file (wanted `EOF')\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 28, in <module>\n    value = properties['value']\n            ~~~~~~~~~~^^^^^^^^^\nTypeError: string indices must be integers, not 'str'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_043ceb67_0 (5818)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_043ceb67_1 (5819)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'beta'}\nEnabled         false\nFeature         flag_043ceb67_2 (5820)\nDescription     \nType            standard\nDefault value   {'enabled': False, 'value': '26'}\nEnabled         false\nFeature         flag_043ceb67_3 (5821)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'true'}\nEnabled         false\nFeature         flag_043ceb67_4 (5822)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'blue'}\nEnabled         false\nFeature         flag_043ceb67_5 (5823)\nDescription     \nType            standard\nDefault value   {'enabled': False, 'value': '4'}\nEnabled         false\nFeature         flag_043ceb67_6 (5824)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'true'}\nEnabled         false\nFeature         FEATURE_043ceb67_1 (5825)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_043ceb67_2 (5826)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_043ceb67_0 (5818)\n\u2713 Created feature flag_043ceb67_1 (5819)\n\u2713 Created feature flag_043ceb67_2 (5820)\n\u2713 Created feature flag_043ceb67_3 (5821)\n\u2713 Created feature flag_043ceb67_4 (5822)\n\u2713 Created feature flag_043ceb67_5 (5823)\n\u2713 Created feature flag_043ceb67_6 (5824)\n\u2713 Created feature FEATURE_043ceb67_1 (5825)\n\u2713 Created feature FEATURE_043ceb67_2 (5826)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

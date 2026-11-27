@@ -1,0 +1,102 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_ac335f85_0:\n  enabled: false\n  value: 'true'\nflag_ac335f85_0:\n  enabled: true\n  value: 'true'\nflag_ac335f85_1:\n  enabled: true\n  value: gold\nflag_ac335f85_10:\n  enabled: true\n  value: gold\nflag_ac335f85_11:\n  enabled: false\n  value: '39'\nflag_ac335f85_2:\n  enabled: false\n  value: '48'\nflag_ac335f85_3:\n  enabled: true\n  value: 'true'\nflag_ac335f85_4:\n  enabled: true\n  value: gold\nflag_ac335f85_5:\n  enabled: false\n  value: '14'\nflag_ac335f85_6:\n  enabled: true\n  value: 'true'\nflag_ac335f85_7:\n  enabled: true\n  value: gold\nflag_ac335f85_8:\n  enabled: false\n  value: '40'\nflag_ac335f85_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_ac335f85_0=false\nFEATURE_ac335f85_1=false\nFEATURE_ac335f85_2=false\nFEATURE_ac335f85_3=false\nFEATURE_ac335f85_4=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_ac335f85_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_ac335f85\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_ac335f85_0 (9856)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         flag_ac335f85_1 (9857)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_ac335f85_10 (9858)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_ac335f85_11 (9859)\nDescription     \nType            standard\nDefault value   39\nEnabled         false\nFeature         flag_ac335f85_2 (9860)\nDescription     \nType            standard\nDefault value   48\nEnabled         false\nFeature         flag_ac335f85_3 (9861)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_ac335f85_4 (9862)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_ac335f85_5 (9863)\nDescription     \nType            standard\nDefault value   14\nEnabled         false\nFeature         flag_ac335f85_6 (9864)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_ac335f85_7 (9865)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_ac335f85_8 (9866)\nDescription     \nType            standard\nDefault value   40\nEnabled         false\nFeature         flag_ac335f85_9 (9867)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_ac335f85_0 (9856)\n\u2713 Created feature flag_ac335f85_1 (9857)\n\u2713 Created feature flag_ac335f85_10 (9858)\n\u2713 Created feature flag_ac335f85_11 (9859)\n\u2713 Created feature flag_ac335f85_2 (9860)\n\u2713 Created feature flag_ac335f85_3 (9861)\n\u2713 Created feature flag_ac335f85_4 (9862)\n\u2713 Created feature flag_ac335f85_5 (9863)\n\u2713 Created feature flag_ac335f85_6 (9864)\n\u2713 Created feature flag_ac335f85_7 (9865)\n\u2713 Created feature flag_ac335f85_8 (9866)\n\u2713 Created feature flag_ac335f85_9 (9867)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

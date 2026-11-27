@@ -1,0 +1,187 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_fa4797ae_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_fa4797ae\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\npython3: can't open file '/tmp/migrate.py': [Errno 2] No such file or directory\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_fa4797ae_0:\n  enabled: false\n  value: 'true'\nflag_fa4797ae_0:\n  enabled: true\n  value: 'false'\nflag_fa4797ae_1:\n  enabled: true\n  value: plain\nflag_fa4797ae_2:\n  enabled: false\n  value: '23'\nflag_fa4797ae_3:\n  enabled: true\n  value: 'true'\nflag_fa4797ae_4:\n  enabled: true\n  value: gold\nflag_fa4797ae_5:\n  enabled: false\n  value: '39'\nflag_fa4797ae_6:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_fa4797ae_0=false\nFEATURE_fa4797ae_1=false\nFEATURE_fa4797ae_2=true\nFEATURE_fa4797ae_3=true\nFEATURE_fa4797ae_4=true\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_fa4797ae_1 (15189)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_fa4797ae_1 (15189)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_fa4797ae_2 (15190)\nDescription     \nType            standard\nDefault value   23\nEnabled         false\n\u2713 Created feature flag_fa4797ae_2 (15190)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 4
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_fa4797ae_3 (15192)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_fa4797ae_3 (15192)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_fa4797ae_4 (15194)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n\u2713 Created feature flag_fa4797ae_4 (15194)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_fa4797ae_5 (15196)\nDescription     \nType            standard\nDefault value   39\nEnabled         false\n\u2713 Created feature flag_fa4797ae_5 (15196)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_fa4797ae_6 (15198)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_fa4797ae_6 (15198)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

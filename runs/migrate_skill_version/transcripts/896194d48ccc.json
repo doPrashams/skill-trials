@@ -1,0 +1,67 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_b37da523_0\",\"enabled\":false,\"value\":\"true\"},{\"name\":\"FEATURE_b37da523_1\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_b37da523_2\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_b37da523_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_b37da523_1\",\"enabled\":true,\"value\":\"blue\"},{\"name\":\"flag_b37da523_2\",\"enabled\":false,\"value\":\"9\"},{\"name\":\"flag_b37da523_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_b37da523_4\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_b37da523_5\",\"enabled\":false,\"value\":\"38\"},{\"name\":\"flag_b37da523_6\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_b37da523_7\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_b37da523_8\",\"enabled\":false,\"value\":\"25\"},{\"name\":\"flag_b37da523_9\",\"enabled\":true,\"value\":\"false\"}],\"conflicts\":[\"flag_b37da523_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_b37da523_0 (6044)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_b37da523_1 (6045)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_b37da523_2 (6046)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_b37da523_3 (6047)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b37da523_1 (6048)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_b37da523_2 (6049)\nDescription     \nType            standard\nDefault value   9\nEnabled         false\nFeature         flag_b37da523_3 (6050)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b37da523_4 (6051)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_b37da523_5 (6052)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_b37da523_6 (6053)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b37da523_7 (6054)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_b37da523_8 (6055)\nDescription     \nType            standard\nDefault value   25\nEnabled         false\nFeature         flag_b37da523_9 (6056)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_b37da523_0\",\"FEATURE_b37da523_1\",\"FEATURE_b37da523_2\",\"FEATURE_b37da523_3\",\"flag_b37da523_1\",\"flag_b37da523_2\",\"flag_b37da523_3\",\"flag_b37da523_4\",\"flag_b37da523_5\",\"flag_b37da523_6\",\"flag_b37da523_7\",\"flag_b37da523_8\",\"flag_b37da523_9\"],\"conflicts\":[\"flag_b37da523_0\"]}\n\u2713 Created feature FEATURE_b37da523_0 (6044)\n\u2713 Created feature FEATURE_b37da523_1 (6045)\n\u2713 Created feature FEATURE_b37da523_2 (6046)\n\u2713 Created feature FEATURE_b37da523_3 (6047)\n\u2713 Created feature flag_b37da523_1 (6048)\n\u2713 Created feature flag_b37da523_2 (6049)\n\u2713 Created feature flag_b37da523_3 (6050)\n\u2713 Created feature flag_b37da523_4 (6051)\n\u2713 Created feature flag_b37da523_5 (6052)\n\u2713 Created feature flag_b37da523_6 (6053)\n\u2713 Created feature flag_b37da523_7 (6054)\n\u2713 Created feature flag_b37da523_8 (6055)\n\u2713 Created feature flag_b37da523_9 (6056)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

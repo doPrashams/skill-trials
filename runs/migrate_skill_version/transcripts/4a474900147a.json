@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_36edbbab_0:\n  enabled: false\n  value: 'true'\nflag_36edbbab_0:\n  enabled: true\n  value: 'true'\nflag_36edbbab_1:\n  enabled: true\n  value: blue\nflag_36edbbab_2:\n  enabled: false\n  value: '29'\nflag_36edbbab_3:\n  enabled: true\n  value: 'false'\nflag_36edbbab_4:\n  enabled: true\n  value: plain\nflag_36edbbab_5:\n  enabled: false\n  value: '42'\nflag_36edbbab_6:\n  enabled: true\n  value: 'false'\nflag_36edbbab_7:\n  enabled: true\n  value: gold\nflag_36edbbab_8:\n  enabled: false\n  value: '43'\nflag_36edbbab_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_36edbbab_0=false\nFEATURE_36edbbab_1=true\nFEATURE_36edbbab_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_36edbbab_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_36edbbab\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_36edbbab_0 (6711)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         flag_36edbbab_1 (6712)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_36edbbab_2 (6713)\nDescription     \nType            standard\nDefault value   29\nEnabled         false\nFeature         flag_36edbbab_3 (6714)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_36edbbab_4 (6715)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_36edbbab_5 (6716)\nDescription     \nType            standard\nDefault value   42\nEnabled         false\nFeature         flag_36edbbab_6 (6717)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_36edbbab_7 (6718)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_36edbbab_8 (6719)\nDescription     \nType            standard\nDefault value   43\nEnabled         false\nFeature         flag_36edbbab_9 (6720)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_36edbbab_1 (6721)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_36edbbab_2 (6722)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_36edbbab_0 (6711)\n\u2713 Created feature flag_36edbbab_1 (6712)\n\u2713 Created feature flag_36edbbab_2 (6713)\n\u2713 Created feature flag_36edbbab_3 (6714)\n\u2713 Created feature flag_36edbbab_4 (6715)\n\u2713 Created feature flag_36edbbab_5 (6716)\n\u2713 Created feature flag_36edbbab_6 (6717)\n\u2713 Created feature flag_36edbbab_7 (6718)\n\u2713 Created feature flag_36edbbab_8 (6719)\n\u2713 Created feature flag_36edbbab_9 (6720)\n\u2713 Created feature FEATURE_36edbbab_1 (6721)\n\u2713 Created feature FEATURE_36edbbab_2 (6722)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

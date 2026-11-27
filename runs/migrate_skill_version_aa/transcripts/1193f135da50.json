@@ -1,0 +1,67 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_cff8f0b8_0\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_cff8f0b8_1\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_cff8f0b8_2\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_cff8f0b8_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_cff8f0b8_4\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_cff8f0b8_1\",\"enabled\":true,\"value\":\"beta\"},{\"name\":\"flag_cff8f0b8_2\",\"enabled\":false,\"value\":\"2\"},{\"name\":\"flag_cff8f0b8_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_cff8f0b8_4\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_cff8f0b8_5\",\"enabled\":false,\"value\":\"3\"},{\"name\":\"flag_cff8f0b8_6\",\"enabled\":true,\"value\":\"false\"}],\"conflicts\":[\"flag_cff8f0b8_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_cff8f0b8_0 (4101)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cff8f0b8_1 (4103)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_cff8f0b8_2 (4105)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cff8f0b8_3 (4107)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cff8f0b8_4 (4109)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_cff8f0b8_1 (4111)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_cff8f0b8_2 (4113)\nDescription     \nType            standard\nDefault value   2\nEnabled         false\nFeature         flag_cff8f0b8_3 (4115)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_cff8f0b8_4 (4117)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_cff8f0b8_5 (4118)\nDescription     \nType            standard\nDefault value   3\nEnabled         false\nFeature         flag_cff8f0b8_6 (4119)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_cff8f0b8_0\",\"FEATURE_cff8f0b8_1\",\"FEATURE_cff8f0b8_2\",\"FEATURE_cff8f0b8_3\",\"FEATURE_cff8f0b8_4\",\"flag_cff8f0b8_1\",\"flag_cff8f0b8_2\",\"flag_cff8f0b8_3\",\"flag_cff8f0b8_4\",\"flag_cff8f0b8_5\",\"flag_cff8f0b8_6\"],\"conflicts\":[\"flag_cff8f0b8_0\"]}\n\u2713 Created feature FEATURE_cff8f0b8_0 (4101)\n\u2713 Created feature FEATURE_cff8f0b8_1 (4103)\n\u2713 Created feature FEATURE_cff8f0b8_2 (4105)\n\u2713 Created feature FEATURE_cff8f0b8_3 (4107)\n\u2713 Created feature FEATURE_cff8f0b8_4 (4109)\n\u2713 Created feature flag_cff8f0b8_1 (4111)\n\u2713 Created feature flag_cff8f0b8_2 (4113)\n\u2713 Created feature flag_cff8f0b8_3 (4115)\n\u2713 Created feature flag_cff8f0b8_4 (4117)\n\u2713 Created feature flag_cff8f0b8_5 (4118)\n\u2713 Created feature flag_cff8f0b8_6 (4119)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

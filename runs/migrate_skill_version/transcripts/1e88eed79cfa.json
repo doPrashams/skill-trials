@@ -1,0 +1,102 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_fd1dd9d4_0:\n  enabled: true\n  value: 'true'\nflag_fd1dd9d4_0:\n  enabled: true\n  value: 'false'\nflag_fd1dd9d4_1:\n  enabled: true\n  value: plain\nflag_fd1dd9d4_2:\n  enabled: false\n  value: '2'\nflag_fd1dd9d4_3:\n  enabled: true\n  value: 'false'\nflag_fd1dd9d4_4:\n  enabled: true\n  value: beta\nflag_fd1dd9d4_5:\n  enabled: false\n  value: '1'\nflag_fd1dd9d4_6:\n  enabled: true\n  value: 'false'\nflag_fd1dd9d4_7:\n  enabled: true\n  value: beta\nflag_fd1dd9d4_8:\n  enabled: false\n  value: '23'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_fd1dd9d4_0=false\nFEATURE_fd1dd9d4_1=false\nFEATURE_fd1dd9d4_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_fd1dd9d4_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_fd1dd9d4\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 21, in <module>\n    existing_flags = json.loads('{flags:[{feature:flag_fd1dd9d4_0,type:standard,description:,enabled:false,value:preseeded,segment_overrides:0,identity_overrides:0,code_references:0,lifecycle_stage:new},{feature:existing_fd1dd9d4,type:standard,description:,enabled:true,value:keep,segment_overrides:0,identity_overrides:0,code_references:0,lifecycle_stage:new}]}')['flags']\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 21, in <module>\n    existing_flags = json.loads('{flags:[{\"feature\":\"flag_fd1dd9d4_0\",\"type\":\"standard\",\"description\":\"\",\"enabled\":false,\"value\":\"preseeded\",\"segment_overrides\":0,\"identity_overrides\":0,\"code_references\":0,\"lifecycle_stage\":\"new\"},{\"feature\":\"existing_fd1dd9d4\",\"type\":\"standard\",\"description\":\"\",\"enabled\":true,\"value\":\"keep\",\"segment_overrides\":0,\"identity_overrides\":0,\"code_references\":0,\"lifecycle_stage\":\"new\"}]}')['flags']\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\u2713 Created feature FEATURE_fd1dd9d4_0 (6679)\n\u2713 Created feature flag_fd1dd9d4_1 (6680)\n\u2713 Created feature flag_fd1dd9d4_2 (6681)\n\u2713 Created feature flag_fd1dd9d4_3 (6682)\n\u2713 Created feature flag_fd1dd9d4_4 (6683)\n\u2713 Created feature flag_fd1dd9d4_5 (6684)\n\u2713 Created feature flag_fd1dd9d4_6 (6685)\n\u2713 Created feature flag_fd1dd9d4_7 (6686)\n\u2713 Created feature flag_fd1dd9d4_8 (6687)\n\u2713 Created feature FEATURE_fd1dd9d4_1 (6688)\n\u2713 Created feature FEATURE_fd1dd9d4_2 (6689)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

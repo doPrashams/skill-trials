@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_fcac1f3e_0 (12661)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_fcac1f3e_1 (12662)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_fcac1f3e_2 (12663)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_fcac1f3e_3 (12664)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_fcac1f3e_4 (12665)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_fcac1f3e_code (12666)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_fcac1f3e_ld0 (12667)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_fcac1f3e_ld1 (12668)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_fcac1f3e_1 (12669)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_fcac1f3e_10 (12670)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_fcac1f3e_11 (12671)\nDescription     \nType            standard\nDefault value   43\nEnabled         false\nFeature         flag_fcac1f3e_2 (12673)\nDescription     \nType            standard\nDefault value   9\nEnabled         false\nFeature         flag_fcac1f3e_3 (12675)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_fcac1f3e_4 (12677)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_fcac1f3e_5 (12678)\nDescription     \nType            standard\nDefault value   14\nEnabled         false\nFeature         flag_fcac1f3e_6 (12681)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_fcac1f3e_7 (12683)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_fcac1f3e_8 (12685)\nDescription     \nType            standard\nDefault value   20\nEnabled         false\nFeature         flag_fcac1f3e_9 (12687)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_fcac1f3e_0\",\"FEATURE_fcac1f3e_1\",\"FEATURE_fcac1f3e_2\",\"FEATURE_fcac1f3e_3\",\"FEATURE_fcac1f3e_4\",\"FEATURE_fcac1f3e_code\",\"FEATURE_fcac1f3e_ld0\",\"FEATURE_fcac1f3e_ld1\",\"flag_fcac1f3e_1\",\"flag_fcac1f3e_10\",\"flag_fcac1f3e_11\",\"flag_fcac1f3e_2\",\"flag_fcac1f3e_3\",\"flag_fcac1f3e_4\",\"flag_fcac1f3e_5\",\"flag_fcac1f3e_6\",\"flag_fcac1f3e_7\",\"flag_fcac1f3e_8\",\"flag_fcac1f3e_9\"],\"conflicts\":[\"flag_fcac1f3e_0\"]}\n\u2713 Created feature FEATURE_fcac1f3e_0 (12661)\n\u2713 Created feature FEATURE_fcac1f3e_1 (12662)\n\u2713 Created feature FEATURE_fcac1f3e_2 (12663)\n\u2713 Created feature FEATURE_fcac1f3e_3 (12664)\n\u2713 Created feature FEATURE_fcac1f3e_4 (12665)\n\u2713 Created feature FEATURE_fcac1f3e_code (12666)\n\u2713 Created feature FEATURE_fcac1f3e_ld0 (12667)\n\u2713 Created feature FEATURE_fcac1f3e_ld1 (12668)\n\u2713 Created feature flag_fcac1f3e_1 (12669)\n\u2713 Created feature flag_fcac1f3e_10 (12670)\n\u2713 Created feature flag_fcac1f3e_11 (12671)\n\u2713 Created feature flag_fcac1f3e_2 (12673)\n\u2713 Created feature flag_fcac1f3e_3 (12675)\n\u2713 Created feature flag_fcac1f3e_4 (12677)\n\u2713 Created feature flag_fcac1f3e_5 (12678)\n\u2713 Created feature flag_fcac1f3e_6 (12681)\n\u2713 Created feature flag_fcac1f3e_7 (12683)\n\u2713 Created feature flag_fcac1f3e_8 (12685)\n\u2713 Created feature flag_fcac1f3e_9 (12687)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

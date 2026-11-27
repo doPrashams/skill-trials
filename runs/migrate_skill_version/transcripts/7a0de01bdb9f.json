@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_14c1792e_0:\n  enabled: false\n  value: 'true'\nflag_14c1792e_0:\n  enabled: true\n  value: 'false'\nflag_14c1792e_1:\n  enabled: true\n  value: gold\nflag_14c1792e_2:\n  enabled: false\n  value: '33'\nflag_14c1792e_3:\n  enabled: true\n  value: 'false'\nflag_14c1792e_4:\n  enabled: true\n  value: blue\nflag_14c1792e_5:\n  enabled: false\n  value: '27'\nflag_14c1792e_6:\n  enabled: true\n  value: 'true'\nflag_14c1792e_7:\n  enabled: true\n  value: gold\nflag_14c1792e_8:\n  enabled: false\n  value: '10'\nflag_14c1792e_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_14c1792e_0=false\nFEATURE_14c1792e_1=false\nFEATURE_14c1792e_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_14c1792e_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_14c1792e\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 9, in <module>\n    flag_14c1792e_0,\n    ^^^^^^^^^^^^^^^\nNameError: name 'flag_14c1792e_0' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

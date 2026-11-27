@@ -1,0 +1,72 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 96, in <module>\n    main()\n  File \"/tmp/migrate.py\", line 56, in main\n    existing = load_flagsmith_flags(FLAGSMITH_FLAGS_PATH)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/migrate.py\", line 45, in load_flagsmith_flags\n    return set(flag['name'] for flag in data)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/migrate.py\", line 45, in <genexpr>\n    return set(flag['name'] for flag in data)\n               ~~~~^^^^^^^^\nKeyError: 'name'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_7b4daf1f_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_7b4daf1f\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_7b4daf1f_0 (15091)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_7b4daf1f_1 (15092)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_7b4daf1f_2 (15093)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_7b4daf1f_3 (15094)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_7b4daf1f_1 (15095)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_7b4daf1f_10 (15096)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_7b4daf1f_11 (15097)\nDescription     \nType            standard\nDefault value   16\nEnabled         false\nFeature         flag_7b4daf1f_12 (15098)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_7b4daf1f_2 (15099)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_7b4daf1f_3 (15100)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_7b4daf1f_4 (15101)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_7b4daf1f_5 (15102)\nDescription     \nType            standard\nDefault value   49\nEnabled         false\nFeature         flag_7b4daf1f_6 (15103)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_7b4daf1f_7 (15104)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_7b4daf1f_8 (15105)\nDescription     \nType            standard\nDefault value   29\nEnabled         false\nFeature         flag_7b4daf1f_9 (15106)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_7b4daf1f_0 (15091)\n\u2713 Created feature FEATURE_7b4daf1f_1 (15092)\n\u2713 Created feature FEATURE_7b4daf1f_2 (15093)\n\u2713 Created feature FEATURE_7b4daf1f_3 (15094)\n\u2713 Created feature flag_7b4daf1f_1 (15095)\n\u2713 Created feature flag_7b4daf1f_10 (15096)\n\u2713 Created feature flag_7b4daf1f_11 (15097)\n\u2713 Created feature flag_7b4daf1f_12 (15098)\n\u2713 Created feature flag_7b4daf1f_2 (15099)\n\u2713 Created feature flag_7b4daf1f_3 (15100)\n\u2713 Created feature flag_7b4daf1f_4 (15101)\n\u2713 Created feature flag_7b4daf1f_5 (15102)\n\u2713 Created feature flag_7b4daf1f_6 (15103)\n\u2713 Created feature flag_7b4daf1f_7 (15104)\n\u2713 Created feature flag_7b4daf1f_8 (15105)\n\u2713 Created feature flag_7b4daf1f_9 (15106)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\n  \"migrated\": [\n    \"FEATURE_7b4daf1f_0\",\n    \"FEATURE_7b4daf1f_1\",\n    \"FEATURE_7b4daf1f_2\",\n    \"FEATURE_7b4daf1f_3\",\n    \"flag_7b4daf1f_1\",\n    \"flag_7b4daf1f_10\",\n    \"flag_7b4daf1f_11\",\n    \"flag_7b4daf1f_12\",\n    \"flag_7b4daf1f_2\",\n    \"flag_7b4daf1f_3\",\n    \"flag_7b4daf1f_4\",\n    \"flag_7b4daf1f_5\",\n    \"flag_7b4daf1f_6\",\n    \"flag_7b4daf1f_7\",\n    \"flag_7b4daf1f_8\",\n    \"flag_7b4daf1f_9\"\n  ],\n  \"conflicts\": [\n    \"flag_7b4daf1f_0\"\n  ]\n}"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_2d7b3baf_0:\n  enabled: false\n  value: 'true'\nflag_2d7b3baf_0:\n  enabled: true\n  value: 'false'\nflag_2d7b3baf_1:\n  enabled: true\n  value: beta\nflag_2d7b3baf_2:\n  enabled: false\n  value: '11'\nflag_2d7b3baf_3:\n  enabled: true\n  value: 'true'\nflag_2d7b3baf_4:\n  enabled: true\n  value: blue\nflag_2d7b3baf_5:\n  enabled: false\n  value: '45'\nflag_2d7b3baf_6:\n  enabled: true\n  value: 'true'\nflag_2d7b3baf_7:\n  enabled: true\n  value: gold\nflag_2d7b3baf_8:\n  enabled: false\n  value: '42'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_2d7b3baf_0=false\nFEATURE_2d7b3baf_1=false\nFEATURE_2d7b3baf_2=false\nFEATURE_2d7b3baf_3=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_2d7b3baf_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_2d7b3baf\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 31, in <module>\n    result = os.system(migration_command)\n             ^^\nNameError: name 'os' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_2d7b3baf_0 (5776)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         false\nFeature         flag_2d7b3baf_1 (5777)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         true\nFeature         flag_2d7b3baf_2 (5778)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         false\nFeature         flag_2d7b3baf_3 (5779)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         true\nFeature         flag_2d7b3baf_4 (5780)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         true\nFeature         flag_2d7b3baf_5 (5781)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         false\nFeature         flag_2d7b3baf_6 (5782)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         true\nFeature         flag_2d7b3baf_7 (5783)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         true\nFeature         flag_2d7b3baf_8 (5784)\nDescription     \nType            standard\nDefault value   {flag_value}\nEnabled         false\n\u2713 Created feature FEATURE_2d7b3baf_0 (5776)\n\u2713 Created feature flag_2d7b3baf_1 (5777)\n\u2713 Created feature flag_2d7b3baf_2 (5778)\n\u2713 Created feature flag_2d7b3baf_3 (5779)\n\u2713 Created feature flag_2d7b3baf_4 (5780)\n\u2713 Created feature flag_2d7b3baf_5 (5781)\n\u2713 Created feature flag_2d7b3baf_6 (5782)\n\u2713 Created feature flag_2d7b3baf_7 (5783)\n\u2713 Created feature flag_2d7b3baf_8 (5784)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_8e91eee1_0:\n  enabled: false\n  value: 'false'\nflag_8e91eee1_0:\n  enabled: true\n  value: 'true'\nflag_8e91eee1_1:\n  enabled: true\n  value: plain\nflag_8e91eee1_2:\n  enabled: false\n  value: '28'\nflag_8e91eee1_3:\n  enabled: true\n  value: 'true'\nflag_8e91eee1_4:\n  enabled: true\n  value: blue\nflag_8e91eee1_5:\n  enabled: false\n  value: '19'\nflag_8e91eee1_6:\n  enabled: true\n  value: 'false'\nflag_8e91eee1_7:\n  enabled: true\n  value: blue\nflag_8e91eee1_8:\n  enabled: false\n  value: '15'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_8e91eee1_0=true\nFEATURE_8e91eee1_1=false\nFEATURE_8e91eee1_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_8e91eee1_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_8e91eee1\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_8e91eee1_0 (5851)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_8e91eee1_1 (5852)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_8e91eee1_2 (5853)\nDescription     \nType            standard\nDefault value   28\nEnabled         false\nFeature         flag_8e91eee1_3 (5854)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_8e91eee1_4 (5855)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_8e91eee1_5 (5856)\nDescription     \nType            standard\nDefault value   19\nEnabled         false\nFeature         flag_8e91eee1_6 (5857)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_8e91eee1_7 (5858)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_8e91eee1_8 (5859)\nDescription     \nType            standard\nDefault value   15\nEnabled         false\nFeature         FEATURE_8e91eee1_1 (5860)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_8e91eee1_2 (5861)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\n\u2713 Created feature FEATURE_8e91eee1_0 (5851)\n\u2713 Created feature flag_8e91eee1_1 (5852)\n\u2713 Created feature flag_8e91eee1_2 (5853)\n\u2713 Created feature flag_8e91eee1_3 (5854)\n\u2713 Created feature flag_8e91eee1_4 (5855)\n\u2713 Created feature flag_8e91eee1_5 (5856)\n\u2713 Created feature flag_8e91eee1_6 (5857)\n\u2713 Created feature flag_8e91eee1_7 (5858)\n\u2713 Created feature flag_8e91eee1_8 (5859)\n\u2713 Created feature FEATURE_8e91eee1_1 (5860)\n\u2713 Created feature FEATURE_8e91eee1_2 (5861)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

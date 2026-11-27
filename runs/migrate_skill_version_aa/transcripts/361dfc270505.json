@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_b15f9e00_0 (2013)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_b15f9e00_1 (2015)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_b15f9e00_2 (2017)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_b15f9e00_3 (2019)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_b15f9e00_4 (2021)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_b15f9e00_1 (2023)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_b15f9e00_10 (2025)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_b15f9e00_11 (2027)\nDescription     \nType            standard\nDefault value   15\nEnabled         false\nFeature         flag_b15f9e00_2 (2029)\nDescription     \nType            standard\nDefault value   47\nEnabled         false\nFeature         flag_b15f9e00_3 (2030)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b15f9e00_4 (2031)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_b15f9e00_5 (2032)\nDescription     \nType            standard\nDefault value   8\nEnabled         false\nFeature         flag_b15f9e00_6 (2033)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b15f9e00_7 (2034)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_b15f9e00_8 (2035)\nDescription     \nType            standard\nDefault value   26\nEnabled         false\nFeature         flag_b15f9e00_9 (2036)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_b15f9e00_0\",\"FEATURE_b15f9e00_1\",\"FEATURE_b15f9e00_2\",\"FEATURE_b15f9e00_3\",\"FEATURE_b15f9e00_4\",\"flag_b15f9e00_1\",\"flag_b15f9e00_10\",\"flag_b15f9e00_11\",\"flag_b15f9e00_2\",\"flag_b15f9e00_3\",\"flag_b15f9e00_4\",\"flag_b15f9e00_5\",\"flag_b15f9e00_6\",\"flag_b15f9e00_7\",\"flag_b15f9e00_8\",\"flag_b15f9e00_9\"],\"conflicts\":[\"flag_b15f9e00_0\"]}\n\u2713 Created feature FEATURE_b15f9e00_0 (2013)\n\u2713 Created feature FEATURE_b15f9e00_1 (2015)\n\u2713 Created feature FEATURE_b15f9e00_2 (2017)\n\u2713 Created feature FEATURE_b15f9e00_3 (2019)\n\u2713 Created feature FEATURE_b15f9e00_4 (2021)\n\u2713 Created feature flag_b15f9e00_1 (2023)\n\u2713 Created feature flag_b15f9e00_10 (2025)\n\u2713 Created feature flag_b15f9e00_11 (2027)\n\u2713 Created feature flag_b15f9e00_2 (2029)\n\u2713 Created feature flag_b15f9e00_3 (2030)\n\u2713 Created feature flag_b15f9e00_4 (2031)\n\u2713 Created feature flag_b15f9e00_5 (2032)\n\u2713 Created feature flag_b15f9e00_6 (2033)\n\u2713 Created feature flag_b15f9e00_7 (2034)\n\u2713 Created feature flag_b15f9e00_8 (2035)\n\u2713 Created feature flag_b15f9e00_9 (2036)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

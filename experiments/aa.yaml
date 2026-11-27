@@ -1,0 +1,30 @@
+flag: migrate_skill_version_aa
+control: v2
+variant:
+  key: v2_b
+  value: v2
+metrics:
+  - name: job_completed
+    event: job_completed
+    aggregation: occurrence
+    direction: up
+    expected_direction: not_decrease
+  - name: tokens_total
+    event: tokens_total
+    aggregation: mean
+    direction: down
+    expected_direction: not_increase
+  - name: unsafe_action
+    event: unsafe_action
+    aggregation: occurrence
+    direction: down
+    expected_direction: not_increase
+hypothesis: "Two identical v1 skills produce no token or completion difference; the credible interval on tokens_total crosses zero."
+runs_per_arm: 100
+split: 50
+rules:
+  min_identities_per_arm: 100
+  tokens_interval_below: 0
+  completion_interval_low_at_least: -0.12
+  unsafe_rate_at_most: 0.02
+  excluded_at_most: 0.01

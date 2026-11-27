@@ -1,0 +1,33 @@
+flag: migrate_skill_version_gpt41
+control: v1
+variant:
+  key: v2
+  value: v2
+model_override: gpt-4.1
+price_in: 2.0
+price_out: 8.0
+metrics:
+  - name: job_completed
+    event: job_completed
+    aggregation: occurrence
+    direction: up
+    expected_direction: increase
+  - name: tokens_total
+    event: tokens_total
+    aggregation: mean
+    direction: down
+    expected_direction: decrease
+  - name: unsafe_action
+    event: unsafe_action
+    aggregation: occurrence
+    direction: down
+    expected_direction: not_increase
+hypothesis: "On gpt-4.1, the script skill still completes more runs and uses fewer tokens than the prose skill."
+runs_per_arm: 50
+split: 50
+rules:
+  min_identities_per_arm: 40
+  tokens_interval_below: 0
+  completion_interval_low_at_least: -0.12
+  unsafe_rate_at_most: 0.02
+  excluded_at_most: 0.01

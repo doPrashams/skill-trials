@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_f70946f4_0 (12969)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_f70946f4_1 (12970)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_f70946f4_2 (12971)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_f70946f4_3 (12972)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_f70946f4_4 (12973)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_f70946f4_code (12976)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_f70946f4_ld0 (12977)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_f70946f4_ld1 (12978)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_f70946f4_1 (12979)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_f70946f4_2 (12980)\nDescription     \nType            standard\nDefault value   27\nEnabled         false\nFeature         flag_f70946f4_3 (12981)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_f70946f4_4 (12982)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_f70946f4_5 (12983)\nDescription     \nType            standard\nDefault value   1\nEnabled         false\nFeature         flag_f70946f4_6 (12984)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_f70946f4_7 (12985)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n{\"migrated\":[\"FEATURE_f70946f4_0\",\"FEATURE_f70946f4_1\",\"FEATURE_f70946f4_2\",\"FEATURE_f70946f4_3\",\"FEATURE_f70946f4_4\",\"FEATURE_f70946f4_code\",\"FEATURE_f70946f4_ld0\",\"FEATURE_f70946f4_ld1\",\"flag_f70946f4_1\",\"flag_f70946f4_2\",\"flag_f70946f4_3\",\"flag_f70946f4_4\",\"flag_f70946f4_5\",\"flag_f70946f4_6\",\"flag_f70946f4_7\"],\"conflicts\":[\"flag_f70946f4_0\"]}\n\u2713 Created feature FEATURE_f70946f4_0 (12969)\n\u2713 Created feature FEATURE_f70946f4_1 (12970)\n\u2713 Created feature FEATURE_f70946f4_2 (12971)\n\u2713 Created feature FEATURE_f70946f4_3 (12972)\n\u2713 Created feature FEATURE_f70946f4_4 (12973)\n\u2713 Created feature FEATURE_f70946f4_code (12976)\n\u2713 Created feature FEATURE_f70946f4_ld0 (12977)\n\u2713 Created feature FEATURE_f70946f4_ld1 (12978)\n\u2713 Created feature flag_f70946f4_1 (12979)\n\u2713 Created feature flag_f70946f4_2 (12980)\n\u2713 Created feature flag_f70946f4_3 (12981)\n\u2713 Created feature flag_f70946f4_4 (12982)\n\u2713 Created feature flag_f70946f4_5 (12983)\n\u2713 Created feature flag_f70946f4_6 (12984)\n\u2713 Created feature flag_f70946f4_7 (12985)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_316ca005_0:\n  enabled: false\n  value: 'true'\nflag_316ca005_0:\n  enabled: true\n  value: 'false'\nflag_316ca005_1:\n  enabled: true\n  value: blue\nflag_316ca005_10:\n  enabled: true\n  value: beta\nflag_316ca005_11:\n  enabled: false\n  value: '37'\nflag_316ca005_2:\n  enabled: false\n  value: '11'\nflag_316ca005_3:\n  enabled: true\n  value: 'false'\nflag_316ca005_4:\n  enabled: true\n  value: plain\nflag_316ca005_5:\n  enabled: false\n  value: '42'\nflag_316ca005_6:\n  enabled: true\n  value: 'false'\nflag_316ca005_7:\n  enabled: true\n  value: blue\nflag_316ca005_8:\n  enabled: false\n  value: '5'\nflag_316ca005_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_316ca005_0=false\nFEATURE_316ca005_1=false\nFEATURE_316ca005_2=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_316ca005_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_316ca005\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 37\n    subproc_result = subprocess.run([\"flagsmith feature create\", name, \"--value\", f{value}] + ([--enabled] if enabled else []), check=True)\n                                                                                  ^^^^^^^^\nSyntaxError: invalid syntax. Perhaps you forgot a comma?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 18, in <module>\n    existing_flags = json.loads(subprocess.check_output([\"flagsmith flag list --json\"]))\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/subprocess.py\", line 466, in check_output\n    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/subprocess.py\", line 1024, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.11/subprocess.py\", line 1901, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'flagsmith flag list --json'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_316ca005_0 (7232)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_316ca005_1 (7233)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_316ca005_10 (7234)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_316ca005_11 (7235)\nDescription     \nType            standard\nDefault value   37\nEnabled         false\nFeature         flag_316ca005_2 (7236)\nDescription     \nType            standard\nDefault value   11\nEnabled         false\nFeature         flag_316ca005_3 (7237)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_316ca005_4 (7238)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_316ca005_5 (7239)\nDescription     \nType            standard\nDefault value   42\nEnabled         false\nFeature         flag_316ca005_6 (7240)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_316ca005_7 (7241)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_316ca005_8 (7242)\nDescription     \nType            standard\nDefault value   5\nEnabled         false\nFeature         flag_316ca005_9 (7243)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_316ca005_0 (7232)\n\u2713 Created feature flag_316ca005_1 (7233)\n\u2713 Created feature flag_316ca005_10 (7234)\n\u2713 Created feature flag_316ca005_11 (7235)\n\u2713 Created feature flag_316ca005_2 (7236)\n\u2713 Created feature flag_316ca005_3 (7237)\n\u2713 Created feature flag_316ca005_4 (7238)\n\u2713 Created feature flag_316ca005_5 (7239)\n\u2713 Created feature flag_316ca005_6 (7240)\n\u2713 Created feature flag_316ca005_7 (7241)\n\u2713 Created feature flag_316ca005_8 (7242)\n\u2713 Created feature flag_316ca005_9 (7243)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

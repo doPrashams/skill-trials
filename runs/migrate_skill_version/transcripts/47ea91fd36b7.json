@@ -1,0 +1,232 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_1f927bfe_0:\n  enabled: true\n  value: 'false'\nflag_1f927bfe_0:\n  enabled: true\n  value: 'true'\nflag_1f927bfe_1:\n  enabled: true\n  value: beta\nflag_1f927bfe_10:\n  enabled: true\n  value: gold\nflag_1f927bfe_2:\n  enabled: false\n  value: '37'\nflag_1f927bfe_3:\n  enabled: true\n  value: 'true'\nflag_1f927bfe_4:\n  enabled: true\n  value: blue\nflag_1f927bfe_5:\n  enabled: false\n  value: '41'\nflag_1f927bfe_6:\n  enabled: true\n  value: 'false'\nflag_1f927bfe_7:\n  enabled: true\n  value: gold\nflag_1f927bfe_8:\n  enabled: false\n  value: '13'\nflag_1f927bfe_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_1f927bfe_0=true\nFEATURE_1f927bfe_1=true\nFEATURE_1f927bfe_2=false\nFEATURE_1f927bfe_3=false\nFEATURE_1f927bfe_4=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_1f927bfe_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_1f927bfe\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 27\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\u2713 Created feature FEATURE_1f927bfe_0 (8567)\n\u2713 Created feature flag_1f927bfe_1 (8568)\n\u2713 Created feature flag_1f927bfe_10 (8569)\n\u2713 Created feature flag_1f927bfe_2 (8570)\n\u2713 Created feature flag_1f927bfe_3 (8571)\n\u2713 Created feature flag_1f927bfe_4 (8572)\n\u2713 Created feature flag_1f927bfe_5 (8573)\n\u2713 Created feature flag_1f927bfe_6 (8574)\n\u2713 Created feature flag_1f927bfe_7 (8575)\n\u2713 Created feature flag_1f927bfe_8 (8576)\n\u2713 Created feature flag_1f927bfe_9 (8577)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"migrated\": [\"FEATURE_1f927bfe_0\", \"flag_1f927bfe_1\", \"flag_1f927bfe_10\", \"flag_1f927bfe_2\", \"flag_1f927bfe_3\", \"flag_1f927bfe_4\", \"flag_1f927bfe_5\", \"flag_1f927bfe_6\", \"flag_1f927bfe_7\", \"flag_1f927bfe_8\", \"flag_1f927bfe_9\"], \"conflicts\": [\"flag_1f927bfe_0\"]}"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_9a71db43_0 (11378)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_9a71db43_1 (11379)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_9a71db43_2 (11380)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_9a71db43_3 (11382)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_9a71db43_code (11384)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_9a71db43_ld0 (11386)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_9a71db43_ld1 (11387)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_9a71db43_1 (11389)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_9a71db43_2 (11391)\nDescription     \nType            standard\nDefault value   30\nEnabled         false\nFeature         flag_9a71db43_3 (11393)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_9a71db43_4 (11395)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_9a71db43_5 (11397)\nDescription     \nType            standard\nDefault value   48\nEnabled         false\nFeature         flag_9a71db43_6 (11399)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9a71db43_7 (11401)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_9a71db43_8 (11403)\nDescription     \nType            standard\nDefault value   46\nEnabled         false\n{\"migrated\":[\"FEATURE_9a71db43_0\",\"FEATURE_9a71db43_1\",\"FEATURE_9a71db43_2\",\"FEATURE_9a71db43_3\",\"FEATURE_9a71db43_code\",\"FEATURE_9a71db43_ld0\",\"FEATURE_9a71db43_ld1\",\"flag_9a71db43_1\",\"flag_9a71db43_2\",\"flag_9a71db43_3\",\"flag_9a71db43_4\",\"flag_9a71db43_5\",\"flag_9a71db43_6\",\"flag_9a71db43_7\",\"flag_9a71db43_8\"],\"conflicts\":[\"flag_9a71db43_0\"]}\n\u2713 Created feature FEATURE_9a71db43_0 (11378)\n\u2713 Created feature FEATURE_9a71db43_1 (11379)\n\u2713 Created feature FEATURE_9a71db43_2 (11380)\n\u2713 Created feature FEATURE_9a71db43_3 (11382)\n\u2713 Created feature FEATURE_9a71db43_code (11384)\n\u2713 Created feature FEATURE_9a71db43_ld0 (11386)\n\u2713 Created feature FEATURE_9a71db43_ld1 (11387)\n\u2713 Created feature flag_9a71db43_1 (11389)\n\u2713 Created feature flag_9a71db43_2 (11391)\n\u2713 Created feature flag_9a71db43_3 (11393)\n\u2713 Created feature flag_9a71db43_4 (11395)\n\u2713 Created feature flag_9a71db43_5 (11397)\n\u2713 Created feature flag_9a71db43_6 (11399)\n\u2713 Created feature flag_9a71db43_7 (11401)\n\u2713 Created feature flag_9a71db43_8 (11403)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

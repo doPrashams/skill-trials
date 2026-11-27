@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_010a0424_0 (4338)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_010a0424_1 (4339)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_010a0424_2 (4340)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_010a0424_1 (4341)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_010a0424_2 (4342)\nDescription     \nType            standard\nDefault value   10\nEnabled         false\nFeature         flag_010a0424_3 (4343)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_010a0424_4 (4344)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_010a0424_5 (4346)\nDescription     \nType            standard\nDefault value   12\nEnabled         false\nFeature         flag_010a0424_6 (4348)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_010a0424_0\",\"FEATURE_010a0424_1\",\"FEATURE_010a0424_2\",\"flag_010a0424_1\",\"flag_010a0424_2\",\"flag_010a0424_3\",\"flag_010a0424_4\",\"flag_010a0424_5\",\"flag_010a0424_6\"],\"conflicts\":[\"flag_010a0424_0\"]}\n\u2713 Created feature FEATURE_010a0424_0 (4338)\n\u2713 Created feature FEATURE_010a0424_1 (4339)\n\u2713 Created feature FEATURE_010a0424_2 (4340)\n\u2713 Created feature flag_010a0424_1 (4341)\n\u2713 Created feature flag_010a0424_2 (4342)\n\u2713 Created feature flag_010a0424_3 (4343)\n\u2713 Created feature flag_010a0424_4 (4344)\n\u2713 Created feature flag_010a0424_5 (4346)\n\u2713 Created feature flag_010a0424_6 (4348)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

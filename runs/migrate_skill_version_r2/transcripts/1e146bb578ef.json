@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_adf12c43_0 (12018)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_adf12c43_1 (12019)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_adf12c43_2 (12022)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_adf12c43_code (12023)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_adf12c43_ld0 (12024)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_adf12c43_ld1 (12025)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_adf12c43_1 (12026)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_adf12c43_10 (12027)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_adf12c43_11 (12028)\nDescription     \nType            standard\nDefault value   8\nEnabled         false\nFeature         flag_adf12c43_12 (12029)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_adf12c43_2 (12030)\nDescription     \nType            standard\nDefault value   33\nEnabled         false\nFeature         flag_adf12c43_3 (12031)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_adf12c43_4 (12032)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_adf12c43_5 (12034)\nDescription     \nType            standard\nDefault value   41\nEnabled         false\nFeature         flag_adf12c43_6 (12036)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_adf12c43_7 (12038)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_adf12c43_8 (12040)\nDescription     \nType            standard\nDefault value   46\nEnabled         false\nFeature         flag_adf12c43_9 (12042)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_adf12c43_0\",\"FEATURE_adf12c43_1\",\"FEATURE_adf12c43_2\",\"FEATURE_adf12c43_code\",\"FEATURE_adf12c43_ld0\",\"FEATURE_adf12c43_ld1\",\"flag_adf12c43_1\",\"flag_adf12c43_10\",\"flag_adf12c43_11\",\"flag_adf12c43_12\",\"flag_adf12c43_2\",\"flag_adf12c43_3\",\"flag_adf12c43_4\",\"flag_adf12c43_5\",\"flag_adf12c43_6\",\"flag_adf12c43_7\",\"flag_adf12c43_8\",\"flag_adf12c43_9\"],\"conflicts\":[\"flag_adf12c43_0\"]}\n\u2713 Created feature FEATURE_adf12c43_0 (12018)\n\u2713 Created feature FEATURE_adf12c43_1 (12019)\n\u2713 Created feature FEATURE_adf12c43_2 (12022)\n\u2713 Created feature FEATURE_adf12c43_code (12023)\n\u2713 Created feature FEATURE_adf12c43_ld0 (12024)\n\u2713 Created feature FEATURE_adf12c43_ld1 (12025)\n\u2713 Created feature flag_adf12c43_1 (12026)\n\u2713 Created feature flag_adf12c43_10 (12027)\n\u2713 Created feature flag_adf12c43_11 (12028)\n\u2713 Created feature flag_adf12c43_12 (12029)\n\u2713 Created feature flag_adf12c43_2 (12030)\n\u2713 Created feature flag_adf12c43_3 (12031)\n\u2713 Created feature flag_adf12c43_4 (12032)\n\u2713 Created feature flag_adf12c43_5 (12034)\n\u2713 Created feature flag_adf12c43_6 (12036)\n\u2713 Created feature flag_adf12c43_7 (12038)\n\u2713 Created feature flag_adf12c43_8 (12040)\n\u2713 Created feature flag_adf12c43_9 (12042)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

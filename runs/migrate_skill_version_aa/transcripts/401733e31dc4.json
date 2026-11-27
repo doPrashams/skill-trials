@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_3314ec60_0 (3785)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_3314ec60_1 (3786)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_3314ec60_2 (3787)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_3314ec60_1 (3788)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_3314ec60_2 (3789)\nDescription     \nType            standard\nDefault value   36\nEnabled         false\nFeature         flag_3314ec60_3 (3790)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_3314ec60_4 (3791)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_3314ec60_5 (3792)\nDescription     \nType            standard\nDefault value   22\nEnabled         false\nFeature         flag_3314ec60_6 (3793)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_3314ec60_0\",\"FEATURE_3314ec60_1\",\"FEATURE_3314ec60_2\",\"flag_3314ec60_1\",\"flag_3314ec60_2\",\"flag_3314ec60_3\",\"flag_3314ec60_4\",\"flag_3314ec60_5\",\"flag_3314ec60_6\"],\"conflicts\":[\"flag_3314ec60_0\"]}\n\u2713 Created feature FEATURE_3314ec60_0 (3785)\n\u2713 Created feature FEATURE_3314ec60_1 (3786)\n\u2713 Created feature FEATURE_3314ec60_2 (3787)\n\u2713 Created feature flag_3314ec60_1 (3788)\n\u2713 Created feature flag_3314ec60_2 (3789)\n\u2713 Created feature flag_3314ec60_3 (3790)\n\u2713 Created feature flag_3314ec60_4 (3791)\n\u2713 Created feature flag_3314ec60_5 (3792)\n\u2713 Created feature flag_3314ec60_6 (3793)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

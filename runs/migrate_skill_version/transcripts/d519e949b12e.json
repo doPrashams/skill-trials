@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_f5cd9152_0:\n  enabled: true\n  value: 'false'\nflag_f5cd9152_0:\n  enabled: true\n  value: 'true'\nflag_f5cd9152_1:\n  enabled: true\n  value: gold\nflag_f5cd9152_10:\n  enabled: true\n  value: beta\nflag_f5cd9152_11:\n  enabled: false\n  value: '32'\nflag_f5cd9152_2:\n  enabled: false\n  value: '44'\nflag_f5cd9152_3:\n  enabled: true\n  value: 'true'\nflag_f5cd9152_4:\n  enabled: true\n  value: gold\nflag_f5cd9152_5:\n  enabled: false\n  value: '5'\nflag_f5cd9152_6:\n  enabled: true\n  value: 'true'\nflag_f5cd9152_7:\n  enabled: true\n  value: gold\nflag_f5cd9152_8:\n  enabled: false\n  value: '4'\nflag_f5cd9152_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_f5cd9152_0=true\nFEATURE_f5cd9152_1=false\nFEATURE_f5cd9152_2=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_f5cd9152_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_f5cd9152\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_f5cd9152_0 (6665)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_f5cd9152_1 (6666)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_f5cd9152_10 (6667)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_f5cd9152_11 (6668)\nDescription     \nType            standard\nDefault value   32\nEnabled         false\nFeature         flag_f5cd9152_2 (6669)\nDescription     \nType            standard\nDefault value   44\nEnabled         false\nFeature         flag_f5cd9152_3 (6670)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_f5cd9152_4 (6671)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_f5cd9152_5 (6672)\nDescription     \nType            standard\nDefault value   5\nEnabled         false\nFeature         flag_f5cd9152_6 (6673)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_f5cd9152_7 (6674)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_f5cd9152_8 (6675)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_f5cd9152_9 (6676)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_f5cd9152_0 (6665)\n\u2713 Created feature flag_f5cd9152_1 (6666)\n\u2713 Created feature flag_f5cd9152_10 (6667)\n\u2713 Created feature flag_f5cd9152_11 (6668)\n\u2713 Created feature flag_f5cd9152_2 (6669)\n\u2713 Created feature flag_f5cd9152_3 (6670)\n\u2713 Created feature flag_f5cd9152_4 (6671)\n\u2713 Created feature flag_f5cd9152_5 (6672)\n\u2713 Created feature flag_f5cd9152_6 (6673)\n\u2713 Created feature flag_f5cd9152_7 (6674)\n\u2713 Created feature flag_f5cd9152_8 (6675)\n\u2713 Created feature flag_f5cd9152_9 (6676)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

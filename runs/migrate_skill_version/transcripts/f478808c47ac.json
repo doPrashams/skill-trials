@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_30847e62_0:\n  enabled: false\n  value: 'false'\nflag_30847e62_0:\n  enabled: true\n  value: 'false'\nflag_30847e62_1:\n  enabled: true\n  value: plain\nflag_30847e62_2:\n  enabled: false\n  value: '16'\nflag_30847e62_3:\n  enabled: true\n  value: 'true'\nflag_30847e62_4:\n  enabled: true\n  value: gold\nflag_30847e62_5:\n  enabled: false\n  value: '48'\nflag_30847e62_6:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_30847e62_0=true\nFEATURE_30847e62_1=false\nFEATURE_30847e62_2=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_30847e62_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_30847e62\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 1: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 1: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\npython3: can't open file '/tmp/migrate.py.': [Errno 2] No such file or directory\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_30847e62_0 (5029)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_30847e62_1 (5030)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_30847e62_2 (5031)\nDescription     \nType            standard\nDefault value   16\nEnabled         false\nFeature         flag_30847e62_3 (5032)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_30847e62_4 (5033)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_30847e62_5 (5034)\nDescription     \nType            standard\nDefault value   48\nEnabled         false\nFeature         flag_30847e62_6 (5035)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_30847e62_0 (5029)\n\u2713 Created feature flag_30847e62_1 (5030)\n\u2713 Created feature flag_30847e62_2 (5031)\n\u2713 Created feature flag_30847e62_3 (5032)\n\u2713 Created feature flag_30847e62_4 (5033)\n\u2713 Created feature flag_30847e62_5 (5034)\n\u2713 Created feature flag_30847e62_6 (5035)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_faf3a000_0 (1889)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_faf3a000_1 (1891)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_faf3a000_2 (1892)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_faf3a000_3 (1894)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_faf3a000_1 (1896)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_faf3a000_2 (1898)\nDescription     \nType            standard\nDefault value   1\nEnabled         false\nFeature         flag_faf3a000_3 (1900)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_faf3a000_4 (1902)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_faf3a000_5 (1903)\nDescription     \nType            standard\nDefault value   29\nEnabled         false\nFeature         flag_faf3a000_6 (1904)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_faf3a000_0\",\"FEATURE_faf3a000_1\",\"FEATURE_faf3a000_2\",\"FEATURE_faf3a000_3\",\"flag_faf3a000_1\",\"flag_faf3a000_2\",\"flag_faf3a000_3\",\"flag_faf3a000_4\",\"flag_faf3a000_5\",\"flag_faf3a000_6\"],\"conflicts\":[\"flag_faf3a000_0\"]}\n\u2713 Created feature FEATURE_faf3a000_0 (1889)\n\u2713 Created feature FEATURE_faf3a000_1 (1891)\n\u2713 Created feature FEATURE_faf3a000_2 (1892)\n\u2713 Created feature FEATURE_faf3a000_3 (1894)\n\u2713 Created feature flag_faf3a000_1 (1896)\n\u2713 Created feature flag_faf3a000_2 (1898)\n\u2713 Created feature flag_faf3a000_3 (1900)\n\u2713 Created feature flag_faf3a000_4 (1902)\n\u2713 Created feature flag_faf3a000_5 (1903)\n\u2713 Created feature flag_faf3a000_6 (1904)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

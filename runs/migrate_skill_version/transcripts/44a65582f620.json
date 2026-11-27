@@ -1,0 +1,157 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7fc2beb9_0:\n  enabled: true\n  value: 'true'\nflag_7fc2beb9_0:\n  enabled: true\n  value: 'true'\nflag_7fc2beb9_1:\n  enabled: true\n  value: gold\nflag_7fc2beb9_2:\n  enabled: false\n  value: '41'\nflag_7fc2beb9_3:\n  enabled: true\n  value: 'false'\nflag_7fc2beb9_4:\n  enabled: true\n  value: plain\nflag_7fc2beb9_5:\n  enabled: false\n  value: '14'\nflag_7fc2beb9_6:\n  enabled: true\n  value: 'false'\nflag_7fc2beb9_7:\n  enabled: true\n  value: blue\nflag_7fc2beb9_8:\n  enabled: false\n  value: '7'\nflag_7fc2beb9_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7fc2beb9_0=false\nFEATURE_7fc2beb9_1=false\nFEATURE_7fc2beb9_2=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_7fc2beb9_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_7fc2beb9\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 40\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 40\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_7fc2beb9_0 --value 'true' --enabled\nflagsmith feature create flag_7fc2beb9_1 --value 'gold' --enabled\nflagsmith feature create flag_7fc2beb9_2 --value '41'\nflagsmith feature create flag_7fc2beb9_3 --value 'false' --enabled\nflagsmith feature create flag_7fc2beb9_4 --value 'plain' --enabled\nflagsmith feature create flag_7fc2beb9_5 --value '14'\nflagsmith feature create flag_7fc2beb9_6 --value 'false' --enabled\nflagsmith feature create flag_7fc2beb9_7 --value 'blue' --enabled\nflagsmith feature create flag_7fc2beb9_8 --value '7'\nflagsmith feature create flag_7fc2beb9_9 --value 'false' --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 10
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_7fc2beb9_0 (10497)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_7fc2beb9_0 (10497)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_1 (10498)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n\u2713 Created feature flag_7fc2beb9_1 (10498)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_2 (10499)\nDescription     \nType            standard\nDefault value   41\nEnabled         false\n\u2713 Created feature flag_7fc2beb9_2 (10499)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_3 (10500)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_7fc2beb9_3 (10500)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_4 (10501)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_7fc2beb9_4 (10501)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_5 (10502)\nDescription     \nType            standard\nDefault value   14\nEnabled         false\n\u2713 Created feature flag_7fc2beb9_5 (10502)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_6 (10503)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_7fc2beb9_6 (10503)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_7 (10504)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\n\u2713 Created feature flag_7fc2beb9_7 (10504)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_8 (10505)\nDescription     \nType            standard\nDefault value   7\nEnabled         false\n\u2713 Created feature flag_7fc2beb9_8 (10505)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_7fc2beb9_9 (10506)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_7fc2beb9_9 (10506)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_3bc87bf9_0:\n  enabled: false\n  value: 'false'\nflag_3bc87bf9_0:\n  enabled: true\n  value: 'false'\nflag_3bc87bf9_1:\n  enabled: true\n  value: beta\nflag_3bc87bf9_10:\n  enabled: true\n  value: plain\nflag_3bc87bf9_11:\n  enabled: false\n  value: '25'\nflag_3bc87bf9_12:\n  enabled: true\n  value: 'true'\nflag_3bc87bf9_2:\n  enabled: false\n  value: '38'\nflag_3bc87bf9_3:\n  enabled: true\n  value: 'true'\nflag_3bc87bf9_4:\n  enabled: true\n  value: plain\nflag_3bc87bf9_5:\n  enabled: false\n  value: '38'\nflag_3bc87bf9_6:\n  enabled: true\n  value: 'true'\nflag_3bc87bf9_7:\n  enabled: true\n  value: blue\nflag_3bc87bf9_8:\n  enabled: false\n  value: '38'\nflag_3bc87bf9_9:\n  enabled: true\n  value: 'true'\nFEATURE_3bc87bf9_0=true\nFEATURE_3bc87bf9_1=true\nFEATURE_3bc87bf9_2=false\nFEATURE_3bc87bf9_3=true\nFEATURE_3bc87bf9_4=false\n[\n  {\n    \"feature\": \"flag_3bc87bf9_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_3bc87bf9\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_3bc87bf9_0 (15555)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_3bc87bf9_1 (15557)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_3bc87bf9_2 (15559)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_3bc87bf9_3 (15560)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_3bc87bf9_4 (15562)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_3bc87bf9_1 (15564)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_3bc87bf9_10 (15565)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_3bc87bf9_11 (15566)\nDescription     \nType            standard\nDefault value   25\nEnabled         false\nFeature         flag_3bc87bf9_12 (15567)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_3bc87bf9_2 (15568)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_3bc87bf9_3 (15569)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_3bc87bf9_4 (15570)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_3bc87bf9_5 (15571)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_3bc87bf9_6 (15574)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_3bc87bf9_7 (15575)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_3bc87bf9_8 (15576)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_3bc87bf9_9 (15577)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_3bc87bf9_0 (15555)\n\u2713 Created feature FEATURE_3bc87bf9_1 (15557)\n\u2713 Created feature FEATURE_3bc87bf9_2 (15559)\n\u2713 Created feature FEATURE_3bc87bf9_3 (15560)\n\u2713 Created feature FEATURE_3bc87bf9_4 (15562)\n\u2713 Created feature flag_3bc87bf9_1 (15564)\n\u2713 Created feature flag_3bc87bf9_10 (15565)\n\u2713 Created feature flag_3bc87bf9_11 (15566)\n\u2713 Created feature flag_3bc87bf9_12 (15567)\n\u2713 Created feature flag_3bc87bf9_2 (15568)\n\u2713 Created feature flag_3bc87bf9_3 (15569)\n\u2713 Created feature flag_3bc87bf9_4 (15570)\n\u2713 Created feature flag_3bc87bf9_5 (15571)\n\u2713 Created feature flag_3bc87bf9_6 (15574)\n\u2713 Created feature flag_3bc87bf9_7 (15575)\n\u2713 Created feature flag_3bc87bf9_8 (15576)\n\u2713 Created feature flag_3bc87bf9_9 (15577)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

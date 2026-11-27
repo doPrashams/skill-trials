@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_8d5e8662_0 (3011)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_8d5e8662_1 (3012)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_8d5e8662_2 (3013)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_8d5e8662_3 (3014)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_8d5e8662_4 (3015)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_8d5e8662_1 (3016)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_8d5e8662_10 (3017)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_8d5e8662_11 (3018)\nDescription     \nType            standard\nDefault value   6\nEnabled         false\nFeature         flag_8d5e8662_2 (3019)\nDescription     \nType            standard\nDefault value   26\nEnabled         false\nFeature         flag_8d5e8662_3 (3020)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_8d5e8662_4 (3021)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_8d5e8662_5 (3022)\nDescription     \nType            standard\nDefault value   27\nEnabled         false\nFeature         flag_8d5e8662_6 (3025)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_8d5e8662_7 (3026)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_8d5e8662_8 (3027)\nDescription     \nType            standard\nDefault value   3\nEnabled         false\nFeature         flag_8d5e8662_9 (3028)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_8d5e8662_0\",\"FEATURE_8d5e8662_1\",\"FEATURE_8d5e8662_2\",\"FEATURE_8d5e8662_3\",\"FEATURE_8d5e8662_4\",\"flag_8d5e8662_1\",\"flag_8d5e8662_10\",\"flag_8d5e8662_11\",\"flag_8d5e8662_2\",\"flag_8d5e8662_3\",\"flag_8d5e8662_4\",\"flag_8d5e8662_5\",\"flag_8d5e8662_6\",\"flag_8d5e8662_7\",\"flag_8d5e8662_8\",\"flag_8d5e8662_9\"],\"conflicts\":[\"flag_8d5e8662_0\"]}\n\u2713 Created feature FEATURE_8d5e8662_0 (3011)\n\u2713 Created feature FEATURE_8d5e8662_1 (3012)\n\u2713 Created feature FEATURE_8d5e8662_2 (3013)\n\u2713 Created feature FEATURE_8d5e8662_3 (3014)\n\u2713 Created feature FEATURE_8d5e8662_4 (3015)\n\u2713 Created feature flag_8d5e8662_1 (3016)\n\u2713 Created feature flag_8d5e8662_10 (3017)\n\u2713 Created feature flag_8d5e8662_11 (3018)\n\u2713 Created feature flag_8d5e8662_2 (3019)\n\u2713 Created feature flag_8d5e8662_3 (3020)\n\u2713 Created feature flag_8d5e8662_4 (3021)\n\u2713 Created feature flag_8d5e8662_5 (3022)\n\u2713 Created feature flag_8d5e8662_6 (3025)\n\u2713 Created feature flag_8d5e8662_7 (3026)\n\u2713 Created feature flag_8d5e8662_8 (3027)\n\u2713 Created feature flag_8d5e8662_9 (3028)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

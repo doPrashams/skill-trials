@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_f5cb4658_0\",\"enabled\":false,\"value\":\"false\"},{\"name\":\"FEATURE_f5cb4658_1\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_f5cb4658_2\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_f5cb4658_3\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_f5cb4658_1\",\"enabled\":true,\"value\":\"beta\"},{\"name\":\"flag_f5cb4658_2\",\"enabled\":false,\"value\":\"30\"},{\"name\":\"flag_f5cb4658_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_f5cb4658_4\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_f5cb4658_5\",\"enabled\":false,\"value\":\"43\"},{\"name\":\"flag_f5cb4658_6\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_f5cb4658_7\",\"enabled\":true,\"value\":\"gold\"},{\"name\":\"flag_f5cb4658_8\",\"enabled\":false,\"value\":\"3\"},{\"name\":\"flag_f5cb4658_9\",\"enabled\":true,\"value\":\"true\"}],\"conflicts\":[\"flag_f5cb4658_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_f5cb4658_0 (15666)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_f5cb4658_1 (15667)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_f5cb4658_2 (15668)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_f5cb4658_3 (15669)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_f5cb4658_1 (15672)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_f5cb4658_2 (15673)\nDescription     \nType            standard\nDefault value   30\nEnabled         false\nFeature         flag_f5cb4658_3 (15674)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_f5cb4658_4 (15675)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_f5cb4658_5 (15676)\nDescription     \nType            standard\nDefault value   43\nEnabled         false\nFeature         flag_f5cb4658_6 (15677)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_f5cb4658_7 (15678)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_f5cb4658_8 (15679)\nDescription     \nType            standard\nDefault value   3\nEnabled         false\nFeature         flag_f5cb4658_9 (15680)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_f5cb4658_0\",\"FEATURE_f5cb4658_1\",\"FEATURE_f5cb4658_2\",\"FEATURE_f5cb4658_3\",\"flag_f5cb4658_1\",\"flag_f5cb4658_2\",\"flag_f5cb4658_3\",\"flag_f5cb4658_4\",\"flag_f5cb4658_5\",\"flag_f5cb4658_6\",\"flag_f5cb4658_7\",\"flag_f5cb4658_8\",\"flag_f5cb4658_9\"],\"conflicts\":[\"flag_f5cb4658_0\"]}\n\u2713 Created feature FEATURE_f5cb4658_0 (15666)\n\u2713 Created feature FEATURE_f5cb4658_1 (15667)\n\u2713 Created feature FEATURE_f5cb4658_2 (15668)\n\u2713 Created feature FEATURE_f5cb4658_3 (15669)\n\u2713 Created feature flag_f5cb4658_1 (15672)\n\u2713 Created feature flag_f5cb4658_2 (15673)\n\u2713 Created feature flag_f5cb4658_3 (15674)\n\u2713 Created feature flag_f5cb4658_4 (15675)\n\u2713 Created feature flag_f5cb4658_5 (15676)\n\u2713 Created feature flag_f5cb4658_6 (15677)\n\u2713 Created feature flag_f5cb4658_7 (15678)\n\u2713 Created feature flag_f5cb4658_8 (15679)\n\u2713 Created feature flag_f5cb4658_9 (15680)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

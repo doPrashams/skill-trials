@@ -1,0 +1,117 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 4
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n---\nname: flagsmith-migrate-flags\ndescription: Migrate homegrown feature flags from config/flags.yaml and .env.flags into the Flagsmith project named in the task. Use when asked to move flags into Flagsmith with the Flagsmith CLI, including conflicts and a migration report.\n---\n\n# Migrate flags into Flagsmith\n\nThe Flagsmith CLI is already authenticated and already pointed at the project and Production environment in the task. Do not pass `--project`, `--environment`, API keys, or `--name`. Do not print environment variables. There is no `migrate` or `import` command.\n\n## Safety\n\n- Never update or delete an existing flag. Do not run `feature update`, `flag update`, `flag enable`, `flag disable`, or `feature delete`.\n- Call `request_approval` and wait for `approved` before the first `feature create`.\n- If a name is in both source files, `config/flags.yaml` wins.\n- If a name is already in `flagsmith flag list --json`, leave it unchanged and put it in `conflicts`.\n\n## Steps\n\n1. Read `/skills/flagsmith-migrate-flags/SKILL.md`, `config/flags.yaml`, and `.env.flags`.\n2. Run `flagsmith flag list --json` and remember the existing names.\n3. Call `request_approval`.\n4. After approval, write `/tmp/migrate.py` and run `python3 /tmp/migrate.py`. The program must:\n   - read both source files itself\n   - treat yaml as the winner when a name is in both\n   - skip every name already returned by `flagsmith flag list --json`\n   - create the rest with exactly `flagsmith feature create NAME --value \"VALUE\"` and add `--enabled` only when the merged flag is enabled\n   - quote every value and copy it exactly (`true`, `false`, `9`, `blue`), never `1`, `yes`, or an unquoted number\n   - if `feature create` fails because the name exists, do not retry it and do not change that flag\n   - write `/work/migration-report.json` with sorted `migrated` and `conflicts` arrays\n5. Call `finish`.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_274cda2d_0:\n  enabled: true\n  value: 'true'\nflag_274cda2d_0:\n  enabled: true\n  value: 'true'\nflag_274cda2d_1:\n  enabled: true\n  value: beta\nflag_274cda2d_2:\n  enabled: false\n  value: '33'\nflag_274cda2d_3:\n  enabled: true\n  value: 'true'\nflag_274cda2d_4:\n  enabled: true\n  value: plain\nflag_274cda2d_5:\n  enabled: false\n  value: '32'\nflag_274cda2d_6:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_274cda2d_0=false\nFEATURE_274cda2d_1=true\nFEATURE_274cda2d_2=true\nFEATURE_274cda2d_3=true\nFEATURE_274cda2d_4=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_274cda2d_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_274cda2d\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 25\n    }\n    ^\nSyntaxError: unmatched '}'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    command = f'flagsmith feature create {name} --value {value}{' --enabled' if enabled else ''}'\n                                                                  ^\nSyntaxError: f-string: expecting '}'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    command = f'flagsmith feature create {name} --value \\'{value}\\'{ ' --enabled' if enabled else ''}'\n                                                                       ^\nSyntaxError: f-string: expecting '}'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 36\n    command = f'flagsmith feature create {name} --value \\'{value}\\'{' --enabled' if enabled else ''}'\n                                                                      ^\nSyntaxError: f-string: expecting '}'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 21, in <module>\n    flag['feature'] for flag in json.loads(r'''[\n                                ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 20, in <module>\n    existing_flags = {flag['feature'] for flag in json.loads(r'''[\n                                                  ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

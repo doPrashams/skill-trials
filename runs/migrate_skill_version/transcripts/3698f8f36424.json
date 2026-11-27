@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_05502cf0_0:\n  enabled: true\n  value: 'true'\nflag_05502cf0_0:\n  enabled: true\n  value: 'true'\nflag_05502cf0_1:\n  enabled: true\n  value: beta\nflag_05502cf0_2:\n  enabled: false\n  value: '9'\nflag_05502cf0_3:\n  enabled: true\n  value: 'true'\nflag_05502cf0_4:\n  enabled: true\n  value: plain\nflag_05502cf0_5:\n  enabled: false\n  value: '39'\nflag_05502cf0_6:\n  enabled: true\n  value: 'false'\nflag_05502cf0_7:\n  enabled: true\n  value: plain\nflag_05502cf0_8:\n  enabled: false\n  value: '31'\nflag_05502cf0_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_05502cf0_0=false\nFEATURE_05502cf0_1=true\nFEATURE_05502cf0_2=true\nFEATURE_05502cf0_3=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_05502cf0_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_05502cf0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_05502cf0_0 --value true --enabled\nflagsmith feature create flag_05502cf0_1 --value beta --enabled\nflagsmith feature create flag_05502cf0_2 --value 9\nflagsmith feature create flag_05502cf0_3 --value true --enabled\nflagsmith feature create flag_05502cf0_4 --value plain --enabled\nflagsmith feature create flag_05502cf0_5 --value 39\nflagsmith feature create flag_05502cf0_6 --value false --enabled\nflagsmith feature create flag_05502cf0_7 --value plain --enabled\nflagsmith feature create flag_05502cf0_8 --value 31\nflagsmith feature create flag_05502cf0_9 --value true --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

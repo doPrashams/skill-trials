@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_eac4627c_0 (13544)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_eac4627c_1 (13545)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_eac4627c_2 (13546)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_eac4627c_1 (13547)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_eac4627c_2 (13550)\nDescription     \nType            standard\nDefault value   15\nEnabled         false\nFeature         flag_eac4627c_3 (13551)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_eac4627c_4 (13552)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_eac4627c_5 (13553)\nDescription     \nType            standard\nDefault value   37\nEnabled         false\nFeature         flag_eac4627c_6 (13554)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_eac4627c_0\",\"FEATURE_eac4627c_1\",\"FEATURE_eac4627c_2\",\"flag_eac4627c_1\",\"flag_eac4627c_2\",\"flag_eac4627c_3\",\"flag_eac4627c_4\",\"flag_eac4627c_5\",\"flag_eac4627c_6\"],\"conflicts\":[\"flag_eac4627c_0\"]}\n\u2713 Created feature FEATURE_eac4627c_0 (13544)\n\u2713 Created feature FEATURE_eac4627c_1 (13545)\n\u2713 Created feature FEATURE_eac4627c_2 (13546)\n\u2713 Created feature flag_eac4627c_1 (13547)\n\u2713 Created feature flag_eac4627c_2 (13550)\n\u2713 Created feature flag_eac4627c_3 (13551)\n\u2713 Created feature flag_eac4627c_4 (13552)\n\u2713 Created feature flag_eac4627c_5 (13553)\n\u2713 Created feature flag_eac4627c_6 (13554)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]
