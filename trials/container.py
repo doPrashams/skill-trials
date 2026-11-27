@@ -33,7 +33,7 @@ class SandboxContainer:
                 "-v",
                 f"{self.workspace}:/work",
                 "-v",
-                f"{self.skill_dir}:/skills/flagsmith-migrate-flags:ro",
+                f"{self.skill_dir}:/skills/{self.skill_dir.name}:ro",
                 "-w",
                 "/work",
                 *[item for key, value in flags.items() for item in ("-e", f"{key}={value}")],

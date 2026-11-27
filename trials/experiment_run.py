@@ -23,11 +23,12 @@ def _one(spec: dict, label: str) -> dict:
             run_id,
             version,
             label,
-            max_tool_calls=12 if version in {"v2", "v3"} else 30,
+            max_tool_calls=12 if str(version).endswith("v2") or version == "v3" else 30,
             profile=str(spec.get("scenario_profile") or "basic"),
             model=spec.get("model_override"),
             price_in=spec.get("price_in"),
             price_out=spec.get("price_out"),
+            job=str(spec.get("job") or "migrate"),
         )
     except Exception as exc:
         row = {

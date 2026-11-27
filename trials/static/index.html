@@ -1,11 +1,68 @@
 <!doctype html>
-<meta charset="utf-8">
-<title>Skill Trials</title>
-<h1>Skill Trials</h1>
-<p>Local control plane. The main experiment stays open until the recorded approval.</p>
-<pre id="out">loading</pre>
-<script>
-fetch("/api/experiments").then(r => r.json()).then(data => {
-  document.getElementById("out").textContent = JSON.stringify(data, null, 2);
-});
-</script>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Skill Trials</title>
+  <style>
+    body { font: 15px/1.4 ui-sans-serif, system-ui, sans-serif; margin: 24px; background: #f6f4ef; color: #1c1915; }
+    h1 { font-size: 22px; margin-bottom: 4px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+    article { background: white; border: 1px solid #ddd6c8; border-radius: 8px; padding: 12px; }
+    .decision { font-weight: 700; }
+    button, input { font: inherit; }
+    pre { white-space: pre-wrap; background: #1c1915; color: #f6f4ef; padding: 8px; border-radius: 6px; max-height: 240px; overflow: auto; }
+  </style>
+</head>
+<body>
+  <h1>Skill Trials</h1>
+  <p>Flagsmith decides. A person types the phrase.</p>
+  <div id="cards" class="cards"></div>
+  <script>
+    async function load() {
+      const experiments = await (await fetch("/api/experiments")).json();
+      const root = document.querySelector("#cards");
+      root.innerHTML = "";
+      for (const item of experiments) {
+        const card = document.createElement("article");
+        card.innerHTML = `<strong>${item.flag}</strong><div class="decision">${item.decision || item.error}</div><div>${item.reasons ? item.reasons.join(" ") : ""}</div><div>${item.arms ? JSON.stringify(item.arms) : ""}</div>`;
+        const runs = document.createElement("div");
+        card.append(runs);
+        if (!item.error) {
+          const data = await (await fetch("/api/runs/" + item.flag)).json();
+          const recent = data.rows.slice(-5).reverse();
+          for (const row of recent) {
+            const button = document.createElement("button");
+            button.textContent = row.run_id + " " + (row.job_completed ? "done" : "failed");
+            button.onclick = async () => {
+              const transcript = await (await fetch("/api/runs/" + item.flag + "/" + row.run_id)).json();
+              let box = card.querySelector("pre");
+              if (!box) { box = document.createElement("pre"); card.append(box); }
+              box.textContent = JSON.stringify(transcript.transcript, null, 2).slice(0, 4000);
+            };
+            runs.append(button, " ");
+          }
+          const phrase = document.createElement("input");
+          phrase.placeholder = "ship v2";
+          const ship = document.createElement("button");
+          ship.textContent = "promote";
+          ship.onclick = async () => {
+            const response = await fetch("/api/promote/" + item.flag, {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({phrase: phrase.value})});
+            alert((await response.json()).detail || response.status);
+          };
+          const off = document.createElement("button");
+          off.textContent = "off switch";
+          off.onclick = async () => {
+            const typed = prompt("Type disable " + item.flag + " or enable " + item.flag);
+            if (!typed) return;
+            const response = await fetch("/api/kill-switch/" + item.flag, {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({phrase: typed})});
+            alert(JSON.stringify(await response.json()));
+          };
+          card.append(phrase, ship, off);
+        }
+        root.append(card);
+      }
+    }
+    load();
+  </script>
+</body>
+</html>

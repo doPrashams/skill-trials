@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import secrets
 import stat
 from pathlib import Path
@@ -181,6 +182,19 @@ def main() -> None:
                 f"export FLAGSMITH_API_KEY_localhost_8000={secret}\n"
             )
             path.chmod(stat.S_IRUSR | stat.S_IWUSR)
+
+    (ROOT / "flagsmith.json").write_text(
+        json.dumps(
+            {
+                "$schema": "https://raw.githubusercontent.com/Flagsmith/flagsmith-cli/v2.0.0/schema/flagsmith.json",
+                "project": project["id"],
+                "environment": api_key,
+                "apiUrl": "http://localhost:8000",
+            },
+            indent=2,
+        )
+        + "\n"
+    )
 
     print("bootstrap ok")
     print("warehouse=connected")

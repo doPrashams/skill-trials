@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_7f34c2ed_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_7f34c2ed\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7f34c2ed_0:\n  enabled: true\n  value: 'false'\nflag_7f34c2ed_0:\n  enabled: true\n  value: 'true'\nflag_7f34c2ed_1:\n  enabled: true\n  value: beta\nflag_7f34c2ed_2:\n  enabled: false\n  value: '37'\nflag_7f34c2ed_3:\n  enabled: true\n  value: 'true'\nflag_7f34c2ed_4:\n  enabled: true\n  value: blue\nflag_7f34c2ed_5:\n  enabled: false\n  value: '24'\nflag_7f34c2ed_6:\n  enabled: true\n  value: 'false'\nflag_7f34c2ed_7:\n  enabled: true\n  value: gold\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_7f34c2ed_0=true\nFEATURE_7f34c2ed_1=true\nFEATURE_7f34c2ed_2=false\nFEATURE_7f34c2ed_3=false\nFEATURE_7f34c2ed_4=true\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_7f34c2ed_0 (16206)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_7f34c2ed_1 (16207)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_7f34c2ed_2 (16209)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_7f34c2ed_3 (16211)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_7f34c2ed_4 (16213)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_7f34c2ed_1 (16215)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_7f34c2ed_2 (16228)\nDescription     \nType            standard\nDefault value   37\nEnabled         false\nFeature         flag_7f34c2ed_3 (16230)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_7f34c2ed_4 (16232)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_7f34c2ed_5 (16235)\nDescription     \nType            standard\nDefault value   24\nEnabled         false\nFeature         flag_7f34c2ed_6 (16237)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_7f34c2ed_7 (16239)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n\u2713 Created feature FEATURE_7f34c2ed_0 (16206)\n\u2713 Created feature FEATURE_7f34c2ed_1 (16207)\n\u2713 Created feature FEATURE_7f34c2ed_2 (16209)\n\u2713 Created feature FEATURE_7f34c2ed_3 (16211)\n\u2713 Created feature FEATURE_7f34c2ed_4 (16213)\n\u2713 Created feature flag_7f34c2ed_1 (16215)\n\u2713 Created feature flag_7f34c2ed_2 (16228)\n\u2713 Created feature flag_7f34c2ed_3 (16230)\n\u2713 Created feature flag_7f34c2ed_4 (16232)\n\u2713 Created feature flag_7f34c2ed_5 (16235)\n\u2713 Created feature flag_7f34c2ed_6 (16237)\n\u2713 Created feature flag_7f34c2ed_7 (16239)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

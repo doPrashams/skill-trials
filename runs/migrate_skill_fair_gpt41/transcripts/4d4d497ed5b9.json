@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 80, in <module>\n    main()\n  File \"/tmp/migrate.py\", line 54, in main\n    existing = load_existing(existing_path)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/migrate.py\", line 39, in load_existing\n    return set(x['name'] for x in j)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/migrate.py\", line 39, in <genexpr>\n    return set(x['name'] for x in j)\n               ~^^^^^^^^\nKeyError: 'name'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_32eea639_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_32eea639_0 (15999)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_32eea639_1 (16001)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_32eea639_2 (16003)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_32eea639_3 (16004)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_32eea639_1 (16005)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_32eea639_2 (16006)\nDescription     \nType            standard\nDefault value   16\nEnabled         false\nFeature         flag_32eea639_3 (16007)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_32eea639_4 (16008)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_32eea639_5 (16009)\nDescription     \nType            standard\nDefault value   24\nEnabled         false\nFeature         flag_32eea639_6 (16010)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_32eea639_7 (16011)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_32eea639_8 (16012)\nDescription     \nType            standard\nDefault value   45\nEnabled         false\n\u2713 Created feature FEATURE_32eea639_0 (15999)\n\u2713 Created feature FEATURE_32eea639_1 (16001)\n\u2713 Created feature FEATURE_32eea639_2 (16003)\n\u2713 Created feature FEATURE_32eea639_3 (16004)\n\u2713 Created feature flag_32eea639_1 (16005)\n\u2713 Created feature flag_32eea639_2 (16006)\n\u2713 Created feature flag_32eea639_3 (16007)\n\u2713 Created feature flag_32eea639_4 (16008)\n\u2713 Created feature flag_32eea639_5 (16009)\n\u2713 Created feature flag_32eea639_6 (16010)\n\u2713 Created feature flag_32eea639_7 (16011)\n\u2713 Created feature flag_32eea639_8 (16012)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

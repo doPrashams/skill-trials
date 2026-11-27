@@ -1,0 +1,42 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_c922c1ad_0:\n  enabled: false\n  value: 'true'\nflag_c922c1ad_0:\n  enabled: true\n  value: 'false'\nflag_c922c1ad_1:\n  enabled: true\n  value: gold\nflag_c922c1ad_2:\n  enabled: false\n  value: '49'\nflag_c922c1ad_3:\n  enabled: true\n  value: 'false'\nflag_c922c1ad_4:\n  enabled: true\n  value: plain\nflag_c922c1ad_5:\n  enabled: false\n  value: '43'\nflag_c922c1ad_6:\n  enabled: true\n  value: 'true'\nflag_c922c1ad_7:\n  enabled: true\n  value: gold\nflag_c922c1ad_8:\n  enabled: false\n  value: '22'\nFEATURE_c922c1ad_0=false\nFEATURE_c922c1ad_1=true\nFEATURE_c922c1ad_2=true\nFEATURE_c922c1ad_3=true\nFEATURE_c922c1ad_4=false\n[\n  {\n    \"feature\": \"flag_c922c1ad_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_c922c1ad\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]
