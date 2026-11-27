@@ -58,6 +58,14 @@ def ui(port: int = 8500) -> None:
 
 
 @app.command()
+def resolve(identity: str, flag: str = "migrate_skill_version") -> None:
+    """Print the skill version a flag serves for one identity."""
+    from trials.resolve import resolve as do_resolve
+
+    do_resolve(identity, flag=flag)
+
+
+@app.command()
 def review(spec: str) -> None:
     """Print the pre-registered decision. Does not change Flagsmith."""
     from trials.review import review_text

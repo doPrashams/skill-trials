@@ -1,0 +1,27 @@
+{
+  "v2": {
+    "runs": 49,
+    "completed": 37,
+    "mean_tokens": 7419,
+    "cost_per_completed_job": 0.021837999999999996,
+    "share_at_tool_call_cap": 0.0,
+    "failures": {
+      "wrong report": 9,
+      "harness error: JSONDecodeError": 3
+    }
+  },
+  "v1": {
+    "runs": 51,
+    "completed": 3,
+    "mean_tokens": 12048,
+    "cost_per_completed_job": 0.5542406666666665,
+    "share_at_tool_call_cap": 0.0,
+    "failures": {
+      "wrong value": 41,
+      "missing flag + wrong report": 5,
+      "missing flag + unexpected flag + wrong report": 1,
+      "wrong report + wrong value": 1
+    }
+  },
+  "note": "The v2 script created the flags. The model then ran extra shell, including: cp: cannot stat /skills/flagsmith-migrate-flags/migration-report.json: No such file or directory. The report left on disk did not match the expected name lists."
+}

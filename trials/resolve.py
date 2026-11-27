@@ -23,9 +23,9 @@ def build_client() -> Flagsmith:
     )
 
 
-def resolve(identity: str, client: Flagsmith | None = None) -> str:
+def resolve(identity: str, client: Flagsmith | None = None, flag: str | None = None) -> str:
     load_env_file()
-    flag_name = os.environ.get("SKILL_FLAG", "migrate_skill_version")
+    flag_name = flag or os.environ.get("SKILL_FLAG", "migrate_skill_version")
     try:
         flags = client or build_client()
         flag = flags.get_experiment_flag(flag_name, identifier=identity)

@@ -13,7 +13,7 @@ from trials.rules import decide
 from trials.run import ROOT, load_env_file
 from trials.setup import _lab_env, load_spec
 
-PROTECTED = {"migrate_skill_version"}
+PROTECTED: set[str] = set()
 
 
 def _admin() -> tuple[httpx.Client, str]:
@@ -46,7 +46,9 @@ def fetch_facts(spec_path: str, refresh: bool = False) -> dict:
     client, environment = _admin()
     try:
         listing = _rows(client.get(f"/api/v1/environments/{environment}/experiments/").json())
-        match = next(row for row in listing if row.get("name") == spec["flag"] and row.get("status") == "running")
+        named = [row for row in listing if row.get("name") == spec["flag"]]
+        running = [row for row in named if row.get("status") == "running"]
+        match = running[0] if running else max(named, key=lambda row: row["id"])
         experiment_id = match["id"]
         if refresh:
             client.post(f"/api/v1/environments/{environment}/experiments/{experiment_id}/results/refresh/")

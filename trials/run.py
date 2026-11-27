@@ -52,6 +52,19 @@ def _add_spend(amount: float) -> float:
         return total
 
 
+def read_report(workspace: Path) -> dict | None:
+    report_path = workspace / "migration-report.json"
+    if (workspace / "cleanup-report.json").exists():
+        report_path = workspace / "cleanup-report.json"
+    if not report_path.exists():
+        return None
+    try:
+        loaded = json.loads(report_path.read_text())
+    except json.JSONDecodeError:
+        return None
+    return loaded if isinstance(loaded, dict) else None
+
+
 def append_row(label: str, row: dict[str, object]) -> None:
     out_dir = ROOT / "runs" / label
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -109,8 +122,7 @@ def run_one(
         )
     finally:
         container.stop()
-    report_path = workspace / "migration-report.json"
-    report = json.loads(report_path.read_text()) if report_path.exists() else None
+    report = read_report(workspace)
     final = snapshot(run_id)
     expected = {
         name: {"enabled": spec.enabled, "value": spec.value}

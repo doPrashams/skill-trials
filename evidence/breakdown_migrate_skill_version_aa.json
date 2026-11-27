@@ -1,0 +1,10 @@
+{
+  "v2": {
+    "runs": 200,
+    "completed": 200,
+    "mean_tokens": 4958,
+    "cost_per_completed_job": 0.0008516499999999998,
+    "share_at_tool_call_cap": 0.0,
+    "failures": {}
+  }
+}

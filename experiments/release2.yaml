@@ -24,6 +24,7 @@ hypothesis: "v3 scripts that also read LaunchDarkly JSON and code references com
 runs_per_arm: 100
 split: 50
 rules:
+  primary: job_completed
   min_identities_per_arm: 80
   tokens_interval_below: 0
   completion_interval_low_at_least: -0.12

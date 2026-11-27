@@ -20,6 +20,7 @@ def normalise(results: dict, metric_names: list[str]) -> dict:
             total = float(stats.get("sum") or 0)
             variants[variant] = {
                 "identities": count,
+                "conversions": int(round(total)),
                 "value": (total / count) if count else 0.0,
             }
         inference = metric.get("inference") or {}

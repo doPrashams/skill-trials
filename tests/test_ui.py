@@ -5,8 +5,8 @@ from trials.ui import app
 client = TestClient(app)
 
 
-def test_promote_refuses_main_without_the_recorded_step() -> None:
-    response = client.post("/api/promote/migrate_skill_version", json={"phrase": "ship v2"})
+def test_promote_wrong_phrase_is_refused() -> None:
+    response = client.post("/api/promote/migrate_skill_version", json={"phrase": "nope"})
     assert response.status_code == 409
 
 

@@ -1,0 +1,28 @@
+{
+  "v2": {
+    "runs": 326,
+    "completed": 325,
+    "mean_tokens": 5066,
+    "cost_per_completed_job": 0.0008731015384615383,
+    "share_at_tool_call_cap": 0.0,
+    "failures": {
+      "wrong report": 1
+    }
+  },
+  "v1": {
+    "runs": 306,
+    "completed": 2,
+    "mean_tokens": 86913,
+    "cost_per_completed_job": 2.280564,
+    "share_at_tool_call_cap": 0.477,
+    "failures": {
+      "missing flag + wrong report": 246,
+      "wrong value": 20,
+      "missing flag + wrong report + wrong value": 15,
+      "wrong report + wrong value": 12,
+      "missing flag": 6,
+      "wrong report": 4,
+      "missing flag + unexpected flag + wrong report": 1
+    }
+  }
+}
