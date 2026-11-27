@@ -1,0 +1,7 @@
+decision: SHIP
+variant: v2
+reasons: token interval is entirely below zero and completion holds
+arms: {'v2': 326, 'control': 314}
+cost_per_completed_job: {'v2': 0.0008731015384615383, 'v1': 2.280564}
+commands:
+  flagsmith flag update migrate_skill_version --weight v2=100

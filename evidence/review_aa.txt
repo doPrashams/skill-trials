@@ -1,0 +1,7 @@
+decision: INVALID
+variant: v2_b
+reasons: need 100 identities in each arm
+arms: {'v2_b': 92, 'control': 108}
+cost_per_completed_job: {'v2': 0.0008516499999999998}
+commands:
+  flagsmith flag update migrate_skill_version_aa --weight v2_b=100

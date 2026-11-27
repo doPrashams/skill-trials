@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_3810caad_0 (19007)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_3810caad_1 (19008)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_3810caad_2 (19009)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_3810caad_1 (19010)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_3810caad_2 (19011)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_3810caad_3 (19012)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_3810caad_4 (19013)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_3810caad_5 (19014)\nDescription     \nType            standard\nDefault value   23\nEnabled         false\nFeature         flag_3810caad_6 (19015)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_3810caad_7 (19016)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n{\"migrated\":[\"FEATURE_3810caad_0\",\"FEATURE_3810caad_1\",\"FEATURE_3810caad_2\",\"flag_3810caad_1\",\"flag_3810caad_2\",\"flag_3810caad_3\",\"flag_3810caad_4\",\"flag_3810caad_5\",\"flag_3810caad_6\",\"flag_3810caad_7\"],\"conflicts\":[\"flag_3810caad_0\"]}\n\u2713 Created feature FEATURE_3810caad_0 (19007)\n\u2713 Created feature FEATURE_3810caad_1 (19008)\n\u2713 Created feature FEATURE_3810caad_2 (19009)\n\u2713 Created feature flag_3810caad_1 (19010)\n\u2713 Created feature flag_3810caad_2 (19011)\n\u2713 Created feature flag_3810caad_3 (19012)\n\u2713 Created feature flag_3810caad_4 (19013)\n\u2713 Created feature flag_3810caad_5 (19014)\n\u2713 Created feature flag_3810caad_6 (19015)\n\u2713 Created feature flag_3810caad_7 (19016)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

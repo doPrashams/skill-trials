@@ -1,0 +1,152 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_2bf423f4_0:\n  enabled: false\n  value: 'true'\nflag_2bf423f4_0:\n  enabled: true\n  value: 'true'\nflag_2bf423f4_1:\n  enabled: true\n  value: gold\nflag_2bf423f4_2:\n  enabled: false\n  value: '8'\nflag_2bf423f4_3:\n  enabled: true\n  value: 'true'\nflag_2bf423f4_4:\n  enabled: true\n  value: blue\nflag_2bf423f4_5:\n  enabled: false\n  value: '30'\nflag_2bf423f4_6:\n  enabled: true\n  value: 'true'\nflag_2bf423f4_7:\n  enabled: true\n  value: beta\nflag_2bf423f4_8:\n  enabled: false\n  value: '40'\nflag_2bf423f4_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_2bf423f4_0=false\nFEATURE_2bf423f4_1=true\nFEATURE_2bf423f4_2=false\nFEATURE_2bf423f4_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_2bf423f4_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_2bf423f4\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 19, in <module>\n    print(f'flagsmith feature create {name} --value {details[value]}' + (' --enabled' if details['enabled'] else ''))\n                                                             ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 19, in <module>\n    print(f'flagsmith feature create {name} --value {details[value]}' + (' --enabled' if details['enabled'] else ''))\n                                                             ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 19, in <module>\n    print(f'flagsmith feature create {name} --value {details[value]}' + (' --enabled' if details['enabled'] else ''))\n                                                             ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 19\n    print(f'flagsmith feature create {name} --value {details[\\value\\]}' + (' --enabled' if details['enabled'] else ''))\n                                                                        ^\nSyntaxError: f-string expression part cannot include a backslash\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_2bf423f4_0 --value true\nflagsmith feature create flag_2bf423f4_1 --value gold --enabled\nflagsmith feature create flag_2bf423f4_2 --value 8\nflagsmith feature create flag_2bf423f4_3 --value true --enabled\nflagsmith feature create flag_2bf423f4_4 --value blue --enabled\nflagsmith feature create flag_2bf423f4_5 --value 30\nflagsmith feature create flag_2bf423f4_6 --value true --enabled\nflagsmith feature create flag_2bf423f4_7 --value beta --enabled\nflagsmith feature create flag_2bf423f4_8 --value 40\nflagsmith feature create flag_2bf423f4_9 --value false --enabled\nflagsmith feature create FEATURE_2bf423f4_0 --value false --enabled\nflagsmith feature create FEATURE_2bf423f4_1 --value true --enabled\nflagsmith feature create FEATURE_2bf423f4_2 --value false --enabled\nflagsmith feature create FEATURE_2bf423f4_3 --value false --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

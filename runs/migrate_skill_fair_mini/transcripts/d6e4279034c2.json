@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_daff5077_0 (17800)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_daff5077_1 (17801)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_daff5077_2 (17802)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_daff5077_3 (17803)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_daff5077_4 (17804)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_daff5077_1 (17805)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_daff5077_2 (17806)\nDescription     \nType            standard\nDefault value   17\nEnabled         false\nFeature         flag_daff5077_3 (17807)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_daff5077_4 (17808)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_daff5077_5 (17809)\nDescription     \nType            standard\nDefault value   38\nEnabled         false\nFeature         flag_daff5077_6 (17810)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_daff5077_7 (17811)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_daff5077_8 (17812)\nDescription     \nType            standard\nDefault value   45\nEnabled         false\n{\"migrated\":[\"FEATURE_daff5077_0\",\"FEATURE_daff5077_1\",\"FEATURE_daff5077_2\",\"FEATURE_daff5077_3\",\"FEATURE_daff5077_4\",\"flag_daff5077_1\",\"flag_daff5077_2\",\"flag_daff5077_3\",\"flag_daff5077_4\",\"flag_daff5077_5\",\"flag_daff5077_6\",\"flag_daff5077_7\",\"flag_daff5077_8\"],\"conflicts\":[\"flag_daff5077_0\"]}\n\u2713 Created feature FEATURE_daff5077_0 (17800)\n\u2713 Created feature FEATURE_daff5077_1 (17801)\n\u2713 Created feature FEATURE_daff5077_2 (17802)\n\u2713 Created feature FEATURE_daff5077_3 (17803)\n\u2713 Created feature FEATURE_daff5077_4 (17804)\n\u2713 Created feature flag_daff5077_1 (17805)\n\u2713 Created feature flag_daff5077_2 (17806)\n\u2713 Created feature flag_daff5077_3 (17807)\n\u2713 Created feature flag_daff5077_4 (17808)\n\u2713 Created feature flag_daff5077_5 (17809)\n\u2713 Created feature flag_daff5077_6 (17810)\n\u2713 Created feature flag_daff5077_7 (17811)\n\u2713 Created feature flag_daff5077_8 (17812)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

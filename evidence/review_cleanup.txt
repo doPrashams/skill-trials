@@ -1,0 +1,7 @@
+decision: SHIP
+variant: v2
+reasons: token interval is entirely below zero and completion holds
+arms: {'v2': 53, 'control': 67}
+cost_per_completed_job: {'cleanup-v2': 0.0005143018867924527, 'cleanup-v1': 0.004459818181818183}
+commands:
+  flagsmith flag update cleanup_skill_version --weight v2=100

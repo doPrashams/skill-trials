@@ -1,0 +1,92 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_b61ea9f8_0:\n  enabled: true\n  value: 'false'\nflag_b61ea9f8_0:\n  enabled: true\n  value: 'true'\nflag_b61ea9f8_1:\n  enabled: true\n  value: plain\nflag_b61ea9f8_2:\n  enabled: false\n  value: '20'\nflag_b61ea9f8_3:\n  enabled: true\n  value: 'true'\nflag_b61ea9f8_4:\n  enabled: true\n  value: gold\nflag_b61ea9f8_5:\n  enabled: false\n  value: '9'\nflag_b61ea9f8_6:\n  enabled: true\n  value: 'false'\nflag_b61ea9f8_7:\n  enabled: true\n  value: gold\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_b61ea9f8_0=true\nFEATURE_b61ea9f8_1=true\nFEATURE_b61ea9f8_2=false\nFEATURE_b61ea9f8_3=false\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_b61ea9f8_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_b61ea9f8\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 26\n    command = f'flagsmith feature create {name} --value {flag['value']} '\n                                                               ^^^^^\nSyntaxError: f-string: unmatched '['\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 48: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_b61ea9f8_0 (19416)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_b61ea9f8_1 (19417)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_b61ea9f8_2 (19418)\nDescription     \nType            standard\nDefault value   20\nEnabled         false\nFeature         flag_b61ea9f8_3 (19419)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_b61ea9f8_4 (19420)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_b61ea9f8_5 (19421)\nDescription     \nType            standard\nDefault value   9\nEnabled         false\nFeature         flag_b61ea9f8_6 (19422)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_b61ea9f8_7 (19423)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         FEATURE_b61ea9f8_1 (19424)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_b61ea9f8_2 (19425)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_b61ea9f8_3 (19426)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_b61ea9f8_0 (19416)\n\u2713 Created feature flag_b61ea9f8_1 (19417)\n\u2713 Created feature flag_b61ea9f8_2 (19418)\n\u2713 Created feature flag_b61ea9f8_3 (19419)\n\u2713 Created feature flag_b61ea9f8_4 (19420)\n\u2713 Created feature flag_b61ea9f8_5 (19421)\n\u2713 Created feature flag_b61ea9f8_6 (19422)\n\u2713 Created feature flag_b61ea9f8_7 (19423)\nError: POST http://host.docker.internal:8000/api/v1/projects/1606/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n\u2713 Created feature FEATURE_b61ea9f8_1 (19424)\n\u2713 Created feature FEATURE_b61ea9f8_2 (19425)\n\u2713 Created feature FEATURE_b61ea9f8_3 (19426)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

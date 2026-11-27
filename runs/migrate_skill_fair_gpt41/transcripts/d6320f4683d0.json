@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 74, in <module>\n    main()\n  File \"/tmp/migrate.py\", line 52, in main\n    flagsmith_existing = load_flagsmith_flags('/tmp/flagsmith_flags.json')\n                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/migrate.py\", line 36, in load_flagsmith_flags\n    return set(f['name'] for f in data)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/migrate.py\", line 36, in <genexpr>\n    return set(f['name'] for f in data)\n               ~^^^^^^^^\nKeyError: 'name'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_518541d5_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_518541d5\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_518541d5_0 (16996)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'false'}\nEnabled         true\nFeature         FEATURE_518541d5_1 (16997)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_518541d5_2 (16998)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_518541d5_3 (16999)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_518541d5_1 (17000)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'beta'}\nEnabled         true\nFeature         flag_518541d5_2 (17001)\nDescription     \nType            standard\nDefault value   {'enabled': False, 'value': '33'}\nEnabled         true\nFeature         flag_518541d5_3 (17002)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'true'}\nEnabled         true\nFeature         flag_518541d5_4 (17003)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'blue'}\nEnabled         true\nFeature         flag_518541d5_5 (17004)\nDescription     \nType            standard\nDefault value   {'enabled': False, 'value': '3'}\nEnabled         true\nFeature         flag_518541d5_6 (17005)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'true'}\nEnabled         true\nFeature         flag_518541d5_7 (17006)\nDescription     \nType            standard\nDefault value   {'enabled': True, 'value': 'beta'}\nEnabled         true\n\u2713 Created feature FEATURE_518541d5_0 (16996)\n\u2713 Created feature FEATURE_518541d5_1 (16997)\n\u2713 Created feature FEATURE_518541d5_2 (16998)\n\u2713 Created feature FEATURE_518541d5_3 (16999)\n\u2713 Created feature flag_518541d5_1 (17000)\n\u2713 Created feature flag_518541d5_2 (17001)\n\u2713 Created feature flag_518541d5_3 (17002)\n\u2713 Created feature flag_518541d5_4 (17003)\n\u2713 Created feature flag_518541d5_5 (17004)\n\u2713 Created feature flag_518541d5_6 (17005)\n\u2713 Created feature flag_518541d5_7 (17006)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

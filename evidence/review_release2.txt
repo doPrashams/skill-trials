@@ -1,0 +1,7 @@
+decision: SHIP
+variant: v3
+reasons: completion interval is entirely above zero
+arms: {'v3': 85, 'control': 115}
+cost_per_completed_job: {'v3': 0.0008295357142857144, 'v2': None}
+commands:
+  flagsmith flag update migrate_skill_version_r2 --weight v3=100

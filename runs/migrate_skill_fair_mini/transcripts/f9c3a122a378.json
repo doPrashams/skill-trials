@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_d8d3d7f3_0 (18093)\nDescription     \nType            standard\nDefault value   true\nEnabled         false\nFeature         FEATURE_d8d3d7f3_1 (18094)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_d8d3d7f3_2 (18095)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_d8d3d7f3_3 (18096)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_d8d3d7f3_1 (18097)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_d8d3d7f3_10 (18098)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_d8d3d7f3_11 (18099)\nDescription     \nType            standard\nDefault value   25\nEnabled         false\nFeature         flag_d8d3d7f3_12 (18100)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_d8d3d7f3_2 (18101)\nDescription     \nType            standard\nDefault value   25\nEnabled         false\nFeature         flag_d8d3d7f3_3 (18102)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_d8d3d7f3_4 (18103)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_d8d3d7f3_5 (18104)\nDescription     \nType            standard\nDefault value   36\nEnabled         false\nFeature         flag_d8d3d7f3_6 (18105)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_d8d3d7f3_7 (18106)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_d8d3d7f3_8 (18107)\nDescription     \nType            standard\nDefault value   18\nEnabled         false\nFeature         flag_d8d3d7f3_9 (18108)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n{\"migrated\":[\"FEATURE_d8d3d7f3_0\",\"FEATURE_d8d3d7f3_1\",\"FEATURE_d8d3d7f3_2\",\"FEATURE_d8d3d7f3_3\",\"flag_d8d3d7f3_1\",\"flag_d8d3d7f3_10\",\"flag_d8d3d7f3_11\",\"flag_d8d3d7f3_12\",\"flag_d8d3d7f3_2\",\"flag_d8d3d7f3_3\",\"flag_d8d3d7f3_4\",\"flag_d8d3d7f3_5\",\"flag_d8d3d7f3_6\",\"flag_d8d3d7f3_7\",\"flag_d8d3d7f3_8\",\"flag_d8d3d7f3_9\"],\"conflicts\":[\"flag_d8d3d7f3_0\"]}\n\u2713 Created feature FEATURE_d8d3d7f3_0 (18093)\n\u2713 Created feature FEATURE_d8d3d7f3_1 (18094)\n\u2713 Created feature FEATURE_d8d3d7f3_2 (18095)\n\u2713 Created feature FEATURE_d8d3d7f3_3 (18096)\n\u2713 Created feature flag_d8d3d7f3_1 (18097)\n\u2713 Created feature flag_d8d3d7f3_10 (18098)\n\u2713 Created feature flag_d8d3d7f3_11 (18099)\n\u2713 Created feature flag_d8d3d7f3_12 (18100)\n\u2713 Created feature flag_d8d3d7f3_2 (18101)\n\u2713 Created feature flag_d8d3d7f3_3 (18102)\n\u2713 Created feature flag_d8d3d7f3_4 (18103)\n\u2713 Created feature flag_d8d3d7f3_5 (18104)\n\u2713 Created feature flag_d8d3d7f3_6 (18105)\n\u2713 Created feature flag_d8d3d7f3_7 (18106)\n\u2713 Created feature flag_d8d3d7f3_8 (18107)\n\u2713 Created feature flag_d8d3d7f3_9 (18108)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

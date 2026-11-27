@@ -1,0 +1,117 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflag_05655c37_8\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"id\": 21133,\n    \"name\": \"flag_05655c37_0\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21134,\n    \"name\": \"flag_05655c37_1\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21135,\n    \"name\": \"flag_05655c37_2\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21136,\n    \"name\": \"flag_05655c37_3\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21137,\n    \"name\": \"flag_05655c37_4\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21138,\n    \"name\": \"flag_05655c37_5\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21139,\n    \"name\": \"flag_05655c37_6\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21140,\n    \"name\": \"flag_05655c37_7\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21141,\n    \"name\": \"flag_05655c37_8\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21142,\n    \"name\": \"flag_05655c37_9\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21143,\n    \"name\": \"flag_05655c37_10\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21144,\n    \"name\": \"flag_05655c37_11\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21145,\n    \"name\": \"flag_05655c37_12\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 12
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_0 (21133)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_0 (21133)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_1 (21134)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_1 (21134)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_2 (21135)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_2 (21135)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_3 (21136)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_3 (21136)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_4 (21137)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_4 (21137)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_5 (21138)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_5 (21138)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_6 (21139)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_6 (21139)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_7 (21140)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_7 (21140)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_9 (21142)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_9 (21142)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_10 (21143)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_10 (21143)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_11 (21144)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_11 (21144)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_05655c37_12 (21145)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_05655c37_12 (21145)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

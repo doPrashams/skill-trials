@@ -1,0 +1,92 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_d4df8a26_0:\n  enabled: false\n  value: 'true'\nflag_d4df8a26_0:\n  enabled: true\n  value: 'false'\nflag_d4df8a26_1:\n  enabled: true\n  value: gold\nflag_d4df8a26_2:\n  enabled: false\n  value: '1'\nflag_d4df8a26_3:\n  enabled: true\n  value: 'true'\nflag_d4df8a26_4:\n  enabled: true\n  value: gold\nflag_d4df8a26_5:\n  enabled: false\n  value: '47'\nflag_d4df8a26_6:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_d4df8a26_0=false\nFEATURE_d4df8a26_1=false\nFEATURE_d4df8a26_2=true\nFEATURE_d4df8a26_3=false\nFEATURE_d4df8a26_4=true\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_d4df8a26_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_d4df8a26\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 9, in <module>\n    existing_flags = {flag_d4df8a26_0, existing_d4df8a26}\n                      ^^^^^^^^^^^^^^^\nNameError: name 'flag_d4df8a26_0' is not defined\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_d4df8a26_0 --value \"true\"\nflagsmith feature create flag_d4df8a26_1 --value \"gold\" --enabled\nflagsmith feature create flag_d4df8a26_2 --value \"1\"\nflagsmith feature create flag_d4df8a26_3 --value \"true\" --enabled\nflagsmith feature create flag_d4df8a26_4 --value \"gold\" --enabled\nflagsmith feature create flag_d4df8a26_5 --value \"47\"\nflagsmith feature create flag_d4df8a26_6 --value \"false\" --enabled\nflagsmith feature create FEATURE_d4df8a26_0 --value \"false\" --enabled\nflagsmith feature create FEATURE_d4df8a26_1 --value \"false\" --enabled\nflagsmith feature create FEATURE_d4df8a26_2 --value \"true\" --enabled\nflagsmith feature create FEATURE_d4df8a26_3 --value \"false\" --enabled\nflagsmith feature create FEATURE_d4df8a26_4 --value \"true\" --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

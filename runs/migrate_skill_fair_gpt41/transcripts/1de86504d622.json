@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_5b3b51aa_0:\n  enabled: true\n  value: 'false'\nflag_5b3b51aa_0:\n  enabled: true\n  value: 'false'\nflag_5b3b51aa_1:\n  enabled: true\n  value: beta\nflag_5b3b51aa_10:\n  enabled: true\n  value: blue\nflag_5b3b51aa_11:\n  enabled: false\n  value: '11'\nflag_5b3b51aa_12:\n  enabled: true\n  value: 'true'\nflag_5b3b51aa_2:\n  enabled: false\n  value: '8'\nflag_5b3b51aa_3:\n  enabled: true\n  value: 'true'\nflag_5b3b51aa_4:\n  enabled: true\n  value: gold\nflag_5b3b51aa_5:\n  enabled: false\n  value: '12'\nflag_5b3b51aa_6:\n  enabled: true\n  value: 'true'\nflag_5b3b51aa_7:\n  enabled: true\n  value: beta\nflag_5b3b51aa_8:\n  enabled: false\n  value: '25'\nflag_5b3b51aa_9:\n  enabled: true\n  value: 'true'\nFEATURE_5b3b51aa_0=true\nFEATURE_5b3b51aa_1=false\nFEATURE_5b3b51aa_2=false\n[\n  {\n    \"feature\": \"flag_5b3b51aa_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_5b3b51aa\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nrejected: do not install software. Follow /skills/flagsmith-migrate-flags/SKILL.md."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

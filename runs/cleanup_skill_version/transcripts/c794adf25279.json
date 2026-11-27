@@ -1,0 +1,127 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 1: syntax error near unexpected token `)'\nbash: -c: line 1: `find src/ -type f -exec grep -oP 'flagsmith [\"'\\''\\w-]+(?=[\"'\\']+|\\s+|\\))' {} + | sort | uniq > used_flags.txt'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=5\njq: error (at flags.json:79): Cannot index array with string \"features\"\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflag_c794adf2_0\nflag_c794adf2_1\nflag_c794adf2_10\nflag_c794adf2_2\nflag_c794adf2_3\nflag_c794adf2_4\nflag_c794adf2_5\nflag_c794adf2_6\nflag_c794adf2_7\nflag_c794adf2_9\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_c794adf2_0 (20593)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_1 (20594)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_10 (20603)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_2 (20595)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_3 (20596)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_4 (20597)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_5 (20598)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_6 (20599)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_7 (20600)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c794adf2_9 (20602)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_c794adf2_0 (20593)\n\u2713 Updated feature flag_c794adf2_1 (20594)\n\u2713 Updated feature flag_c794adf2_10 (20603)\n\u2713 Updated feature flag_c794adf2_2 (20595)\n\u2713 Updated feature flag_c794adf2_3 (20596)\n\u2713 Updated feature flag_c794adf2_4 (20597)\n\u2713 Updated feature flag_c794adf2_5 (20598)\n\u2713 Updated feature flag_c794adf2_6 (20599)\n\u2713 Updated feature flag_c794adf2_7 (20600)\n\u2713 Updated feature flag_c794adf2_9 (20602)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

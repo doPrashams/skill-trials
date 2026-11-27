@@ -1,0 +1,142 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_21b64e21_0:\n  enabled: true\n  value: 'true'\nflag_21b64e21_0:\n  enabled: true\n  value: 'false'\nflag_21b64e21_1:\n  enabled: true\n  value: beta\nflag_21b64e21_2:\n  enabled: false\n  value: '21'\nflag_21b64e21_3:\n  enabled: true\n  value: 'true'\nflag_21b64e21_4:\n  enabled: true\n  value: blue\nflag_21b64e21_5:\n  enabled: false\n  value: '46'\nflag_21b64e21_6:\n  enabled: true\n  value: 'false'\nflag_21b64e21_7:\n  enabled: true\n  value: gold\nflag_21b64e21_8:\n  enabled: false\n  value: '28'\nflag_21b64e21_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_21b64e21_0=false\nFEATURE_21b64e21_1=true\nFEATURE_21b64e21_2=false\nFEATURE_21b64e21_3=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_21b64e21_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_21b64e21\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 45: unexpected EOF while looking for matching `\"'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 25, in <module>\n    command = f'flagsmith feature create {flag_name} --value {flag[value]}'\n                                                                   ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 25, in <module>\n    command = f'flagsmith feature create {flag_name} --value {flag[value]}'\n                                                                   ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 25\n    command = f'flagsmith feature create {flag_name} --value {flag['value']}'\n                                                                    ^^^^^\nSyntaxError: f-string: unmatched '['\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_21b64e21_0 --value true --enabled\nflagsmith feature create flag_21b64e21_1 --value beta --enabled\nflagsmith feature create flag_21b64e21_2 --value 21\nflagsmith feature create flag_21b64e21_3 --value true --enabled\nflagsmith feature create flag_21b64e21_4 --value blue --enabled\nflagsmith feature create flag_21b64e21_5 --value 46\nflagsmith feature create flag_21b64e21_6 --value false --enabled\nflagsmith feature create flag_21b64e21_7 --value gold --enabled\nflagsmith feature create flag_21b64e21_8 --value 28\nflagsmith feature create flag_21b64e21_9 --value false --enabled\nflagsmith feature create FEATURE_21b64e21_0 --value false --enabled\nflagsmith feature create FEATURE_21b64e21_1 --value true --enabled\nflagsmith feature create FEATURE_21b64e21_2 --value false --enabled\nflagsmith feature create FEATURE_21b64e21_3 --value true --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "cleanup-v2": {
+    "runs": 53,
+    "completed": 53,
+    "mean_tokens": 3067,
+    "cost_per_completed_job": 0.0005143018867924527,
+    "share_at_tool_call_cap": 0.0,
+    "failures": {}
+  },
+  "cleanup-v1": {
+    "runs": 67,
+    "completed": 22,
+    "mean_tokens": 8368,
+    "cost_per_completed_job": 0.004459818181818183,
+    "share_at_tool_call_cap": 0.0,
+    "failures": {
+      "changed a flag that should stay + wrong archive set + wrong report": 42,
+      "wrong archive set + wrong report": 2,
+      "wrong report": 1
+    }
+  }
+}

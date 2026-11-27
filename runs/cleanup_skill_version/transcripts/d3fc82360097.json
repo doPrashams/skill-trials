@@ -1,0 +1,97 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflag_d3fc8236_6\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"id\": 21097,\n    \"name\": \"flag_d3fc8236_0\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21098,\n    \"name\": \"flag_d3fc8236_1\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21099,\n    \"name\": \"flag_d3fc8236_2\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21100,\n    \"name\": \"flag_d3fc8236_3\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21101,\n    \"name\": \"flag_d3fc8236_4\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21102,\n    \"name\": \"flag_d3fc8236_5\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21103,\n    \"name\": \"flag_d3fc8236_6\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21104,\n    \"name\": \"flag_d3fc8236_7\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21105,\n    \"name\": \"flag_d3fc8236_8\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21106,\n    \"name\": \"flag_d3fc8236_9\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21107,\n    \"name\": \"flag_d3fc8236_10\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 21108,\n    \"name\": \"flag_d3fc8236_11\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 8
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_2 (21099)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_2 (21099)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_3 (21100)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_3 (21100)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_4 (21101)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_4 (21101)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_5 (21102)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_5 (21102)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_8 (21105)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_8 (21105)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_9 (21106)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_9 (21106)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_10 (21107)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_10 (21107)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_d3fc8236_11 (21108)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_d3fc8236_11 (21108)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

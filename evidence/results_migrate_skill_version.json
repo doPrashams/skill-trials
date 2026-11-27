@@ -1,0 +1,177 @@
+{
+  "as_of": "2026-11-27T09:13:54.180070Z",
+  "last_error_at": null,
+  "refresh_requested_at": "2026-11-27T09:13:53.796094Z",
+  "payload": {
+    "metrics": [
+      {
+        "variants": {
+          "v2": {
+            "n": 326,
+            "sum": 325.0,
+            "sum_squares": 325.0
+          },
+          "control": {
+            "n": 314,
+            "sum": 2.0,
+            "sum_squares": 2.0
+          }
+        },
+        "inference": {
+          "v2": null
+        },
+        "metric_id": 1,
+        "conversions_timeseries": {
+          "points": [
+            {
+              "bucket": "2026-11-27T01:00:00+00:00",
+              "converted_identities": {
+                "v2": 80,
+                "control": 2
+              }
+            },
+            {
+              "bucket": "2026-11-27T02:00:00+00:00",
+              "converted_identities": {
+                "v2": 79
+              }
+            },
+            {
+              "bucket": "2026-11-27T03:00:00+00:00",
+              "converted_identities": {
+                "v2": 58
+              }
+            },
+            {
+              "bucket": "2026-11-27T04:00:00+00:00",
+              "converted_identities": {
+                "v2": 51
+              }
+            },
+            {
+              "bucket": "2026-11-27T05:00:00+00:00",
+              "converted_identities": {
+                "v2": 40
+              }
+            },
+            {
+              "bucket": "2026-11-27T07:00:00+00:00",
+              "converted_identities": {
+                "v2": 8
+              }
+            },
+            {
+              "bucket": "2026-11-27T08:00:00+00:00",
+              "converted_identities": {
+                "v2": 9
+              }
+            }
+          ],
+          "granularity": "hour"
+        }
+      },
+      {
+        "variants": {
+          "v2": {
+            "n": 326,
+            "sum": 1651659.0,
+            "sum_squares": 8636148249.0
+          },
+          "control": {
+            "n": 314,
+            "sum": 26595348.0,
+            "sum_squares": 3796332893768.0
+          }
+        },
+        "inference": {
+          "v2": {
+            "lift": -0.9401827065321229,
+            "ci_low": -0.9457907758038719,
+            "ci_high": -0.9345746372603738,
+            "chance_to_win": 1.0
+          }
+        },
+        "metric_id": 2,
+        "conversions_timeseries": null
+      },
+      {
+        "variants": {
+          "v2": {
+            "n": 326,
+            "sum": 0.0,
+            "sum_squares": 0.0
+          },
+          "control": {
+            "n": 314,
+            "sum": 0.0,
+            "sum_squares": 0.0
+          }
+        },
+        "inference": {
+          "v2": null
+        },
+        "metric_id": 3,
+        "conversions_timeseries": {
+          "points": [],
+          "granularity": "hour"
+        }
+      }
+    ],
+    "srm_p_value": null,
+    "exposures_timeseries": {
+      "points": [
+        {
+          "bucket": "2026-11-27T01:00:00+00:00",
+          "new_identities": {
+            "v2": 81,
+            "control": 77
+          }
+        },
+        {
+          "bucket": "2026-11-27T02:00:00+00:00",
+          "new_identities": {
+            "v2": 79,
+            "control": 60
+          }
+        },
+        {
+          "bucket": "2026-11-27T03:00:00+00:00",
+          "new_identities": {
+            "v2": 58,
+            "control": 47
+          }
+        },
+        {
+          "bucket": "2026-11-27T04:00:00+00:00",
+          "new_identities": {
+            "v2": 52,
+            "control": 72
+          }
+        },
+        {
+          "bucket": "2026-11-27T05:00:00+00:00",
+          "new_identities": {
+            "v2": 39,
+            "control": 35
+          }
+        },
+        {
+          "bucket": "2026-11-27T07:00:00+00:00",
+          "new_identities": {
+            "v2": 8,
+            "control": 11
+          }
+        },
+        {
+          "bucket": "2026-11-27T08:00:00+00:00",
+          "new_identities": {
+            "v2": 9,
+            "control": 12
+          }
+        }
+      ],
+      "granularity": "hour"
+    }
+  },
+  "is_final": false
+}

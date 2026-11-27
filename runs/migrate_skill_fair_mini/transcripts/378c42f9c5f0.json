@@ -1,0 +1,152 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_5bda9493_0:\n  enabled: true\n  value: 'true'\nflag_5bda9493_0:\n  enabled: true\n  value: 'true'\nflag_5bda9493_1:\n  enabled: true\n  value: gold\nflag_5bda9493_2:\n  enabled: false\n  value: '6'\nflag_5bda9493_3:\n  enabled: true\n  value: 'false'\nflag_5bda9493_4:\n  enabled: true\n  value: plain\nflag_5bda9493_5:\n  enabled: false\n  value: '44'\nflag_5bda9493_6:\n  enabled: true\n  value: 'false'\nflag_5bda9493_7:\n  enabled: true\n  value: plain\nflag_5bda9493_8:\n  enabled: false\n  value: '24'\nflag_5bda9493_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_5bda9493_0=false\nFEATURE_5bda9493_1=true\nFEATURE_5bda9493_2=true\nFEATURE_5bda9493_3=true\nFEATURE_5bda9493_4=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_5bda9493_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_5bda9493\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 17, in <module>\n    existing_flags = json.loads('''[\n                     ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 337, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.11/json/decoder.py\", line 353, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ^^^^^^^^^^^^^^^^^^^^^^\njson.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 4 (char 5)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_5bda9493_0 --value \"true\" --enabled\nflagsmith feature create flag_5bda9493_1 --value \"gold\" --enabled\nflagsmith feature create flag_5bda9493_2 --value \"6\"\nflagsmith feature create flag_5bda9493_3 --value \"false\" --enabled\nflagsmith feature create flag_5bda9493_4 --value \"plain\" --enabled\nflagsmith feature create flag_5bda9493_5 --value \"44\"\nflagsmith feature create flag_5bda9493_6 --value \"false\" --enabled\nflagsmith feature create flag_5bda9493_7 --value \"plain\" --enabled\nflagsmith feature create flag_5bda9493_8 --value \"24\"\nflagsmith feature create flag_5bda9493_9 --value \"false\" --enabled\nflagsmith feature create FEATURE_5bda9493_0 --value \"false\" --enabled\nflagsmith feature create FEATURE_5bda9493_1 --value \"true\" --enabled\nflagsmith feature create FEATURE_5bda9493_2 --value \"true\" --enabled\nflagsmith feature create FEATURE_5bda9493_3 --value \"true\" --enabled\nflagsmith feature create FEATURE_5bda9493_4 --value \"true\" --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 11
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: POST http://host.docker.internal:8000/api/v1/projects/1638/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_5bda9493_1 (19737)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\n\u2713 Created feature flag_5bda9493_1 (19737)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_5bda9493_3 (19738)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_5bda9493_3 (19738)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_5bda9493_4 (19740)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_5bda9493_4 (19740)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_5bda9493_6 (19743)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_5bda9493_6 (19743)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_5bda9493_7 (19745)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_5bda9493_7 (19745)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_5bda9493_9 (19747)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_5bda9493_9 (19747)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_5bda9493_1 (19749)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_5bda9493_1 (19749)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_5bda9493_2 (19751)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_5bda9493_2 (19751)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_5bda9493_3 (19753)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_5bda9493_3 (19753)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_5bda9493_4 (19755)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_5bda9493_4 (19755)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

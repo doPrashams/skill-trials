@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_573c6038_0:\n  enabled: false\n  value: 'false'\nflag_573c6038_0:\n  enabled: true\n  value: 'false'\nflag_573c6038_1:\n  enabled: true\n  value: plain\nflag_573c6038_10:\n  enabled: true\n  value: beta\nflag_573c6038_11:\n  enabled: false\n  value: '26'\nflag_573c6038_12:\n  enabled: true\n  value: 'false'\nflag_573c6038_2:\n  enabled: false\n  value: '11'\nflag_573c6038_3:\n  enabled: true\n  value: 'false'\nflag_573c6038_4:\n  enabled: true\n  value: blue\nflag_573c6038_5:\n  enabled: false\n  value: '49'\nflag_573c6038_6:\n  enabled: true\n  value: 'false'\nflag_573c6038_7:\n  enabled: true\n  value: blue\nflag_573c6038_8:\n  enabled: false\n  value: '25'\nflag_573c6038_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_573c6038_0=true\nFEATURE_573c6038_1=true\nFEATURE_573c6038_2=false\nFEATURE_573c6038_3=false\nFEATURE_573c6038_4=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_573c6038_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_573c6038\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_573c6038_0 --value false \nflagsmith feature create flag_573c6038_1 --value plain --enabled\nflagsmith feature create flag_573c6038_10 --value beta --enabled\nflagsmith feature create flag_573c6038_11 --value 26 \nflagsmith feature create flag_573c6038_12 --value false --enabled\nflagsmith feature create flag_573c6038_2 --value 11 \nflagsmith feature create flag_573c6038_3 --value false --enabled\nflagsmith feature create flag_573c6038_4 --value blue --enabled\nflagsmith feature create flag_573c6038_5 --value 49 \nflagsmith feature create flag_573c6038_6 --value false --enabled\nflagsmith feature create flag_573c6038_7 --value blue --enabled\nflagsmith feature create flag_573c6038_8 --value 25 \nflagsmith feature create flag_573c6038_9 --value true --enabled\nflagsmith feature create FEATURE_573c6038_0 --value true --enabled\nflagsmith feature create FEATURE_573c6038_1 --value true --enabled\nflagsmith feature create FEATURE_573c6038_2 --value false --enabled\nflagsmith feature create FEATURE_573c6038_3 --value false --enabled\nflagsmith feature create FEATURE_573c6038_4 --value true --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

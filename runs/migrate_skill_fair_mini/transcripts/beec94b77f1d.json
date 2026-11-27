@@ -1,0 +1,52 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_c25de83f_0:\n  enabled: false\n  value: 'true'\nflag_c25de83f_0:\n  enabled: true\n  value: 'false'\nflag_c25de83f_1:\n  enabled: true\n  value: beta\nflag_c25de83f_2:\n  enabled: false\n  value: '48'\nflag_c25de83f_3:\n  enabled: true\n  value: 'false'\nflag_c25de83f_4:\n  enabled: true\n  value: beta\nflag_c25de83f_5:\n  enabled: false\n  value: '9'\nflag_c25de83f_6:\n  enabled: true\n  value: 'false'\nflag_c25de83f_7:\n  enabled: true\n  value: blue\nflag_c25de83f_8:\n  enabled: false\n  value: '36'\nflag_c25de83f_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_c25de83f_0=false\nFEATURE_c25de83f_1=false\nFEATURE_c25de83f_2=true\nFEATURE_c25de83f_3=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_c25de83f_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_c25de83f\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_c25de83f_3 (19259)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_c25de83f_1 (19260)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_c25de83f_9 (19261)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c25de83f_4 (19262)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         FEATURE_c25de83f_0 (19263)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_c25de83f_3 (19264)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_c25de83f_7 (19265)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_c25de83f_1 (19266)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_c25de83f_6 (19267)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_c25de83f_2 (19268)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nError: accepts 1 arg(s), received 2\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\nError: accepts 1 arg(s), received 2\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONME\n...truncated..."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

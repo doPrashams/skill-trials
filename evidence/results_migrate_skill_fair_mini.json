@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-11-27T19:50:37.116517Z",
+  "last_error_at": null,
+  "refresh_requested_at": "2026-11-27T19:50:37.011617Z",
+  "payload": {
+    "metrics": [
+      {
+        "variants": {
+          "v2": {
+            "n": 103,
+            "sum": 102.0,
+            "sum_squares": 102.0
+          },
+          "control": {
+            "n": 97,
+            "sum": 2.0,
+            "sum_squares": 2.0
+          }
+        },
+        "inference": {
+          "v2": null
+        },
+        "metric_id": 1,
+        "conversions_timeseries": {
+          "points": [
+            {
+              "bucket": "2026-11-27T18:00:00+00:00",
+              "converted_identities": {
+                "v2": 51
+              }
+            },
+            {
+              "bucket": "2026-11-27T19:00:00+00:00",
+              "converted_identities": {
+                "v2": 51,
+                "control": 2
+              }
+            }
+          ],
+          "granularity": "hour"
+        }
+      },
+      {
+        "variants": {
+          "v2": {
+            "n": 103,
+            "sum": 517689.0,
+            "sum_squares": 2689120577.0
+          },
+          "control": {
+            "n": 97,
+            "sum": 9591862.0,
+            "sum_squares": 1404278045038.0
+          }
+        },
+        "inference": {
+          "v2": {
+            "lift": -0.9491722921760862,
+            "ci_low": -0.956447994868211,
+            "ci_high": -0.9418965894839615,
+            "chance_to_win": 1.0
+          }
+        },
+        "metric_id": 2,
+        "conversions_timeseries": null
+      },
+      {
+        "variants": {
+          "v2": {
+            "n": 103,
+            "sum": 0.0,
+            "sum_squares": 0.0
+          },
+          "control": {
+            "n": 97,
+            "sum": 0.0,
+            "sum_squares": 0.0
+          }
+        },
+        "inference": {
+          "v2": null
+        },
+        "metric_id": 3,
+        "conversions_timeseries": {
+          "points": [],
+          "granularity": "hour"
+        }
+      }
+    ],
+    "srm_p_value": null,
+    "exposures_timeseries": {
+      "points": [
+        {
+          "bucket": "2026-11-27T18:00:00+00:00",
+          "new_identities": {
+            "v2": 51,
+            "control": 46
+          }
+        },
+        {
+          "bucket": "2026-11-27T19:00:00+00:00",
+          "new_identities": {
+            "v2": 52,
+            "control": 51
+          }
+        }
+      ],
+      "granularity": "hour"
+    }
+  },
+  "is_final": false
+}

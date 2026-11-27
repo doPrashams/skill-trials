@@ -1,0 +1,72 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_02579b3d_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_02579b3d\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 79, in <module>\n    subprocess.run(['flagsmith', 'flag', 'list', '--json'], capture_output=True, check=True, stdout=open('flagsmith_list.json', 'w'))\n  File \"/usr/lib/python3.11/subprocess.py\", line 543, in run\n    raise ValueError('stdout and stderr arguments may not be used '\nValueError: stdout and stderr arguments may not be used with capture_output.\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_02579b3d_0 (17081)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_02579b3d_1 (17083)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_02579b3d_2 (17085)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_02579b3d_3 (17087)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_02579b3d_1 (17089)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_02579b3d_10 (17091)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_02579b3d_11 (17094)\nDescription     \nType            standard\nDefault value   32\nEnabled         false\nFeature         flag_02579b3d_12 (17096)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_02579b3d_2 (17098)\nDescription     \nType            standard\nDefault value   13\nEnabled         false\nFeature         flag_02579b3d_3 (17100)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_02579b3d_4 (17102)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_02579b3d_5 (17103)\nDescription     \nType            standard\nDefault value   24\nEnabled         false\nFeature         flag_02579b3d_6 (17104)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_02579b3d_7 (17105)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_02579b3d_8 (17106)\nDescription     \nType            standard\nDefault value   31\nEnabled         false\nFeature         flag_02579b3d_9 (17107)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_02579b3d_0 (17081)\n\u2713 Created feature FEATURE_02579b3d_1 (17083)\n\u2713 Created feature FEATURE_02579b3d_2 (17085)\n\u2713 Created feature FEATURE_02579b3d_3 (17087)\n\u2713 Created feature flag_02579b3d_1 (17089)\n\u2713 Created feature flag_02579b3d_10 (17091)\n\u2713 Created feature flag_02579b3d_11 (17094)\n\u2713 Created feature flag_02579b3d_12 (17096)\n\u2713 Created feature flag_02579b3d_2 (17098)\n\u2713 Created feature flag_02579b3d_3 (17100)\n\u2713 Created feature flag_02579b3d_4 (17102)\n\u2713 Created feature flag_02579b3d_5 (17103)\n\u2713 Created feature flag_02579b3d_6 (17104)\n\u2713 Created feature flag_02579b3d_7 (17105)\n\u2713 Created feature flag_02579b3d_8 (17106)\n\u2713 Created feature flag_02579b3d_9 (17107)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

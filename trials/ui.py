@@ -48,26 +48,54 @@ def index() -> str:
     return (Path(__file__).with_name("static") / "index.html").read_text()
 
 
+def _local(flag: str) -> dict:
+    path = ROOT / "runs" / flag / "runs.jsonl"
+    versions: dict[str, dict[str, int]] = {}
+    runs = completed = 0
+    if path.exists():
+        for line in path.read_text().splitlines():
+            row = json.loads(line)
+            runs += 1
+            done = int(bool(row.get("job_completed")))
+            completed += done
+            bucket = versions.setdefault(str(row.get("version")), {"runs": 0, "completed": 0})
+            bucket["runs"] += 1
+            bucket["completed"] += done
+    return {"runs": runs, "completed": completed, "versions": versions}
+
+
+def _card(flag: str, path: str) -> dict:
+    spec = load_spec(path)
+    variant = spec.get("variant") or {}
+    card = {
+        "flag": flag,
+        "hypothesis": spec.get("hypothesis") or "",
+        "control": spec.get("control"),
+        "variant": variant.get("value"),
+        "ship_phrase": "ship " + str(variant.get("key") or ""),
+        "local": _local(flag),
+    }
+    try:
+        facts = fetch_facts(path)
+        decision = decide(facts, spec["rules"])
+        card.update(
+            {
+                "decision": decision["decision"],
+                "reasons": decision["reasons"],
+                "arms": facts["arms"],
+                "interval_source": decision.get("interval_source"),
+            }
+        )
+    except Exception as exc:
+        card["error"] = type(exc).__name__
+        card["decision"] = "NOT_STARTED"
+        card["reasons"] = ["This trial has not started."]
+    return card
+
+
 @app.get("/api/experiments")
 def experiments() -> list[dict]:
-    payload = []
-    for flag, path in _specs().items():
-        try:
-            facts = fetch_facts(path)
-            spec = load_spec(path)
-            decision = decide(facts, spec["rules"])
-            payload.append(
-                {
-                    "flag": flag,
-                    "decision": decision["decision"],
-                    "reasons": decision["reasons"],
-                    "arms": facts["arms"],
-                    "interval_source": decision.get("interval_source"),
-                }
-            )
-        except Exception as exc:
-            payload.append({"flag": flag, "error": type(exc).__name__})
-    return payload
+    return [_card(flag, path) for flag, path in _specs().items()]
 
 
 @app.get("/api/runs/{flag}")
@@ -95,7 +123,13 @@ def promote_flag(flag: str, body: Phrase) -> dict:
     try:
         return promote(specs[flag], body.phrase)
     except SystemExit as exc:
-        raise HTTPException(409, str(exc)) from exc
+        if isinstance(exc.code, str):
+            detail = exc.code
+        elif exc.code == 2:
+            detail = "This trial is not ready to ship."
+        else:
+            detail = "Flagsmith refused the change."
+        raise HTTPException(409, detail) from exc
 
 
 @app.post("/api/kill-switch/{flag}")
@@ -104,7 +138,7 @@ def kill_switch(flag: str, body: Phrase) -> dict:
     if action not in {"disable", "enable"} or named != flag:
         raise HTTPException(409, f"type exactly: disable {flag}")
     completed = subprocess.run(
-        ["flagsmith", "flag", action, flag],
+        ["flagsmith", "--yes", "--no-input", "flag", action, flag],
         cwd=ROOT,
         env=_cli_env(),
         capture_output=True,

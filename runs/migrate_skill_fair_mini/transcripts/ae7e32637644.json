@@ -1,0 +1,57 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_e6922831_0 (19087)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         FEATURE_e6922831_1 (19088)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_e6922831_2 (19089)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_e6922831_3 (19090)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_e6922831_1 (19091)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_e6922831_2 (19092)\nDescription     \nType            standard\nDefault value   12\nEnabled         false\nFeature         flag_e6922831_3 (19093)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_e6922831_4 (19094)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_e6922831_5 (19095)\nDescription     \nType            standard\nDefault value   4\nEnabled         false\nFeature         flag_e6922831_6 (19096)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_e6922831_0\",\"FEATURE_e6922831_1\",\"FEATURE_e6922831_2\",\"FEATURE_e6922831_3\",\"flag_e6922831_1\",\"flag_e6922831_2\",\"flag_e6922831_3\",\"flag_e6922831_4\",\"flag_e6922831_5\",\"flag_e6922831_6\"],\"conflicts\":[\"flag_e6922831_0\"]}\n\u2713 Created feature FEATURE_e6922831_0 (19087)\n\u2713 Created feature FEATURE_e6922831_1 (19088)\n\u2713 Created feature FEATURE_e6922831_2 (19089)\n\u2713 Created feature FEATURE_e6922831_3 (19090)\n\u2713 Created feature flag_e6922831_1 (19091)\n\u2713 Created feature flag_e6922831_2 (19092)\n\u2713 Created feature flag_e6922831_3 (19093)\n\u2713 Created feature flag_e6922831_4 (19094)\n\u2713 Created feature flag_e6922831_5 (19095)\n\u2713 Created feature flag_e6922831_6 (19096)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

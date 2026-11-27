@@ -14,3 +14,5 @@ def test_index_loads() -> None:
     response = client.get("/")
     assert response.status_code == 200
     assert "Skill Trials" in response.text
+    assert "off-switch" in response.text
+    assert "transcript" in response.text

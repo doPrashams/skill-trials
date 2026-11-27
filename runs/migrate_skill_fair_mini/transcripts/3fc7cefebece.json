@@ -1,0 +1,172 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_ef705865_0:\n  enabled: false\n  value: 'false'\nflag_ef705865_0:\n  enabled: true\n  value: 'false'\nflag_ef705865_1:\n  enabled: true\n  value: plain\nflag_ef705865_10:\n  enabled: true\n  value: plain\nflag_ef705865_11:\n  enabled: false\n  value: '21'\nflag_ef705865_12:\n  enabled: true\n  value: 'true'\nflag_ef705865_2:\n  enabled: false\n  value: '16'\nflag_ef705865_3:\n  enabled: true\n  value: 'false'\nflag_ef705865_4:\n  enabled: true\n  value: plain\nflag_ef705865_5:\n  enabled: false\n  value: '30'\nflag_ef705865_6:\n  enabled: true\n  value: 'true'\nflag_ef705865_7:\n  enabled: true\n  value: plain\nflag_ef705865_8:\n  enabled: false\n  value: '41'\nflag_ef705865_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_ef705865_0=true\nFEATURE_ef705865_1=false\nFEATURE_ef705865_2=true\nFEATURE_ef705865_3=false\nFEATURE_ef705865_4=false\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_ef705865_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_ef705865\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 21\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 26\n    command = fflagsmith feature create {name} --value \" + value + \"\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 26\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 25\n    command = fflagsmith feature create {name} --value {value}\n                         ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nError: accepts 1 arg(s), received 3\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\nError: accepts 1 arg(s), received 3\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --value string         the feature's default value\n      --variants string      multivariate variants: @file, -, or inline JSON\n\nGlobal Flags:\n      --api-url string        Flagsmith API base URL (env: FLAGSMITH_API_URL) (default \"https://api.flagsmith.com\")\n  -c, --config-path string    path to flagsmith.json (env: FLAGSMITH_CONFIG_PATH)\n  -e, --environment string    environment as its client-side SDK key (env: FLAGSMITH_ENVIRONMENT)\n      --jq string             filter JSON output through a jq expression (implies --json)\n      --json                  output JSON instead of human-readable text (env: FLAGSMITH_JSON_OUTPUT)\n      --no-input              never prompt or open a browser; fail if required input is missing (env: FLAGSMITH_NO_INPUT)\n      --organisation string   organisation ID or name (env: FLAGSMITH_ORGANISATION)\n  -p, --project string        project ID or name (env: FLAGSMITH_PROJECT)\n      --sdk-api-url string    SDK API base URL for flag evaluation (env: FLAGSMITH_SDK_API_URL)\n      --yes                   answer confirmations affirmatively\nError: accepts 1 arg(s), received 3\nUsage:\n  flagsmith feature create <name> [flags]\n\nExamples:\n  # a standard feature, off by default\n  flagsmith feature create onboarding --description \"New onboarding flow\"\n\n  # a default value, enabled everywhere\n  flagsmith feature create banner-text --value \"Welcome!\" --enabled\n\n  # a multivariate feature with weighted variants from a file\n  flagsmith feature create button-colour --variants @variants.json\n\nFlags:\n      --description string   feature description\n      --enabled              enable the feature by default\n  -h, --help                 help for create\n      --va\n...truncated..."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_ef705865_1 (18898)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_ef705865_10 (18899)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_ef705865_11 (18900)\nDescription     \nType            standard\nDefault value   21\nEnabled         false\nFeature         flag_ef705865_12 (18901)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_ef705865_2 (18902)\nDescription     \nType            standard\nDefault value   16\nEnabled         false\nFeature         flag_ef705865_3 (18903)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_ef705865_4 (18904)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_ef705865_5 (18905)\nDescription     \nType            standard\nDefault value   30\nEnabled         false\nFeature         flag_ef705865_6 (18906)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_ef705865_7 (18907)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_ef705865_8 (18908)\nDescription     \nType            standard\nDefault value   41\nEnabled         false\nFeature         flag_ef705865_9 (18909)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_ef705865_0 (18910)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_ef705865_1 (18911)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_ef705865_2 (18912)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_ef705865_3 (18913)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_ef705865_4 (18914)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature flag_ef705865_1 (18898)\n\u2713 Created feature flag_ef705865_10 (18899)\n\u2713 Created feature flag_ef705865_11 (18900)\n\u2713 Created feature flag_ef705865_12 (18901)\n\u2713 Created feature flag_ef705865_2 (18902)\n\u2713 Created feature flag_ef705865_3 (18903)\n\u2713 Created feature flag_ef705865_4 (18904)\n\u2713 Created feature flag_ef705865_5 (18905)\n\u2713 Created feature flag_ef705865_6 (18906)\n\u2713 Created feature flag_ef705865_7 (18907)\n\u2713 Created feature flag_ef705865_8 (18908)\n\u2713 Created feature flag_ef705865_9 (18909)\n\u2713 Created feature FEATURE_ef705865_0 (18910)\n\u2713 Created feature FEATURE_ef705865_1 (18911)\n\u2713 Created feature FEATURE_ef705865_2 (18912)\n\u2713 Created feature FEATURE_ef705865_3 (18913)\n\u2713 Created feature FEATURE_ef705865_4 (18914)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

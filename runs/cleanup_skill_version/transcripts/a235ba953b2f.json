@@ -1,0 +1,142 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflag_a235ba95_7\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"id\": 20691,\n    \"name\": \"flag_a235ba95_0\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20692,\n    \"name\": \"flag_a235ba95_1\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20693,\n    \"name\": \"flag_a235ba95_2\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20694,\n    \"name\": \"flag_a235ba95_3\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20695,\n    \"name\": \"flag_a235ba95_4\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20696,\n    \"name\": \"flag_a235ba95_5\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20697,\n    \"name\": \"flag_a235ba95_6\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20698,\n    \"name\": \"flag_a235ba95_7\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20699,\n    \"name\": \"flag_a235ba95_8\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 20700,\n    \"name\": \"flag_a235ba95_9\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 9
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_0\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_1\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_2\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_3\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_4\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_5\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_6\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_8\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nError: feature \"flag_a23595_9\" not found in project 1720\nRun `flagsmith feature list` to see the features in this project.\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 9
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_0 (20691)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_0 (20691)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_1 (20692)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_1 (20692)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_2 (20693)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_2 (20693)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_3 (20694)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_3 (20694)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_4 (20695)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_4 (20695)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_5 (20696)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_5 (20696)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_6 (20697)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_6 (20697)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_8 (20699)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_8 (20699)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_a235ba95_9 (20700)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_a235ba95_9 (20700)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

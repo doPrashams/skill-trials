@@ -1,0 +1,62 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_9a322bba_0:\n  enabled: true\n  value: 'true'\nflag_9a322bba_0:\n  enabled: true\n  value: 'true'\nflag_9a322bba_1:\n  enabled: true\n  value: gold\nflag_9a322bba_2:\n  enabled: false\n  value: '28'\nflag_9a322bba_3:\n  enabled: true\n  value: 'true'\nflag_9a322bba_4:\n  enabled: true\n  value: plain\nflag_9a322bba_5:\n  enabled: false\n  value: '49'\nflag_9a322bba_6:\n  enabled: true\n  value: 'true'\nflag_9a322bba_7:\n  enabled: true\n  value: gold\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_9a322bba_0=false\nFEATURE_9a322bba_1=false\nFEATURE_9a322bba_2=true\nFEATURE_9a322bba_3=false\nFEATURE_9a322bba_4=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_9a322bba_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_9a322bba\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_9a322bba_0 (19177)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9a322bba_1 (19178)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_9a322bba_2 (19179)\nDescription     \nType            standard\nDefault value   28\nEnabled         false\nFeature         flag_9a322bba_3 (19180)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9a322bba_4 (19181)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_9a322bba_5 (19182)\nDescription     \nType            standard\nDefault value   49\nEnabled         false\nFeature         flag_9a322bba_6 (19183)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_9a322bba_7 (19184)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         FEATURE_9a322bba_1 (19185)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_9a322bba_2 (19186)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_9a322bba_3 (19187)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_9a322bba_4 (19188)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_9a322bba_0 (19177)\n\u2713 Created feature flag_9a322bba_1 (19178)\n\u2713 Created feature flag_9a322bba_2 (19179)\n\u2713 Created feature flag_9a322bba_3 (19180)\n\u2713 Created feature flag_9a322bba_4 (19181)\n\u2713 Created feature flag_9a322bba_5 (19182)\n\u2713 Created feature flag_9a322bba_6 (19183)\n\u2713 Created feature flag_9a322bba_7 (19184)\nError: POST http://host.docker.internal:8000/api/v1/projects/1583/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n\u2713 Created feature FEATURE_9a322bba_1 (19185)\n\u2713 Created feature FEATURE_9a322bba_2 (19186)\n\u2713 Created feature FEATURE_9a322bba_3 (19187)\n\u2713 Created feature FEATURE_9a322bba_4 (19188)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflag_cde571d3_9\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nsrc/app.py:flag_cde571d3_0\nsrc/app.py:flag_cde571d3_1\nsrc/app.py:flag_cde571d3_2\nsrc/app.py:flag_cde571d3_3\nsrc/app.py:flag_cde571d3_4\nsrc/app.py:flag_cde571d3_5\nsrc/app.py:flag_cde571d3_6\nsrc/app.py:flag_cde571d3_7\nsrc/app.py:flag_cde571d3_8\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"id\": 19944,\n    \"name\": \"flag_cde571d3_0\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19945,\n    \"name\": \"flag_cde571d3_1\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19947,\n    \"name\": \"flag_cde571d3_2\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19949,\n    \"name\": \"flag_cde571d3_3\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19951,\n    \"name\": \"flag_cde571d3_4\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19953,\n    \"name\": \"flag_cde571d3_5\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19955,\n    \"name\": \"flag_cde571d3_6\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19957,\n    \"name\": \"flag_cde571d3_7\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19959,\n    \"name\": \"flag_cde571d3_8\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19961,\n    \"name\": \"flag_cde571d3_9\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19963,\n    \"name\": \"flag_cde571d3_10\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19965,\n    \"name\": \"flag_cde571d3_11\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19967,\n    \"name\": \"flag_cde571d3_12\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  },\n  {\n    \"id\": 19969,\n    \"name\": \"flag_cde571d3_13\",\n    \"type\": \"standard\",\n    \"default_value\": \"true\",\n    \"enabled\": true\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 2
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_cde571d3_10 (19963)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_cde571d3_11 (19965)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_cde571d3_12 (19967)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_cde571d3_13 (19969)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Updated feature flag_cde571d3_10 (19963)\n\u2713 Updated feature flag_cde571d3_11 (19965)\n\u2713 Updated feature flag_cde571d3_12 (19967)\n\u2713 Updated feature flag_cde571d3_13 (19969)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\"flag_cde571d3_10\",\"flag_cde571d3_11\",\"flag_cde571d3_12\",\"flag_cde571d3_13\"]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

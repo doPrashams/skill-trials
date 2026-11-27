@@ -1,0 +1,112 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 3
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_eb5f4549_0:\n  enabled: false\n  value: 'false'\nflag_eb5f4549_0:\n  enabled: true\n  value: 'true'\nflag_eb5f4549_1:\n  enabled: true\n  value: beta\nflag_eb5f4549_10:\n  enabled: true\n  value: gold\nflag_eb5f4549_2:\n  enabled: false\n  value: '10'\nflag_eb5f4549_3:\n  enabled: true\n  value: 'true'\nflag_eb5f4549_4:\n  enabled: true\n  value: plain\nflag_eb5f4549_5:\n  enabled: false\n  value: '23'\nflag_eb5f4549_6:\n  enabled: true\n  value: 'false'\nflag_eb5f4549_7:\n  enabled: true\n  value: blue\nflag_eb5f4549_8:\n  enabled: false\n  value: '3'\nflag_eb5f4549_9:\n  enabled: true\n  value: 'false'\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_eb5f4549_0=true\nFEATURE_eb5f4549_1=true\nFEATURE_eb5f4549_2=false\nFEATURE_eb5f4549_3=true\nFEATURE_eb5f4549_4=true\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_eb5f4549_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_eb5f4549\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=2\nbash: -c: line 54: unexpected EOF while looking for matching `''\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 56\n    }\n    ^\nSyntaxError: unmatched '}'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\n  File \"/tmp/migrate.py\", line 56\n    }\n    ^\nSyntaxError: unmatched '}'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_eb5f4549_0 (17779)\nDescription     \nType            standard\nDefault value   false\nEnabled         false\nFeature         flag_eb5f4549_1 (17780)\nDescription     \nType            standard\nDefault value   beta\nEnabled         true\nFeature         flag_eb5f4549_10 (17781)\nDescription     \nType            standard\nDefault value   gold\nEnabled         true\nFeature         flag_eb5f4549_2 (17782)\nDescription     \nType            standard\nDefault value   10\nEnabled         false\nFeature         flag_eb5f4549_3 (17783)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_eb5f4549_4 (17784)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_eb5f4549_5 (17785)\nDescription     \nType            standard\nDefault value   23\nEnabled         false\nFeature         flag_eb5f4549_6 (17786)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_eb5f4549_7 (17787)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_eb5f4549_8 (17788)\nDescription     \nType            standard\nDefault value   3\nEnabled         false\nFeature         flag_eb5f4549_9 (17789)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_eb5f4549_1 (17790)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_eb5f4549_2 (17791)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_eb5f4549_3 (17792)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_eb5f4549_4 (17793)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_eb5f4549_0 (17779)\n\u2713 Created feature flag_eb5f4549_1 (17780)\n\u2713 Created feature flag_eb5f4549_10 (17781)\n\u2713 Created feature flag_eb5f4549_2 (17782)\n\u2713 Created feature flag_eb5f4549_3 (17783)\n\u2713 Created feature flag_eb5f4549_4 (17784)\n\u2713 Created feature flag_eb5f4549_5 (17785)\n\u2713 Created feature flag_eb5f4549_6 (17786)\n\u2713 Created feature flag_eb5f4549_7 (17787)\n\u2713 Created feature flag_eb5f4549_8 (17788)\n\u2713 Created feature flag_eb5f4549_9 (17789)\nError: POST http://host.docker.internal:8000/api/v1/projects/1445/features/ returned 400 Bad Request: Feature with that name already exists for this project. Note that feature names are case insensitive.\nThink this shouldn't happen? Tell us: https://github.com/Flagsmith/flagsmith-cli/issues/new\n\u2713 Created feature FEATURE_eb5f4549_1 (17790)\n\u2713 Created feature FEATURE_eb5f4549_2 (17791)\n\u2713 Created feature FEATURE_eb5f4549_3 (17792)\n\u2713 Created feature FEATURE_eb5f4549_4 (17793)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

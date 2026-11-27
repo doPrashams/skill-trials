@@ -108,8 +108,7 @@ def promote(spec_path: str, phrase: str) -> dict:
         raise SystemExit(2)
     expected = f"ship {decision['variant']}" if decision["decision"] == "SHIP" else "keep control"
     if phrase.strip() != expected:
-        print(f"phrase did not match. type exactly: {expected}")
-        raise SystemExit(2)
+        raise SystemExit(f"phrase did not match. type exactly: {expected}")
     client, environment = _admin()
     try:
         body = {"rollout_decision": "control"}

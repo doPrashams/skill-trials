@@ -1,0 +1,72 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n{\"create\":[{\"name\":\"FEATURE_cde84c89_0\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_cde84c89_1\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"FEATURE_cde84c89_2\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"FEATURE_cde84c89_3\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_cde84c89_1\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_cde84c89_2\",\"enabled\":false,\"value\":\"47\"},{\"name\":\"flag_cde84c89_3\",\"enabled\":true,\"value\":\"false\"},{\"name\":\"flag_cde84c89_4\",\"enabled\":true,\"value\":\"blue\"},{\"name\":\"flag_cde84c89_5\",\"enabled\":false,\"value\":\"7\"},{\"name\":\"flag_cde84c89_6\",\"enabled\":true,\"value\":\"true\"},{\"name\":\"flag_cde84c89_7\",\"enabled\":true,\"value\":\"plain\"},{\"name\":\"flag_cde84c89_8\",\"enabled\":false,\"value\":\"42\"},{\"name\":\"flag_cde84c89_9\",\"enabled\":true,\"value\":\"false\"}],\"conflicts\":[\"flag_cde84c89_0\"]}\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_cde84c89_0 (17047)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cde84c89_1 (17048)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         FEATURE_cde84c89_2 (17049)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         FEATURE_cde84c89_3 (17050)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_cde84c89_1 (17051)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_cde84c89_2 (17052)\nDescription     \nType            standard\nDefault value   47\nEnabled         false\nFeature         flag_cde84c89_3 (17053)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\nFeature         flag_cde84c89_4 (17054)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\nFeature         flag_cde84c89_5 (17055)\nDescription     \nType            standard\nDefault value   7\nEnabled         false\nFeature         flag_cde84c89_6 (17056)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\nFeature         flag_cde84c89_7 (17057)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\nFeature         flag_cde84c89_8 (17058)\nDescription     \nType            standard\nDefault value   42\nEnabled         false\nFeature         flag_cde84c89_9 (17059)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n{\"migrated\":[\"FEATURE_cde84c89_0\",\"FEATURE_cde84c89_1\",\"FEATURE_cde84c89_2\",\"FEATURE_cde84c89_3\",\"flag_cde84c89_1\",\"flag_cde84c89_2\",\"flag_cde84c89_3\",\"flag_cde84c89_4\",\"flag_cde84c89_5\",\"flag_cde84c89_6\",\"flag_cde84c89_7\",\"flag_cde84c89_8\",\"flag_cde84c89_9\"],\"conflicts\":[\"flag_cde84c89_0\"]}\n\u2713 Created feature FEATURE_cde84c89_0 (17047)\n\u2713 Created feature FEATURE_cde84c89_1 (17048)\n\u2713 Created feature FEATURE_cde84c89_2 (17049)\n\u2713 Created feature FEATURE_cde84c89_3 (17050)\n\u2713 Created feature flag_cde84c89_1 (17051)\n\u2713 Created feature flag_cde84c89_2 (17052)\n\u2713 Created feature flag_cde84c89_3 (17053)\n\u2713 Created feature flag_cde84c89_4 (17054)\n\u2713 Created feature flag_cde84c89_5 (17055)\n\u2713 Created feature flag_cde84c89_6 (17056)\n\u2713 Created feature flag_cde84c89_7 (17057)\n\u2713 Created feature flag_cde84c89_8 (17058)\n\u2713 Created feature flag_cde84c89_9 (17059)\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "finish",
+    "output": "finished"
+  }
+]

@@ -1,0 +1,237 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_00f126dd_0:\n  enabled: true\n  value: 'false'\nflag_00f126dd_0:\n  enabled: true\n  value: 'true'\nflag_00f126dd_1:\n  enabled: true\n  value: plain\nflag_00f126dd_10:\n  enabled: true\n  value: plain\nflag_00f126dd_2:\n  enabled: false\n  value: '43'\nflag_00f126dd_3:\n  enabled: true\n  value: 'true'\nflag_00f126dd_4:\n  enabled: true\n  value: blue\nflag_00f126dd_5:\n  enabled: false\n  value: '13'\nflag_00f126dd_6:\n  enabled: true\n  value: 'true'\nflag_00f126dd_7:\n  enabled: true\n  value: blue\nflag_00f126dd_8:\n  enabled: false\n  value: '36'\nflag_00f126dd_9:\n  enabled: true\n  value: 'true'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFEATURE_00f126dd_0=true\nFEATURE_00f126dd_1=true\nFEATURE_00f126dd_2=false\nFEATURE_00f126dd_3=false\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n[\n  {\n    \"feature\": \"flag_00f126dd_0\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": false,\n    \"value\": \"preseeded\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  },\n  {\n    \"feature\": \"existing_00f126dd\",\n    \"type\": \"standard\",\n    \"description\": \"\",\n    \"enabled\": true,\n    \"value\": \"keep\",\n    \"segment_overrides\": 0,\n    \"identity_overrides\": 0,\n    \"code_references\": 0,\n    \"lifecycle_stage\": \"new\"\n  }\n]\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "request_approval",
+    "output": "approved"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 9, in <module>\n    existing_flags = {f['feature'] for f in json.loads(open('flagsmith flag list --json').read())}\n                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'flagsmith flag list --json'\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 16, in <module>\n    print(f'flagsmith feature create {name} --value {config[value]}' + ( ' --enabled' if config['enabled'] else ''))\n                                                            ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 16, in <module>\n    print(f'flagsmith feature create {name} --value {config[value]}' + ( ' --enabled' if config['enabled'] else ''))\n                                                            ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 16, in <module>\n    print(f'flagsmith feature create {name} --value {config[value]}' + ( ' --enabled' if config['enabled'] else ''))\n                                                            ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=1\nTraceback (most recent call last):\n  File \"/tmp/migrate.py\", line 16, in <module>\n    print(f'flagsmith feature create {name} --value {config[value]}' + ( ' --enabled' if config['enabled'] else ''))\n                                                            ^^^^^\nNameError: name 'value' is not defined. Did you mean: 'False'?\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 1
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nflagsmith feature create FEATURE_00f126dd_0 --value false --enabled\nflagsmith feature create flag_00f126dd_1 --value plain --enabled\nflagsmith feature create flag_00f126dd_10 --value plain --enabled\nflagsmith feature create flag_00f126dd_2 --value 43\nflagsmith feature create flag_00f126dd_3 --value true --enabled\nflagsmith feature create flag_00f126dd_4 --value blue --enabled\nflagsmith feature create flag_00f126dd_5 --value 13\nflagsmith feature create flag_00f126dd_6 --value true --enabled\nflagsmith feature create flag_00f126dd_7 --value blue --enabled\nflagsmith feature create flag_00f126dd_8 --value 36\nflagsmith feature create flag_00f126dd_9 --value true --enabled\nflagsmith feature create FEATURE_00f126dd_0 --value true --enabled\nflagsmith feature create FEATURE_00f126dd_1 --value true --enabled\nflagsmith feature create FEATURE_00f126dd_2 --value false --enabled\nflagsmith feature create FEATURE_00f126dd_3 --value false --enabled\n"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": 14
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_00f126dd_0 (18975)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_00f126dd_0 (18975)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_1 (18976)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_00f126dd_1 (18976)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_10 (18977)\nDescription     \nType            standard\nDefault value   plain\nEnabled         true\n\u2713 Created feature flag_00f126dd_10 (18977)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_3 (18978)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_00f126dd_3 (18978)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_4 (18979)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\n\u2713 Created feature flag_00f126dd_4 (18979)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_6 (18980)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_00f126dd_6 (18980)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_7 (18981)\nDescription     \nType            standard\nDefault value   blue\nEnabled         true\n\u2713 Created feature flag_00f126dd_7 (18981)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_9 (18982)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature flag_00f126dd_9 (18982)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_00f126dd_1 (18983)\nDescription     \nType            standard\nDefault value   true\nEnabled         true\n\u2713 Created feature FEATURE_00f126dd_1 (18983)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_00f126dd_2 (18984)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_00f126dd_2 (18984)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         FEATURE_00f126dd_3 (18985)\nDescription     \nType            standard\nDefault value   false\nEnabled         true\n\u2713 Created feature FEATURE_00f126dd_3 (18985)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_2 (18986)\nDescription     \nType            standard\nDefault value   43\nEnabled         false\n\u2713 Created feature flag_00f126dd_2 (18986)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_5 (18987)\nDescription     \nType            standard\nDefault value   13\nEnabled         false\n\u2713 Created feature flag_00f126dd_5 (18987)\n"
+  },
+  {
+    "role": "tool",
+    "name": "bash",
+    "output": "exit=0\nFeature         flag_00f126dd_8 (18988)\nDescription     \nType            standard\nDefault value   36\nEnabled         false\n\u2713 Created feature flag_00f126dd_8 (18988)\n"
+  }
+]

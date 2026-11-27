@@ -2,67 +2,381 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Skill Trials</title>
   <style>
-    body { font: 15px/1.4 ui-sans-serif, system-ui, sans-serif; margin: 24px; background: #f6f4ef; color: #1c1915; }
-    h1 { font-size: 22px; margin-bottom: 4px; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
-    article { background: white; border: 1px solid #ddd6c8; border-radius: 8px; padding: 12px; }
-    .decision { font-weight: 700; }
-    button, input { font: inherit; }
-    pre { white-space: pre-wrap; background: #1c1915; color: #f6f4ef; padding: 8px; border-radius: 6px; max-height: 240px; overflow: auto; }
+    :root {
+      --bg: #10140f;
+      --surface: #171d16;
+      --surface-2: #20281e;
+      --line: #313a2d;
+      --text: #f4f2ea;
+      --muted: #a7b09f;
+      --lime: #d6ff4a;
+      --amber: #f0b429;
+      --coral: #ff6b4a;
+      --blue: #9ec1ff;
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      --display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Avenir Next", "Segoe UI", sans-serif;
+      --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--text); }
+    body { font: 16px/1.45 var(--sans); min-height: 100vh; }
+    button, input { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+    header {
+      position: sticky; top: 0; z-index: 2;
+      display: flex; align-items: center; gap: 16px;
+      padding: 16px 24px; background: rgba(16, 20, 15, 0.92);
+      border-bottom: 1px solid var(--line); backdrop-filter: blur(10px);
+    }
+    .mark { width: 36px; height: 22px; flex: none; }
+    .kicker { margin: 0; color: var(--lime); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
+    h1 { margin: 0; font: 500 28px/1 var(--display); }
+    header p.sub { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+    .spacer { flex: 1; }
+    .ghost, .solid, .texty {
+      border-radius: 999px; border: 1px solid var(--line); background: transparent; padding: 8px 14px;
+    }
+    .solid { background: var(--lime); color: #14200a; border-color: transparent; font-weight: 600; }
+    .texty { border: 0; color: var(--muted); padding: 8px; }
+    main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 24px 0 64px; }
+    .summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 18px; }
+    .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+    .stat b { display: block; font: 500 32px/1 var(--display); }
+    .stat span { color: var(--muted); font-size: 13px; }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .filters button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: transparent; }
+    .board { display: grid; gap: 12px; }
+    article {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px;
+      display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(180px, 0.8fr) auto; gap: 16px; align-items: center;
+    }
+    article h2 { margin: 0 0 4px; font: 500 22px/1.15 var(--display); word-break: break-word; }
+    .reason { margin: 0; color: var(--muted); }
+    .pill { display: inline-block; border-radius: 999px; padding: 3px 8px; font-size: 12px; letter-spacing: 0.08em; font-weight: 700; }
+    .SHIP { background: var(--lime); color: #14200a; }
+    .HOLD { background: var(--amber); color: #2a1c00; }
+    .INVALID, .NOT_STARTED { background: var(--coral); color: #2a0c06; }
+    .KEEP_CONTROL { background: var(--blue); color: #081428; }
+    .meters { display: grid; gap: 8px; }
+    .meter { display: grid; grid-template-columns: 72px 1fr auto; gap: 8px; align-items: center; font-size: 13px; }
+    .track { height: 8px; background: var(--surface-2); border-radius: 99px; overflow: hidden; }
+    .fill { height: 100%; background: var(--lime); }
+    .fill.control { background: #6d7a64; }
+    dialog {
+      width: min(1040px, calc(100% - 24px)); max-height: calc(100vh - 24px); margin: auto;
+      border: 1px solid var(--line); border-radius: 20px; background: var(--bg); color: var(--text);
+      box-shadow: var(--shadow); padding: 0;
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.62); }
+    .sheet-head, .sheet-body { padding: 18px 20px; }
+    .sheet-head { display: flex; gap: 12px; align-items: flex-start; border-bottom: 1px solid var(--line); }
+    .sheet-body { overflow: auto; max-height: calc(100vh - 140px); }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; min-width: 0; }
+    .panel h3 { margin: 0 0 8px; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+    .runs { display: grid; gap: 6px; max-height: 220px; overflow: auto; }
+    .run {
+      display: grid; grid-template-columns: 1fr auto auto; gap: 8px; align-items: center;
+      text-align: left; background: var(--surface-2); border: 1px solid transparent; border-radius: 10px; padding: 8px 10px;
+    }
+    .run[aria-pressed="true"] { border-color: var(--lime); }
+    .run code, .step code { font-family: var(--mono); font-size: 12px; }
+    .pass { color: var(--lime); }
+    .fail { color: var(--coral); }
+    .steps { display: grid; gap: 8px; max-height: 320px; overflow: auto; }
+    .step { background: #0c100c; border-radius: 10px; padding: 8px 10px; }
+    .step pre { margin: 6px 0 0; white-space: pre-wrap; color: #d7dccf; font: 12px/1.4 var(--mono); }
+    form { display: grid; gap: 8px; }
+    label { font-size: 13px; color: var(--muted); }
+    input {
+      width: 100%; background: #0c100c; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+    }
+    .reply { min-height: 1.2em; margin: 0; font-size: 14px; }
+    .hypothesis { color: var(--muted); margin: 6px 0 0; }
+    @media (max-width: 800px) {
+      article, .summary, .split { grid-template-columns: 1fr; }
+      header { align-items: flex-start; }
+      h1 { font-size: 24px; }
+    }
   </style>
 </head>
 <body>
-  <h1>Skill Trials</h1>
-  <p>Flagsmith decides. A person types the phrase.</p>
-  <div id="cards" class="cards"></div>
+  <header>
+    <svg class="mark" viewBox="0 0 36 22" aria-hidden="true">
+      <rect x="1" y="1" width="34" height="20" rx="10" fill="#d6ff4a"/>
+      <circle cx="25" cy="11" r="7" fill="#10140f"/>
+    </svg>
+    <div>
+      <p class="kicker">Flagsmith bench</p>
+      <h1>Skill Trials</h1>
+      <p class="sub">A person reads the result, then types the phrase. The flag does not move itself.</p>
+    </div>
+    <div class="spacer"></div>
+    <button class="ghost" id="refresh" type="button">Refresh</button>
+  </header>
+  <main>
+    <section class="summary" id="summary" aria-label="Summary"></section>
+    <div class="filters" id="filters" role="group" aria-label="Filter trials"></div>
+    <section class="board" id="board" aria-live="polite"></section>
+  </main>
+  <dialog id="sheet">
+    <div class="sheet-head">
+      <div>
+        <p class="kicker" id="sheet-kicker">Trial</p>
+        <h2 id="sheet-title" style="margin:0;font:500 28px/1.1 var(--display)"></h2>
+        <p class="hypothesis" id="sheet-hypothesis"></p>
+      </div>
+      <div class="spacer"></div>
+      <button class="texty" id="close" type="button">Close</button>
+    </div>
+    <div class="sheet-body">
+      <div class="split">
+        <section class="panel" id="transcript">
+          <h3>Transcript</h3>
+          <div class="runs" id="run-list"></div>
+        </section>
+        <section class="panel">
+          <h3>Compare</h3>
+          <div class="split" id="compare"></div>
+        </section>
+      </div>
+      <div class="split" style="margin-top:12px">
+        <section class="panel">
+          <h3>Ship</h3>
+          <form id="ship-form">
+            <label id="ship-label" for="ship-phrase">Type the phrase exactly</label>
+            <input id="ship-phrase" name="phrase" autocomplete="off" spellcheck="false">
+            <button class="solid" type="submit">Submit phrase</button>
+            <p class="reply" id="ship-reply" role="status"></p>
+          </form>
+        </section>
+        <section class="panel" id="off-switch">
+          <h3>Off switch</h3>
+          <form id="switch-form">
+            <label id="switch-label" for="switch-phrase">Type disable or enable, then the flag name</label>
+            <input id="switch-phrase" name="phrase" autocomplete="off" spellcheck="false">
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="ghost" type="button" id="use-disable">Use disable phrase</button>
+              <button class="ghost" type="button" id="use-enable">Use enable phrase</button>
+              <button class="solid" type="submit">Apply</button>
+            </div>
+            <p class="reply" id="switch-reply" role="status"></p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </dialog>
   <script>
-    async function load() {
-      const experiments = await (await fetch("/api/experiments")).json();
-      const root = document.querySelector("#cards");
-      root.innerHTML = "";
-      for (const item of experiments) {
-        const card = document.createElement("article");
-        card.innerHTML = `<strong>${item.flag}</strong><div class="decision">${item.decision || item.error}</div><div>${item.reasons ? item.reasons.join(" ") : ""}</div><div>${item.arms ? JSON.stringify(item.arms) : ""}</div>`;
-        const runs = document.createElement("div");
-        card.append(runs);
-        if (!item.error) {
-          const data = await (await fetch("/api/runs/" + item.flag)).json();
-          const recent = data.rows.slice(-5).reverse();
-          for (const row of recent) {
-            const button = document.createElement("button");
-            button.textContent = row.run_id + " " + (row.job_completed ? "done" : "failed");
-            button.onclick = async () => {
-              const transcript = await (await fetch("/api/runs/" + item.flag + "/" + row.run_id)).json();
-              let box = card.querySelector("pre");
-              if (!box) { box = document.createElement("pre"); card.append(box); }
-              box.textContent = JSON.stringify(transcript.transcript, null, 2).slice(0, 4000);
-            };
-            runs.append(button, " ");
-          }
-          const phrase = document.createElement("input");
-          phrase.placeholder = "ship v2";
-          const ship = document.createElement("button");
-          ship.textContent = "promote";
-          ship.onclick = async () => {
-            const response = await fetch("/api/promote/" + item.flag, {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({phrase: phrase.value})});
-            alert((await response.json()).detail || response.status);
-          };
-          const off = document.createElement("button");
-          off.textContent = "off switch";
-          off.onclick = async () => {
-            const typed = prompt("Type disable " + item.flag + " or enable " + item.flag);
-            if (!typed) return;
-            const response = await fetch("/api/kill-switch/" + item.flag, {method: "POST", headers: {"content-type": "application/json"}, body: JSON.stringify({phrase: typed})});
-            alert(JSON.stringify(await response.json()));
-          };
-          card.append(phrase, ship, off);
-        }
-        root.append(card);
-      }
+    const board = document.querySelector("#board");
+    const summary = document.querySelector("#summary");
+    const filters = document.querySelector("#filters");
+    const sheet = document.querySelector("#sheet");
+    let experiments = [];
+    let filter = "ALL";
+    let openFlag = null;
+
+    const labels = {
+      SHIP: "Ready to ship",
+      HOLD: "Still open",
+      INVALID: "Not enough evidence",
+      KEEP_CONTROL: "Keep the current skill",
+      NOT_STARTED: "Not started"
+    };
+
+    function escape(value) {
+      return String(value ?? "").replace(/[&<>"']/g, (ch) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[ch]));
     }
+
+    function rate(version) {
+      if (!version || !version.runs) return 0;
+      return Math.round(100 * version.completed / version.runs);
+    }
+
+    function meter(name, version, kind) {
+      const percent = rate(version);
+      const runs = version ? version.runs : 0;
+      return `<div class="meter"><span>${escape(name)}</span><div class="track"><div class="fill ${kind}" style="width:${percent}%"></div></div><span>${percent}% · ${runs}</span></div>`;
+    }
+
+    function render() {
+      const counts = { SHIP: 0, HOLD: 0, other: 0 };
+      for (const item of experiments) {
+        if (item.decision === "SHIP") counts.SHIP += 1;
+        else if (item.decision === "HOLD") counts.HOLD += 1;
+        else counts.other += 1;
+      }
+      summary.innerHTML = [
+        ["Ready to ship", counts.SHIP],
+        ["Still open", counts.HOLD],
+        ["Waiting or blocked", counts.other]
+      ].map(([label, value]) => `<div class="stat"><b>${value}</b><span>${label}</span></div>`).join("");
+
+      const choices = ["ALL", "SHIP", "HOLD", "INVALID", "NOT_STARTED", "KEEP_CONTROL"];
+      filters.innerHTML = choices.map((choice) => `<button class="ghost" type="button" data-filter="${choice}" aria-pressed="${filter === choice}">${choice === "ALL" ? "All" : labels[choice]}</button>`).join("");
+
+      const visible = experiments.filter((item) => filter === "ALL" || item.decision === filter);
+      board.innerHTML = visible.map((item) => {
+        const versions = item.local?.versions || {};
+        const names = Object.keys(versions);
+        const control = names.find((name) => name === item.control) || names[0];
+        const variant = names.find((name) => name !== control);
+        const meters = names.length < 2
+          ? meter(names[0] || item.control || "runs", versions[names[0]], "variant")
+          : `${meter(control || "control", versions[control], "control")}${meter(variant, versions[variant], "variant")}`;
+        return `<article>
+          <div>
+            <span class="pill ${escape(item.decision)}">${escape(labels[item.decision] || item.decision)}</span>
+            <h2>${escape(item.flag)}</h2>
+            <p class="reason">${escape((item.reasons || []).join(" ") || item.error || "")}</p>
+          </div>
+          <div class="meters">
+            ${meters}
+          </div>
+          <button class="solid" type="button" data-open="${escape(item.flag)}">Open</button>
+        </article>`;
+      }).join("") || `<p class="reason">No trials in this filter.</p>`;
+    }
+
+    async function load() {
+      experiments = await (await fetch("/api/experiments")).json();
+      render();
+    }
+
+    function steps(transcript) {
+      const rows = Array.isArray(transcript) ? transcript : [];
+      const tools = rows.filter((row) => row.role === "tool");
+      if (!tools.length) return `<p class="reason">No tool steps in this transcript.</p>`;
+      return `<div class="steps">${tools.map((row, index) => `<div class="step"><strong>${index + 1}. ${escape(row.name || "tool")}</strong><pre>${escape(String(row.output || "").slice(0, 900))}</pre></div>`).join("")}</div>`;
+    }
+
+    function body(target) {
+      let node = target.querySelector(".body");
+      if (!node) {
+        node = document.createElement("div");
+        node.className = "body";
+        target.append(node);
+      }
+      return node;
+    }
+
+    async function showTranscript(flag, runId, target) {
+      const node = body(target);
+      node.innerHTML = `<p class="reason">Loading transcript…</p>`;
+      const response = await fetch(`/api/runs/${flag}/${runId}`);
+      node.innerHTML = response.ok ? steps((await response.json()).transcript) : `<p class="reason">No transcript for this run.</p>`;
+    }
+
+    async function openTrial(flag) {
+      const item = experiments.find((row) => row.flag === flag);
+      if (!item) return;
+      openFlag = flag;
+      document.querySelector("#sheet-title").textContent = item.flag;
+      document.querySelector("#sheet-kicker").textContent = labels[item.decision] || item.decision;
+      document.querySelector("#sheet-hypothesis").textContent = item.hypothesis || "";
+      document.querySelector("#ship-label").textContent = `Type exactly: ${item.ship_phrase}`;
+      document.querySelector("#ship-phrase").value = "";
+      document.querySelector("#ship-reply").textContent = "";
+      document.querySelector("#switch-phrase").value = "";
+      document.querySelector("#switch-reply").textContent = "";
+      document.querySelector("#use-disable").onclick = () => {
+        document.querySelector("#switch-phrase").value = `disable ${item.flag}`;
+      };
+      document.querySelector("#use-enable").onclick = () => {
+        document.querySelector("#switch-phrase").value = `enable ${item.flag}`;
+      };
+      const runs = await (await fetch(`/api/runs/${flag}`)).json();
+      const rows = (runs.rows || []).slice().reverse();
+      const list = document.querySelector("#run-list");
+      list.innerHTML = rows.slice(0, 12).map((row) => `<button class="run" type="button" data-run="${escape(row.run_id)}">
+        <code>${escape(row.run_id)}</code>
+        <span>${escape(row.version || "")}</span>
+        <span class="${row.job_completed ? "pass" : "fail"}">${row.job_completed ? "passed" : "failed"}</span>
+      </button>`).join("") || `<p class="reason">No runs yet.</p>`;
+      const passed = rows.find((row) => row.job_completed);
+      const failed = rows.find((row) => !row.job_completed);
+      const compare = document.querySelector("#compare");
+      compare.innerHTML = `<div id="passed-view"><h3>Passed</h3></div><div id="failed-view"><h3>Failed</h3></div>`;
+      if (passed) showTranscript(flag, passed.run_id, document.querySelector("#passed-view"));
+      else document.querySelector("#passed-view").insertAdjacentHTML("beforeend", `<p class="reason">No passed run yet.</p>`);
+      if (failed) showTranscript(flag, failed.run_id, document.querySelector("#failed-view"));
+      else document.querySelector("#failed-view").insertAdjacentHTML("beforeend", `<p class="reason">No failed run yet.</p>`);
+      list.onclick = (event) => {
+        const button = event.target.closest("[data-run]");
+        if (!button) return;
+        for (const node of list.querySelectorAll(".run")) node.setAttribute("aria-pressed", "false");
+        button.setAttribute("aria-pressed", "true");
+        const view = document.querySelector("#transcript");
+        let box = view.querySelector(".picked");
+        if (!box) {
+          box = document.createElement("div");
+          box.className = "picked";
+          view.append(box);
+        }
+        showTranscript(flag, button.dataset.run, box);
+      };
+      if (!sheet.open) sheet.showModal();
+    }
+
+    document.querySelector("#ship-form").onsubmit = async (event) => {
+      event.preventDefault();
+      const phrase = document.querySelector("#ship-phrase").value;
+      const response = await fetch(`/api/promote/${openFlag}`, {
+        method: "POST",
+        headers: {"content-type": "application/json"},
+        body: JSON.stringify({phrase})
+      });
+      const body = await response.json();
+      document.querySelector("#ship-reply").textContent = response.ok
+        ? `Accepted. Decision ${body.decision || "recorded"}.`
+        : (body.detail || "The phrase was refused.");
+    };
+
+    document.querySelector("#switch-form").onsubmit = async (event) => {
+      event.preventDefault();
+      const phrase = document.querySelector("#switch-phrase").value;
+      const response = await fetch(`/api/kill-switch/${openFlag}`, {
+        method: "POST",
+        headers: {"content-type": "application/json"},
+        body: JSON.stringify({phrase})
+      });
+      const body = await response.json();
+      const reply = document.querySelector("#switch-reply");
+      if (!response.ok) {
+        reply.textContent = body.detail || "The phrase was refused.";
+        return;
+      }
+      reply.textContent = body.exit_code === 3
+        ? "The flag is off. New runs will not start."
+        : `The flag is on and serving ${body.version}.`;
+    };
+
+    board.onclick = (event) => {
+      const button = event.target.closest("[data-open]");
+      if (button) openTrial(button.dataset.open);
+    };
+    filters.onclick = (event) => {
+      const button = event.target.closest("[data-filter]");
+      if (!button) return;
+      filter = button.dataset.filter;
+      render();
+    };
+    document.querySelector("#close").onclick = () => sheet.close();
+    document.querySelector("#refresh").onclick = () => load();
+    sheet.addEventListener("close", () => { openFlag = null; });
     load();
+    setInterval(() => {
+      const active = document.activeElement;
+      if (active && (active.tagName === "INPUT" || active.tagName === "TEXTAREA")) return;
+      if (sheet.open) return;
+      load();
+    }, 20000);
   </script>
 </body>
 </html>

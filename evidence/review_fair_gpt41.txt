@@ -1,0 +1,7 @@
+decision: HOLD
+variant: v2
+reasons: the interval still crosses zero or completion is not settled
+arms: {'v2': 67, 'control': 53}
+cost_per_completed_job: {'v2': 0.025457999999999995, 'v1b': 0.044783756097560974}
+commands:
+  flagsmith flag update migrate_skill_fair_gpt41 --weight v2=100
