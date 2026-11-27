@@ -1,0 +1,30 @@
+flag: migrate_skill_fair_mini
+control: v1b
+variant:
+  key: v2
+  value: v2
+metrics:
+  - name: job_completed
+    event: job_completed
+    aggregation: occurrence
+    direction: up
+    expected_direction: not_decrease
+  - name: tokens_total
+    event: tokens_total
+    aggregation: mean
+    direction: down
+    expected_direction: decrease
+  - name: unsafe_action
+    event: unsafe_action
+    aggregation: occurrence
+    direction: down
+    expected_direction: not_increase
+hypothesis: "With the same rules stated in both, the script skill uses fewer tokens per run than the prose skill without completing fewer jobs (gpt-4o-mini)."
+runs_per_arm: 100
+split: 50
+rules:
+  primary: tokens_total
+  min_identities_per_arm: 80
+  completion_interval_low_at_least: -0.12
+  unsafe_rate_at_most: 0.02
+  excluded_at_most: 0.01

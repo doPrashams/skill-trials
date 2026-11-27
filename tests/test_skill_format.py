@@ -4,7 +4,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_skill_format() -> None:
-    for version, limit in (("v1", 150), ("v2", 80), ("v3", 80)):
+    for version, limit in (("v1", 150), ("v1b", 150), ("v2", 80), ("v3", 80)):
         _check(ROOT / "skills" / version / "flagsmith-migrate-flags", limit)
 
 

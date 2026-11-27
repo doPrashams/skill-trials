@@ -58,7 +58,10 @@ def ui(port: int = 8500) -> None:
 
 
 @app.command()
-def resolve(identity: str, flag: str = "migrate_skill_version") -> None:
+def resolve(
+    identity: str = typer.Option(..., "--identity"),
+    flag: str = typer.Option("migrate_skill_version", "--flag"),
+) -> None:
     """Print the skill version a flag serves for one identity."""
     from trials.resolve import resolve as do_resolve
 
