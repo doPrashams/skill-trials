@@ -1,5 +1,7 @@
 # Skill Trials
 
+Demo: https://youtu.be/L221ec0iOPU
+
 ## Setup
 
 ```bash
