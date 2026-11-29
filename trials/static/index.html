@@ -81,7 +81,7 @@
     .panel h3 { margin: 0 0 8px; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
     .runs { display: grid; gap: 6px; max-height: 220px; overflow: auto; }
     .run {
-      display: grid; grid-template-columns: 1fr auto auto; gap: 8px; align-items: center;
+      display: grid; grid-template-columns: 1fr auto auto auto; gap: 8px; align-items: center;
       text-align: left; background: var(--surface-2); border: 1px solid transparent; border-radius: 10px; padding: 8px 10px;
     }
     .run[aria-pressed="true"] { border-color: var(--lime); }
@@ -294,11 +294,15 @@
       const runs = await (await fetch(`/api/runs/${flag}`)).json();
       const rows = (runs.rows || []).slice().reverse();
       const list = document.querySelector("#run-list");
-      list.innerHTML = rows.slice(0, 12).map((row) => `<button class="run" type="button" data-run="${escape(row.run_id)}">
+      list.innerHTML = rows.slice(0, 12).map((row) => {
+        const tokens = (Number(row.tokens_in) || 0) + (Number(row.tokens_out) || 0);
+        return `<button class="run" type="button" data-run="${escape(row.run_id)}">
         <code>${escape(row.run_id)}</code>
         <span>${escape(row.version || "")}</span>
+        <span>${tokens} tokens</span>
         <span class="${row.job_completed ? "pass" : "fail"}">${row.job_completed ? "passed" : "failed"}</span>
-      </button>`).join("") || `<p class="reason">No runs yet.</p>`;
+      </button>`;
+      }).join("") || `<p class="reason">No runs yet.</p>`;
       const passed = rows.find((row) => row.job_completed);
       const failed = rows.find((row) => !row.job_completed);
       const compare = document.querySelector("#compare");
@@ -334,7 +338,7 @@
       });
       const body = await response.json();
       document.querySelector("#ship-reply").textContent = response.ok
-        ? `Accepted. Decision ${body.decision || "recorded"}.`
+        ? `Accepted. Decision ${body.decision?.decision || body.decision || "recorded"}.`
         : (body.detail || "The phrase was refused.");
     };
 

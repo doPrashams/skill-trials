@@ -40,7 +40,7 @@ Counts below are copied from `evidence/`. Decisions are the saved reviews in `ev
 
 Main token lift is -0.9401827065321229, interval -0.9457907758038719 to -0.9345746372603738 (`evidence/results_migrate_skill_version.json`). Unsafe actions on that experiment were 0. The fair mini token lift is -0.9491722921760862, interval -0.956447994868211 to -0.9418965894839615. The fair gpt-4.1 token interval is entirely below zero, and the completion interval still reaches -0.30732152124116074, which is below the -0.12 guardrail, so the rule does not ship it. Release 2's token interval is -0.06774041208598378 to 0.03994575243911975, so it ships on job completion, not on tokens. The identical-skill arm `v2_b` has 92 identities and the rule requires 100, so that check is INVALID. Its token interval crosses zero. Cleanup token lift is -0.6334303874767342, interval -0.6693772203753036 to -0.5974835545781648 (`evidence/results_cleanup_skill_version.json`). The script skill archived the right flags on 53/53 runs. The prose skill did so on 22/67.
 
-The shipped skill is `skills/flagsmith-migrate-flags/`, a copy of v2. On the main trial that skill averaged 5066 tokens a run. The screen-recorded demo run is separate, and its token count is added here after that run.
+The shipped skill is now `skills/flagsmith-migrate-flags/`, updated from v2 (which averaged 5066 tokens on the main trial) to v3 after Release 2 was approved with `ship v3` (`decisions/migrate_skill_version_r2.json`). The v3 run shown in the demo (`run_id` `338f5d762e9f` in `runs/migrate_skill_version_r2/runs.jsonl`) used 6833 tokens.
 
 ## What the first comparison got wrong
 

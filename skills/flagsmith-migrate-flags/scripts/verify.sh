@@ -1,16 +1,9 @@
 #!/bin/sh
-# Print only flags whose live state disagrees with the plan. Empty output means parity.
 plan=$(cat "$1")
 PLAN="$plan" python3 - << 'PY'
-import json
-import os
-import subprocess
-
+import json, os, subprocess
 plan = json.loads(os.environ["PLAN"])
-live = {
-    row["name"]: row
-    for row in json.loads(subprocess.check_output(["flagsmith", "feature", "list", "--json"], text=True))
-}
+live = {row["name"]: row for row in json.loads(subprocess.check_output(["flagsmith", "feature", "list", "--json"], text=True))}
 wanted = {item["name"]: item for item in plan["create"]}
 mismatches = []
 for name, item in sorted(wanted.items()):

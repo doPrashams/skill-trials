@@ -1,0 +1,12 @@
+{
+  "flag": "migrate_skill_version_r2",
+  "decision": {
+    "decision": "SHIP",
+    "reasons": [
+      "completion interval is entirely above zero"
+    ],
+    "variant": "v3",
+    "interval_source": "local"
+  },
+  "phrase": "ship v3"
+}
